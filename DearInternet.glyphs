@@ -68,12 +68,12 @@ name = rclt;
 },
 {
 automatic = 1;
-code = "sub a by a.isol;\012sub aacute by aacute.isol;\012sub abreve by abreve.isol;\012sub acircumflex by acircumflex.isol;\012sub adieresis by adieresis.isol;\012sub agrave by agrave.isol;\012sub amacron by amacron.isol;\012sub aogonek by aogonek.isol;\012sub aring by aring.isol;\012sub atilde by atilde.isol;\012sub ae by ae.isol;\012sub b by b.isol;\012sub c by c.isol;\012sub cacute by cacute.isol;\012sub ccaron by ccaron.isol;\012sub ccedilla by ccedilla.isol;\012sub d by d.isol;\012sub eth by eth.isol;\012sub dcaron by dcaron.isol;\012sub dcroat by dcroat.isol;\012sub e by e.isol;\012sub eacute by eacute.isol;\012sub ecaron by ecaron.isol;\012sub ecircumflex by ecircumflex.isol;\012sub edieresis by edieresis.isol;\012sub edotaccent by edotaccent.isol;\012sub egrave by egrave.isol;\012sub emacron by emacron.isol;\012sub eogonek by eogonek.isol;\012sub f by f.isol;\012sub g by g.isol;\012sub gbreve by gbreve.isol;\012sub gcommaaccent by gcommaaccent.isol;\012sub h by h.isol;\012sub i by i.isol;\012sub idotless by idotless.isol;\012sub iacute by iacute.isol;\012sub icircumflex by icircumflex.isol;\012sub idieresis by idieresis.isol;\012sub igrave by igrave.isol;\012sub ij by ij.isol;\012sub imacron by imacron.isol;\012sub iogonek by iogonek.isol;\012sub j by j.isol;\012sub jdotless by jdotless.isol;\012sub k by k.isol;\012sub kcommaaccent by kcommaaccent.isol;\012sub l by l.isol;\012sub lacute by lacute.isol;\012sub lcaron by lcaron.isol;\012sub lcommaaccent by lcommaaccent.isol;\012sub lslash by lslash.isol;\012sub m by m.isol;\012sub n by n.isol;\012sub nacute by nacute.isol;\012sub ncaron by ncaron.isol;\012sub ncommaaccent by ncommaaccent.isol;\012sub ntilde by ntilde.isol;\012sub o by o.isol;\012sub oacute by oacute.isol;\012sub ocircumflex by ocircumflex.isol;\012sub odieresis by odieresis.isol;\012sub ograve by ograve.isol;\012sub ohungarumlaut by ohungarumlaut.isol;\012sub omacron by omacron.isol;\012sub oslash by oslash.isol;\012sub otilde by otilde.isol;\012sub oe by oe.isol;\012sub p by p.isol;\012sub thorn by thorn.isol;\012sub q by q.isol;\012sub r by r.isol;\012sub racute by racute.isol;\012sub rcaron by rcaron.isol;\012sub rcommaaccent by rcommaaccent.isol;\012sub s by s.isol;\012sub sacute by sacute.isol;\012sub scaron by scaron.isol;\012sub scedilla by scedilla.isol;\012sub germandbls by germandbls.isol;\012sub t by t.isol;\012sub tcaron by tcaron.isol;\012sub tcedilla by tcedilla.isol;\012sub u by u.isol;\012sub uacute by uacute.isol;\012sub ucircumflex by ucircumflex.isol;\012sub udieresis by udieresis.isol;\012sub ugrave by ugrave.isol;\012sub uhungarumlaut by uhungarumlaut.isol;\012sub umacron by umacron.isol;\012sub uogonek by uogonek.isol;\012sub uring by uring.isol;\012sub v by v.isol;\012sub w by w.isol;\012sub wacute by wacute.isol;\012sub wcircumflex by wcircumflex.isol;\012sub wdieresis by wdieresis.isol;\012sub wgrave by wgrave.isol;\012sub x by x.isol;\012sub y by y.isol;\012sub yacute by yacute.isol;\012sub ycircumflex by ycircumflex.isol;\012sub ydieresis by ydieresis.isol;\012sub ygrave by ygrave.isol;\012sub z by z.isol;\012sub zacute by zacute.isol;\012sub zcaron by zcaron.isol;\012sub zdotaccent by zdotaccent.isol;\012sub fi by fi.isol;\012";
+code = "sub a by a.isol;\012sub aacute by aacute.isol;\012sub abreve by abreve.isol;\012sub acircumflex by acircumflex.isol;\012sub adieresis by adieresis.isol;\012sub agrave by agrave.isol;\012sub amacron by amacron.isol;\012sub aogonek by aogonek.isol;\012sub aring by aring.isol;\012sub atilde by atilde.isol;\012sub ae by ae.isol;\012sub b by b.isol;\012sub c by c.isol;\012sub cacute by cacute.isol;\012sub ccaron by ccaron.isol;\012sub ccedilla by ccedilla.isol;\012sub d by d.isol;\012sub eth by eth.isol;\012sub dcaron by dcaron.isol;\012sub dcroat by dcroat.isol;\012sub e by e.isol;\012sub eacute by eacute.isol;\012sub ecaron by ecaron.isol;\012sub ecircumflex by ecircumflex.isol;\012sub edieresis by edieresis.isol;\012sub edotaccent by edotaccent.isol;\012sub egrave by egrave.isol;\012sub emacron by emacron.isol;\012sub eogonek by eogonek.isol;\012sub f by f.isol;\012sub g by g.isol;\012sub gbreve by gbreve.isol;\012sub gcommaaccent by gcommaaccent.isol;\012sub h by h.isol;\012sub i by i.isol;\012sub idotless by idotless.isol;\012sub iacute by iacute.isol;\012sub icircumflex by icircumflex.isol;\012sub idieresis by idieresis.isol;\012sub igrave by igrave.isol;\012sub ij by ij.isol;\012sub imacron by imacron.isol;\012sub iogonek by iogonek.isol;\012sub j by j.isol;\012sub jdotless by jdotless.isol;\012sub k by k.isol;\012sub kcommaaccent by kcommaaccent.isol;\012sub l by l.isol;\012sub lacute by lacute.isol;\012sub lcaron by lcaron.isol;\012sub lcommaaccent by lcommaaccent.isol;\012sub lslash by lslash.isol;\012sub m by m.isol;\012sub n by n.isol;\012sub nacute by nacute.isol;\012sub ncaron by ncaron.isol;\012sub ncommaaccent by ncommaaccent.isol;\012sub ntilde by ntilde.isol;\012sub o by o.isol;\012sub oacute by oacute.isol;\012sub ocircumflex by ocircumflex.isol;\012sub odieresis by odieresis.isol;\012sub ograve by ograve.isol;\012sub ohungarumlaut by ohungarumlaut.isol;\012sub omacron by omacron.isol;\012sub oslash by oslash.isol;\012sub otilde by otilde.isol;\012sub oe by oe.isol;\012sub p by p.isol;\012sub thorn by thorn.isol;\012sub q by q.isol;\012sub r by r.isol;\012sub racute by racute.isol;\012sub rcaron by rcaron.isol;\012sub rcommaaccent by rcommaaccent.isol;\012sub s by s.isol;\012sub sacute by sacute.isol;\012sub scaron by scaron.isol;\012sub scedilla by scedilla.isol;\012sub germandbls by germandbls.isol;\012sub t by t.isol;\012sub tcaron by tcaron.isol;\012sub tcedilla by tcedilla.isol;\012sub u by u.isol;\012sub uacute by uacute.isol;\012sub ucircumflex by ucircumflex.isol;\012sub udieresis by udieresis.isol;\012sub ugrave by ugrave.isol;\012sub uhungarumlaut by uhungarumlaut.isol;\012sub umacron by umacron.isol;\012sub uogonek by uogonek.isol;\012sub uring by uring.isol;\012sub v by v.isol;\012sub w by w.isol;\012sub wacute by wacute.isol;\012sub wcircumflex by wcircumflex.isol;\012sub wdieresis by wdieresis.isol;\012sub wgrave by wgrave.isol;\012sub x by x.isol;\012sub y by y.isol;\012sub yacute by yacute.isol;\012sub ycircumflex by ycircumflex.isol;\012sub ydieresis by ydieresis.isol;\012sub ygrave by ygrave.isol;\012sub z by z.isol;\012sub zacute by zacute.isol;\012sub zcaron by zcaron.isol;\012sub zdotaccent by zdotaccent.isol;\012sub fi by fi.isol;\012sub ijacute by ijacute.isol;\012";
 name = isol;
 },
 {
 automatic = 1;
-code = "sub a by a.init;\012sub aacute by aacute.init;\012sub abreve by abreve.init;\012sub acircumflex by acircumflex.init;\012sub adieresis by adieresis.init;\012sub agrave by agrave.init;\012sub amacron by amacron.init;\012sub aogonek by aogonek.init;\012sub aring by aring.init;\012sub atilde by atilde.init;\012sub ae by ae.init;\012sub b by b.init;\012sub c by c.init;\012sub cacute by cacute.init;\012sub ccaron by ccaron.init;\012sub ccedilla by ccedilla.init;\012sub d by d.init;\012sub eth by eth.init;\012sub dcaron by dcaron.init;\012sub dcroat by dcroat.init;\012sub e by e.init;\012sub eacute by eacute.init;\012sub ecaron by ecaron.init;\012sub ecircumflex by ecircumflex.init;\012sub edieresis by edieresis.init;\012sub edotaccent by edotaccent.init;\012sub egrave by egrave.init;\012sub emacron by emacron.init;\012sub eogonek by eogonek.init;\012sub f by f.init;\012sub g by g.init;\012sub gbreve by gbreve.init;\012sub gcommaaccent by gcommaaccent.init;\012sub h by h.init;\012sub i by i.init;\012sub idotless by idotless.init;\012sub iacute by iacute.init;\012sub icircumflex by icircumflex.init;\012sub idieresis by idieresis.init;\012sub igrave by igrave.init;\012sub ij by ij.init;\012sub imacron by imacron.init;\012sub iogonek by iogonek.init;\012sub j by j.init;\012sub jdotless by jdotless.init;\012sub k by k.init;\012sub kcommaaccent by kcommaaccent.init;\012sub l by l.init;\012sub lacute by lacute.init;\012sub lcaron by lcaron.init;\012sub lcommaaccent by lcommaaccent.init;\012sub lslash by lslash.init;\012sub m by m.init;\012sub n by n.init;\012sub nacute by nacute.init;\012sub ncaron by ncaron.init;\012sub ncommaaccent by ncommaaccent.init;\012sub ntilde by ntilde.init;\012sub o by o.init;\012sub oacute by oacute.init;\012sub ocircumflex by ocircumflex.init;\012sub odieresis by odieresis.init;\012sub ograve by ograve.init;\012sub ohungarumlaut by ohungarumlaut.init;\012sub omacron by omacron.init;\012sub oslash by oslash.init;\012sub otilde by otilde.init;\012sub oe by oe.init;\012sub p by p.init;\012sub thorn by thorn.init;\012sub q by q.init;\012sub r by r.init;\012sub racute by racute.init;\012sub rcaron by rcaron.init;\012sub rcommaaccent by rcommaaccent.init;\012sub s by s.init;\012sub sacute by sacute.init;\012sub scaron by scaron.init;\012sub scedilla by scedilla.init;\012sub germandbls by germandbls.init;\012sub t by t.init;\012sub tcaron by tcaron.init;\012sub tcedilla by tcedilla.init;\012sub u by u.init;\012sub uacute by uacute.init;\012sub ucircumflex by ucircumflex.init;\012sub udieresis by udieresis.init;\012sub ugrave by ugrave.init;\012sub uhungarumlaut by uhungarumlaut.init;\012sub umacron by umacron.init;\012sub uogonek by uogonek.init;\012sub uring by uring.init;\012sub v by v.init;\012sub w by w.init;\012sub wacute by wacute.init;\012sub wcircumflex by wcircumflex.init;\012sub wdieresis by wdieresis.init;\012sub wgrave by wgrave.init;\012sub x by x.init;\012sub y by y.init;\012sub yacute by yacute.init;\012sub ycircumflex by ycircumflex.init;\012sub ydieresis by ydieresis.init;\012sub ygrave by ygrave.init;\012sub z by z.init;\012sub zacute by zacute.init;\012sub zcaron by zcaron.init;\012sub zdotaccent by zdotaccent.init;\012sub fi by fi.init;\012";
+code = "sub a by a.init;\012sub aacute by aacute.init;\012sub abreve by abreve.init;\012sub acircumflex by acircumflex.init;\012sub adieresis by adieresis.init;\012sub agrave by agrave.init;\012sub amacron by amacron.init;\012sub aogonek by aogonek.init;\012sub aring by aring.init;\012sub atilde by atilde.init;\012sub ae by ae.init;\012sub b by b.init;\012sub c by c.init;\012sub cacute by cacute.init;\012sub ccaron by ccaron.init;\012sub ccedilla by ccedilla.init;\012sub d by d.init;\012sub eth by eth.init;\012sub dcaron by dcaron.init;\012sub dcroat by dcroat.init;\012sub e by e.init;\012sub eacute by eacute.init;\012sub ecaron by ecaron.init;\012sub ecircumflex by ecircumflex.init;\012sub edieresis by edieresis.init;\012sub edotaccent by edotaccent.init;\012sub egrave by egrave.init;\012sub emacron by emacron.init;\012sub eogonek by eogonek.init;\012sub f by f.init;\012sub g by g.init;\012sub gbreve by gbreve.init;\012sub gcommaaccent by gcommaaccent.init;\012sub h by h.init;\012sub i by i.init;\012sub idotless by idotless.init;\012sub iacute by iacute.init;\012sub icircumflex by icircumflex.init;\012sub idieresis by idieresis.init;\012sub igrave by igrave.init;\012sub ij by ij.init;\012sub imacron by imacron.init;\012sub iogonek by iogonek.init;\012sub j by j.init;\012sub jdotless by jdotless.init;\012sub k by k.init;\012sub kcommaaccent by kcommaaccent.init;\012sub l by l.init;\012sub lacute by lacute.init;\012sub lcaron by lcaron.init;\012sub lcommaaccent by lcommaaccent.init;\012sub lslash by lslash.init;\012sub m by m.init;\012sub n by n.init;\012sub nacute by nacute.init;\012sub ncaron by ncaron.init;\012sub ncommaaccent by ncommaaccent.init;\012sub ntilde by ntilde.init;\012sub o by o.init;\012sub oacute by oacute.init;\012sub ocircumflex by ocircumflex.init;\012sub odieresis by odieresis.init;\012sub ograve by ograve.init;\012sub ohungarumlaut by ohungarumlaut.init;\012sub omacron by omacron.init;\012sub oslash by oslash.init;\012sub otilde by otilde.init;\012sub oe by oe.init;\012sub p by p.init;\012sub thorn by thorn.init;\012sub q by q.init;\012sub r by r.init;\012sub racute by racute.init;\012sub rcaron by rcaron.init;\012sub rcommaaccent by rcommaaccent.init;\012sub s by s.init;\012sub sacute by sacute.init;\012sub scaron by scaron.init;\012sub scedilla by scedilla.init;\012sub germandbls by germandbls.init;\012sub t by t.init;\012sub tcaron by tcaron.init;\012sub tcedilla by tcedilla.init;\012sub u by u.init;\012sub uacute by uacute.init;\012sub ucircumflex by ucircumflex.init;\012sub udieresis by udieresis.init;\012sub ugrave by ugrave.init;\012sub uhungarumlaut by uhungarumlaut.init;\012sub umacron by umacron.init;\012sub uogonek by uogonek.init;\012sub uring by uring.init;\012sub v by v.init;\012sub w by w.init;\012sub wacute by wacute.init;\012sub wcircumflex by wcircumflex.init;\012sub wdieresis by wdieresis.init;\012sub wgrave by wgrave.init;\012sub x by x.init;\012sub y by y.init;\012sub yacute by yacute.init;\012sub ycircumflex by ycircumflex.init;\012sub ydieresis by ydieresis.init;\012sub ygrave by ygrave.init;\012sub z by z.init;\012sub zacute by zacute.init;\012sub zcaron by zcaron.init;\012sub zdotaccent by zdotaccent.init;\012sub fi by fi.init;\012sub ijacute by ijacute.init;\012";
 name = init;
 },
 {
@@ -83,7 +83,7 @@ name = medi;
 },
 {
 automatic = 1;
-code = "sub a by a.fina;\012sub aacute by aacute.fina;\012sub abreve by abreve.fina;\012sub acircumflex by acircumflex.fina;\012sub adieresis by adieresis.fina;\012sub agrave by agrave.fina;\012sub amacron by amacron.fina;\012sub aogonek by aogonek.fina;\012sub aring by aring.fina;\012sub atilde by atilde.fina;\012sub ae by ae.fina;\012sub b by b.fina;\012sub c by c.fina;\012sub cacute by cacute.fina;\012sub ccaron by ccaron.fina;\012sub ccedilla by ccedilla.fina;\012sub d by d.fina;\012sub eth by eth.fina;\012sub dcaron by dcaron.fina;\012sub dcroat by dcroat.fina;\012sub e by e.fina;\012sub eacute by eacute.fina;\012sub ecaron by ecaron.fina;\012sub ecircumflex by ecircumflex.fina;\012sub edieresis by edieresis.fina;\012sub edotaccent by edotaccent.fina;\012sub egrave by egrave.fina;\012sub emacron by emacron.fina;\012sub eogonek by eogonek.fina;\012sub f by f.fina;\012sub g by g.fina;\012sub gbreve by gbreve.fina;\012sub gcommaaccent by gcommaaccent.fina;\012sub h by h.fina;\012sub i by i.fina;\012sub idotless by idotless.fina;\012sub iacute by iacute.fina;\012sub icircumflex by icircumflex.fina;\012sub idieresis by idieresis.fina;\012sub igrave by igrave.fina;\012sub ij by ij.fina;\012sub imacron by imacron.fina;\012sub iogonek by iogonek.fina;\012sub j by j.fina;\012sub jdotless by jdotless.fina;\012sub k by k.fina;\012sub kcommaaccent by kcommaaccent.fina;\012sub l by l.fina;\012sub lacute by lacute.fina;\012sub lcaron by lcaron.fina;\012sub lcommaaccent by lcommaaccent.fina;\012sub lslash by lslash.fina;\012sub m by m.fina;\012sub n by n.fina;\012sub nacute by nacute.fina;\012sub ncaron by ncaron.fina;\012sub ncommaaccent by ncommaaccent.fina;\012sub ntilde by ntilde.fina;\012sub o by o.fina;\012sub oacute by oacute.fina;\012sub ocircumflex by ocircumflex.fina;\012sub odieresis by odieresis.fina;\012sub ograve by ograve.fina;\012sub ohungarumlaut by ohungarumlaut.fina;\012sub omacron by omacron.fina;\012sub oslash by oslash.fina;\012sub otilde by otilde.fina;\012sub oe by oe.fina;\012sub p by p.fina;\012sub thorn by thorn.fina;\012sub q by q.fina;\012sub r by r.fina;\012sub racute by racute.fina;\012sub rcaron by rcaron.fina;\012sub rcommaaccent by rcommaaccent.fina;\012sub s by s.fina;\012sub sacute by sacute.fina;\012sub scaron by scaron.fina;\012sub scedilla by scedilla.fina;\012sub germandbls by germandbls.fina;\012sub t by t.fina;\012sub tcaron by tcaron.fina;\012sub tcedilla by tcedilla.fina;\012sub u by u.fina;\012sub uacute by uacute.fina;\012sub ucircumflex by ucircumflex.fina;\012sub udieresis by udieresis.fina;\012sub ugrave by ugrave.fina;\012sub uhungarumlaut by uhungarumlaut.fina;\012sub umacron by umacron.fina;\012sub uogonek by uogonek.fina;\012sub uring by uring.fina;\012sub v by v.fina;\012sub w by w.fina;\012sub wacute by wacute.fina;\012sub wcircumflex by wcircumflex.fina;\012sub wdieresis by wdieresis.fina;\012sub wgrave by wgrave.fina;\012sub x by x.fina;\012sub y by y.fina;\012sub yacute by yacute.fina;\012sub ycircumflex by ycircumflex.fina;\012sub ydieresis by ydieresis.fina;\012sub ygrave by ygrave.fina;\012sub z by z.fina;\012sub zacute by zacute.fina;\012sub zcaron by zcaron.fina;\012sub zdotaccent by zdotaccent.fina;\012sub fi by fi.fina;\012";
+code = "sub a by a.fina;\012sub aacute by aacute.fina;\012sub abreve by abreve.fina;\012sub acircumflex by acircumflex.fina;\012sub adieresis by adieresis.fina;\012sub agrave by agrave.fina;\012sub amacron by amacron.fina;\012sub aogonek by aogonek.fina;\012sub aring by aring.fina;\012sub atilde by atilde.fina;\012sub ae by ae.fina;\012sub b by b.fina;\012sub c by c.fina;\012sub cacute by cacute.fina;\012sub ccaron by ccaron.fina;\012sub ccedilla by ccedilla.fina;\012sub d by d.fina;\012sub eth by eth.fina;\012sub dcaron by dcaron.fina;\012sub dcroat by dcroat.fina;\012sub e by e.fina;\012sub eacute by eacute.fina;\012sub ecaron by ecaron.fina;\012sub ecircumflex by ecircumflex.fina;\012sub edieresis by edieresis.fina;\012sub edotaccent by edotaccent.fina;\012sub egrave by egrave.fina;\012sub emacron by emacron.fina;\012sub eogonek by eogonek.fina;\012sub f by f.fina;\012sub g by g.fina;\012sub gbreve by gbreve.fina;\012sub gcommaaccent by gcommaaccent.fina;\012sub h by h.fina;\012sub i by i.fina;\012sub idotless by idotless.fina;\012sub iacute by iacute.fina;\012sub icircumflex by icircumflex.fina;\012sub idieresis by idieresis.fina;\012sub igrave by igrave.fina;\012sub ij by ij.fina;\012sub imacron by imacron.fina;\012sub iogonek by iogonek.fina;\012sub j by j.fina;\012sub jdotless by jdotless.fina;\012sub k by k.fina;\012sub kcommaaccent by kcommaaccent.fina;\012sub l by l.fina;\012sub lacute by lacute.fina;\012sub lcaron by lcaron.fina;\012sub lcommaaccent by lcommaaccent.fina;\012sub lslash by lslash.fina;\012sub m by m.fina;\012sub n by n.fina;\012sub nacute by nacute.fina;\012sub ncaron by ncaron.fina;\012sub ncommaaccent by ncommaaccent.fina;\012sub ntilde by ntilde.fina;\012sub o by o.fina;\012sub oacute by oacute.fina;\012sub ocircumflex by ocircumflex.fina;\012sub odieresis by odieresis.fina;\012sub ograve by ograve.fina;\012sub ohungarumlaut by ohungarumlaut.fina;\012sub omacron by omacron.fina;\012sub oslash by oslash.fina;\012sub otilde by otilde.fina;\012sub oe by oe.fina;\012sub p by p.fina;\012sub thorn by thorn.fina;\012sub q by q.fina;\012sub r by r.fina;\012sub racute by racute.fina;\012sub rcaron by rcaron.fina;\012sub rcommaaccent by rcommaaccent.fina;\012sub s by s.fina;\012sub sacute by sacute.fina;\012sub scaron by scaron.fina;\012sub scedilla by scedilla.fina;\012sub germandbls by germandbls.fina;\012sub t by t.fina;\012sub tcaron by tcaron.fina;\012sub tcedilla by tcedilla.fina;\012sub u by u.fina;\012sub uacute by uacute.fina;\012sub ucircumflex by ucircumflex.fina;\012sub udieresis by udieresis.fina;\012sub ugrave by ugrave.fina;\012sub uhungarumlaut by uhungarumlaut.fina;\012sub umacron by umacron.fina;\012sub uogonek by uogonek.fina;\012sub uring by uring.fina;\012sub v by v.fina;\012sub w by w.fina;\012sub wacute by wacute.fina;\012sub wcircumflex by wcircumflex.fina;\012sub wdieresis by wdieresis.fina;\012sub wgrave by wgrave.fina;\012sub x by x.fina;\012sub y by y.fina;\012sub yacute by yacute.fina;\012sub ycircumflex by ycircumflex.fina;\012sub ydieresis by ydieresis.fina;\012sub ygrave by ygrave.fina;\012sub z by z.fina;\012sub zacute by zacute.fina;\012sub zcaron by zcaron.fina;\012sub zdotaccent by zdotaccent.fina;\012sub fi by fi.fina;\012sub ijacute by ijacute.fina;\012";
 name = fina;
 }
 );
@@ -6067,6 +6067,7 @@ width = 400;
 {
 color = 6;
 glyphname = b.init;
+lastChange = "2026-08-30 09:47:51 +0000";
 layers = (
 {
 components = (
@@ -11437,7 +11438,7 @@ width = 500;
 },
 {
 glyphname = o;
-lastChange = "2026-08-19 11:50:49 +0000";
+lastChange = "2026-08-30 09:45:47 +0000";
 layers = (
 {
 anchors = (
@@ -11573,7 +11574,7 @@ width = 500;
 },
 {
 glyphname = o.init;
-lastChange = "2026-08-19 15:57:45 +0000";
+lastChange = "2026-08-30 09:46:30 +0000";
 layers = (
 {
 anchors = (
@@ -11633,6 +11634,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "0";
 },
 {
 color = 6;
@@ -14559,6 +14561,7 @@ width = 400;
 {
 color = 6;
 glyphname = t.isol;
+lastChange = "2026-08-30 09:48:05 +0000";
 layers = (
 {
 components = (
@@ -20652,11 +20655,11 @@ width = 200;
 },
 {
 glyphname = space;
-lastChange = "2026-08-18 13:41:38 +0000";
+lastChange = "2026-08-30 09:45:25 +0000";
 layers = (
 {
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 300;
+width = 200;
 }
 );
 unicode = 0020;
@@ -22447,6 +22450,207 @@ width = 200;
 unicode = 0328;
 },
 {
+glyphname = uniE000;
+lastChange = "2026-08-30 08:35:36 +0000";
+layers = (
+{
+components = (
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 800, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, 0}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 1000;
+}
+);
+unicode = E000;
+},
+{
+export = 0;
+glyphname = uniE000.001;
+lastChange = "2026-08-30 08:25:23 +0000";
+layers = (
+{
+components = (
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 400}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 900;
+}
+);
+},
+{
 color = 6;
 glyphname = ijacute.isol;
 lastChange = "2026-08-30 07:55:28 +0000";
@@ -22565,6 +22769,9 @@ kerning = {
 "@MMK_L_P" = {
 F = -100;
 };
+"@MMK_L_V" = {
+o = -100;
+};
 "@MMK_L_con-cap" = {
 A = 100;
 B = 100;
@@ -22607,6 +22814,9 @@ U = 100;
 };
 W = {
 "@MMK_R_-100" = -100;
+};
+quotesingle = {
+t.isol = -100;
 };
 };
 };

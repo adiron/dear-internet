@@ -1,1 +1,64 @@
-# dear-internet
+# Dear Internet,
+
+![The words "Dear Internet," written in the font "Dear
+Internet"](/images/title.png)
+
+This is a *pixelated*, *cursive* font created by Adi Ron. It is based roughly on
+my own handwriting (not because I think it's great, but because it's available),
+and is meant for jest, a fun title here and there, or an indie RPG should you be
+working on one. The latter being the real use case for this font, if I should
+say so myself.
+
+## Features
+
+The main thing about this font is *contextual alternates*, aka `calt`. The font
+has four forms per lowercase letter: initial, medial, final and isolated (quite
+like in Arabic). These are composed by the `calc` OpenType feature to create
+cursive-like interactions:
+
+![Positional forms tested in Dear Internet. Top line shows the letter n
+(insular) followed by 'none'. Bottom line shows the letter s (insular) followed
+by 'sessions'.](/images/positional.png)
+
+> [!TIP]
+> Tip: there are `isol`/`fina`/`init` features to access those forms
+> specifically if desired, but those are not really useful for much.
+
+The *standard ligatures* feature (`liga`) includes various ligatures that are
+quite standard *in handwriting*, such as combining `o` with `f`. Namely:
+- o + f
+- o + f + f
+- f + i
+- f + f
+- o + l
+
+These are (for me) standard in handwriting which is why I've included them. Some
+other combinations I ruled out because they do not translate very well to this
+restrictive raster grid.
+
+![Ligatures tested in the font. The text reads Café Orloff, followed by Whole
+milk](/images/liga.png)
+
+There is also a *localized alternates* (`locl`) feature that specifically
+targets the Dutch language and offers an IJ/ij digraph. It also offers an
+accented version (for specifying lexical stress).
+
+![Tests of the Dutch digraph ij tested. Top line: Brouwerij 't IJ. Bottom line:
+Voer de bij bij](/images/ij.png)
+
+In addition, this font also includes the
+[krul](https://en.wikipedia.org/wiki/Flourish_of_approval), mapped to `U+E000`.
+To type it, you can find it on Font Book on Mac, or do some kind of Windows
+thing if you're on Windows idk.
+
+![The words 'Goed gedaan!' followed by a Dutch flourish of
+approval](/images/krul.png)
+
+## Specimen
+
+I haven't made it yet.
+
+Pretty clearly this font works with everything:
+
+![The Dutch-language Wikipedia page for Hannah
+Arendt](/images/hannah-arendt.png)
