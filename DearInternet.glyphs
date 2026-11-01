@@ -13254,9 +13254,8 @@ width = 400;
 );
 },
 {
-color = 1;
 glyphname = r;
-lastChange = "2026-08-20 15:39:53 +0000";
+lastChange = "2026-11-01 17:39:27 +0000";
 layers = (
 {
 anchors = (
@@ -13693,9 +13692,8 @@ width = 600;
 );
 },
 {
-color = 3;
 glyphname = s;
-lastChange = "2026-08-22 19:54:26 +0000";
+lastChange = "2026-11-01 17:39:33 +0000";
 layers = (
 {
 anchors = (
@@ -13831,9 +13829,9 @@ width = 400;
 );
 },
 {
-color = 3;
+color = 6;
 glyphname = s.init;
-lastChange = "2026-08-19 11:51:05 +0000";
+lastChange = "2026-11-01 17:39:45 +0000";
 layers = (
 {
 anchors = (
@@ -17358,9 +17356,8 @@ width = 500;
 );
 },
 {
-color = 0;
 glyphname = z;
-lastChange = "2026-08-22 20:04:09 +0000";
+lastChange = "2026-11-01 17:40:10 +0000";
 layers = (
 {
 anchors = (
@@ -17927,133 +17924,6 @@ transform = "{1, 0, 0, 1, 100, 400}";
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
-}
-);
-},
-{
-color = 10;
-export = 0;
-glyphname = r.001;
-lastChange = "2026-08-20 15:37:28 +0000";
-layers = (
-{
-anchors = (
-{
-name = top;
-position = "{300, 600}";
-}
-);
-components = (
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 400, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 100}";
-},
-{
-alignment = -1;
-name = dot;
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-}
-);
-layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 500;
-}
-);
-},
-{
-color = 0;
-export = 0;
-glyphname = s.001;
-lastChange = "2026-08-19 10:59:36 +0000";
-layers = (
-{
-components = (
-{
-alignment = -1;
-name = dot;
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 400, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 300}";
-}
-);
-layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 500;
 }
 );
 },
@@ -22551,104 +22421,6 @@ width = 1000;
 }
 );
 unicode = E000;
-},
-{
-export = 0;
-glyphname = uniE000.001;
-lastChange = "2026-08-30 08:25:23 +0000";
-layers = (
-{
-components = (
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 500}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 500}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 500, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 500, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 600, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 700}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 500, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 600}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 600}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 700, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 400, 400}";
-}
-);
-layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 900;
-}
-);
 },
 {
 color = 6;
