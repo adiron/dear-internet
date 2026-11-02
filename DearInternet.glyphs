@@ -8,7 +8,8 @@ DisplayStrings = (
 "'",
 "/quoteleft '",
 "/quotedblright \"",
-"/quotedblleft"
+"/quotedblleft",
+"#Heading/space 1\012#1\012#2"
 );
 classes = (
 {
@@ -20028,6 +20029,99 @@ width = 700;
 unicode = 002A;
 },
 {
+glyphname = numbersign;
+lastChange = "2026-11-02 12:45:59 +0000";
+layers = (
+{
+components = (
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 200}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 700;
+}
+);
+unicode = 0023;
+},
+{
 glyphname = slash;
 lastChange = "2026-08-22 11:42:44 +0000";
 layers = (
@@ -22692,8 +22786,8 @@ W = 100;
 X = 100;
 Y = 100;
 Z = 100;
-quotesingle = 0;
 quoteright = 0;
+quotesingle = 0;
 };
 "@MMK_L_parentheses" = {
 "@MMK_R_parentheses" = 100;
