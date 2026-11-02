@@ -18,9 +18,9 @@ is protected if it contains paths, or if it directly references a primitive
 since decomposing leaves dot components behind. Only untouched placeholders
 get refreshed.
 
-    python3 make_positional.py pixcursive.glyphs
-    python3 make_positional.py pixcursive.glyphs --dry-run
-    python3 make_positional.py pixcursive.glyphs -o out.glyphs --no-colour
+    python3 scripts/make_positional.py sources/DearInternet.glyphs
+    python3 scripts/make_positional.py sources/DearInternet.glyphs --dry-run
+    python3 scripts/make_positional.py sources/DearInternet.glyphs -o out.glyphs --no-colour
 """
 
 import argparse

@@ -1,0 +1,6 @@
+# This is the official list of people who have contributed to this project.
+#
+# Names should be added to this file as:
+# Name or Organization <email address>
+
+Adi Ron <adi@adiron.me>
