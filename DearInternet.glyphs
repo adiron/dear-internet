@@ -1,5 +1,15 @@
 {
 .appVersion = "1365";
+DisplayStrings = (
+"slugs/space and/space such!/space I've/space I/space Ie\012The/space I've/space kjkj's\012Rho'sdf\012I've/space I/quoteright ve/space THEY'd\012you've\012who's/space to/space know\012M'lady!\012YOU'VE\012HE'S\012HE/quoteright S\012WHO'S\012BKJSK'row\012They'd/space sooner",
+"/quoteright",
+"/quoteright.medi",
+"/quotesingle.medi",
+"'",
+"/quoteleft '",
+"/quotedblright \"",
+"/quotedblleft"
+);
 classes = (
 {
 automatic = 1;
@@ -25,7 +35,7 @@ code = "languagesystem DFLT dflt;\012\012languagesystem latn dflt;\012languagesy
 name = Languagesystems;
 },
 {
-code = "# Latin positional forms. Generated: edit the script, not this.\012#\012# The cmap glyph is the MEDIAL form, carrying both an entry column\012# and an exit column. These lookups STRIP connectors at word edges,\012# so no .medi glyphs are needed. init/medi/fina/isol as OpenType\012# features never fire on Latin (every Latin letter is\012# Joining_Type=U), which is why this lives in calt, with rclt as the\012# fallback for when calt is switched off.\012\012@lc = [a b c d e f g h i j k l m n o p q r s t u v w x y z aacute abreve\012        acircumflex adieresis ae agrave amacron aogonek aring atilde cacute\012        ccaron ccedilla dcaron dcroat eacute ecaron ecircumflex edieresis\012        edotaccent egrave emacron eogonek eth fi gbreve gcommaaccent germandbls\012        iacute icircumflex idieresis idotless igrave ij imacron iogonek jdotless\012        kcommaaccent lacute lcaron lcommaaccent lslash nacute ncaron\012        ncommaaccent ntilde oacute ocircumflex odieresis oe ograve ohungarumlaut\012        omacron oslash otilde racute rcaron rcommaaccent sacute scaron scedilla\012        tcaron tcedilla thorn uacute ucircumflex udieresis ugrave uhungarumlaut\012        umacron uogonek uring wacute wcircumflex wdieresis wgrave yacute\012        ycircumflex ydieresis ygrave zacute zcaron zdotaccent];\012\012@lc_init = [a.init b.init c.init d.init e.init f.init g.init h.init i.init j.init\012             k.init l.init m.init n.init o.init p.init q.init r.init s.init t.init\012             u.init v.init w.init x.init y.init z.init aacute.init abreve.init\012             acircumflex.init adieresis.init ae.init agrave.init amacron.init\012             aogonek.init aring.init atilde.init cacute.init ccaron.init\012             ccedilla.init dcaron.init dcroat.init eacute.init ecaron.init\012             ecircumflex.init edieresis.init edotaccent.init egrave.init emacron.init\012             eogonek.init eth.init fi.init gbreve.init gcommaaccent.init\012             germandbls.init iacute.init icircumflex.init idieresis.init\012             idotless.init igrave.init ij.init imacron.init iogonek.init\012             jdotless.init kcommaaccent.init lacute.init lcaron.init\012             lcommaaccent.init lslash.init nacute.init ncaron.init ncommaaccent.init\012             ntilde.init oacute.init ocircumflex.init odieresis.init oe.init\012             ograve.init ohungarumlaut.init omacron.init oslash.init otilde.init\012             racute.init rcaron.init rcommaaccent.init sacute.init scaron.init\012             scedilla.init tcaron.init tcedilla.init thorn.init uacute.init\012             ucircumflex.init udieresis.init ugrave.init uhungarumlaut.init\012             umacron.init uogonek.init uring.init wacute.init wcircumflex.init\012             wdieresis.init wgrave.init yacute.init ycircumflex.init ydieresis.init\012             ygrave.init zacute.init zcaron.init zdotaccent.init];\012\012@lc_fina = [a.fina b.fina c.fina d.fina e.fina f.fina g.fina h.fina i.fina j.fina\012             k.fina l.fina m.fina n.fina o.fina p.fina q.fina r.fina s.fina t.fina\012             u.fina v.fina w.fina x.fina y.fina z.fina aacute.fina abreve.fina\012             acircumflex.fina adieresis.fina ae.fina agrave.fina amacron.fina\012             aogonek.fina aring.fina atilde.fina cacute.fina ccaron.fina\012             ccedilla.fina dcaron.fina dcroat.fina eacute.fina ecaron.fina\012             ecircumflex.fina edieresis.fina edotaccent.fina egrave.fina emacron.fina\012             eogonek.fina eth.fina fi.fina gbreve.fina gcommaaccent.fina\012             germandbls.fina iacute.fina icircumflex.fina idieresis.fina\012             idotless.fina igrave.fina ij.fina imacron.fina iogonek.fina\012             jdotless.fina kcommaaccent.fina lacute.fina lcaron.fina\012             lcommaaccent.fina lslash.fina nacute.fina ncaron.fina ncommaaccent.fina\012             ntilde.fina oacute.fina ocircumflex.fina odieresis.fina oe.fina\012             ograve.fina ohungarumlaut.fina omacron.fina oslash.fina otilde.fina\012             racute.fina rcaron.fina rcommaaccent.fina sacute.fina scaron.fina\012             scedilla.fina tcaron.fina tcedilla.fina thorn.fina uacute.fina\012             ucircumflex.fina udieresis.fina ugrave.fina uhungarumlaut.fina\012             umacron.fina uogonek.fina uring.fina wacute.fina wcircumflex.fina\012             wdieresis.fina wgrave.fina yacute.fina ycircumflex.fina ydieresis.fina\012             ygrave.fina zacute.fina zcaron.fina zdotaccent.fina];\012\012@lc_isol = [a.isol b.isol c.isol d.isol e.isol f.isol g.isol h.isol i.isol j.isol\012             k.isol l.isol m.isol n.isol o.isol p.isol q.isol r.isol s.isol t.isol\012             u.isol v.isol w.isol x.isol y.isol z.isol aacute.isol abreve.isol\012             acircumflex.isol adieresis.isol ae.isol agrave.isol amacron.isol\012             aogonek.isol aring.isol atilde.isol cacute.isol ccaron.isol\012             ccedilla.isol dcaron.isol dcroat.isol eacute.isol ecaron.isol\012             ecircumflex.isol edieresis.isol edotaccent.isol egrave.isol emacron.isol\012             eogonek.isol eth.isol fi.isol gbreve.isol gcommaaccent.isol\012             germandbls.isol iacute.isol icircumflex.isol idieresis.isol\012             idotless.isol igrave.isol ij.isol imacron.isol iogonek.isol\012             jdotless.isol kcommaaccent.isol lacute.isol lcaron.isol\012             lcommaaccent.isol lslash.isol nacute.isol ncaron.isol ncommaaccent.isol\012             ntilde.isol oacute.isol ocircumflex.isol odieresis.isol oe.isol\012             ograve.isol ohungarumlaut.isol omacron.isol oslash.isol otilde.isol\012             racute.isol rcaron.isol rcommaaccent.isol sacute.isol scaron.isol\012             scedilla.isol tcaron.isol tcedilla.isol thorn.isol uacute.isol\012             ucircumflex.isol udieresis.isol ugrave.isol uhungarumlaut.isol\012             umacron.isol uogonek.isol uring.isol wacute.isol wcircumflex.isol\012             wdieresis.isol wgrave.isol yacute.isol ycircumflex.isol ydieresis.isol\012             ygrave.isol zacute.isol zcaron.isol zdotaccent.isol];\012\012# quotesingle is isolated by default; it becomes medial only when\012# sandwiched between lowercase letters. It never acts as a joining trigger.\012@qs = [quotesingle];\012\012lookup quoteMedi {\012    lookupflag IgnoreMarks;\012    sub @lc quotesingle' @lc by quotesingle.medi;\012} quoteMedi;\012\012# Connecting capitals, from the 'con-cap' right kern group.\012@uc_exit = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring\012            Atilde C Cacute Ccaron Ccedilla E Eacute Ecaron Ecircumflex Edieresis\012            Edotaccent Egrave Emacron Eogonek G Gbreve Gcommaaccent H IJ J M N\012            Nacute Ncaron Ncommaaccent Ntilde Q R Racute Rcaron Rcommaaccent U\012            Uacute Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring\012            W Wacute Wcircumflex Wdieresis Wgrave Y Yacute Ycircumflex Ydieresis\012            Ygrave Z Zacute Zcaron Zdotaccent];\012\012# Offers a connection rightwards: the next letter keeps its entry.\012@hasExit = [@lc @lc_init @uc_exit];\012\012# Accepts a connection leftwards: the previous letter keeps its exit.\012@hasEntry = [@lc @lc_fina];\012\012lookup stripEntry {\012    lookupflag IgnoreMarks;\012    ignore sub @hasExit @lc';\012    sub @lc' by @lc_init;\012} stripEntry;\012\012lookup stripExit {\012    lookupflag IgnoreMarks;\012    ignore sub @lc' @hasEntry;\012    ignore sub @lc_init' @hasEntry;\012    sub @lc' by @lc_fina;\012    sub @lc_init' by @lc_isol;\012} stripExit;";
+code = "# Latin positional forms. Generated: edit the script, not this.\012#\012# The cmap glyph is the MEDIAL form, carrying both an entry column\012# and an exit column. These lookups STRIP connectors at word edges,\012# so no .medi glyphs are needed. init/medi/fina/isol as OpenType\012# features never fire on Latin (every Latin letter is\012# Joining_Type=U), which is why this lives in calt, with rclt as the\012# fallback for when calt is switched off.\012\012@lc = [a b c d e f g h i j k l m n o p q r s t u v w x y z aacute abreve\012        acircumflex adieresis ae agrave amacron aogonek aring atilde cacute\012        ccaron ccedilla dcaron dcroat eacute ecaron ecircumflex edieresis\012        edotaccent egrave emacron eogonek eth fi gbreve gcommaaccent germandbls\012        iacute icircumflex idieresis idotless igrave ij imacron iogonek jdotless\012        kcommaaccent lacute lcaron lcommaaccent lslash nacute ncaron\012        ncommaaccent ntilde oacute ocircumflex odieresis oe ograve ohungarumlaut\012        omacron oslash otilde racute rcaron rcommaaccent sacute scaron scedilla\012        tcaron tcedilla thorn uacute ucircumflex udieresis ugrave uhungarumlaut\012        umacron uogonek uring wacute wcircumflex wdieresis wgrave yacute\012        ycircumflex ydieresis ygrave zacute zcaron zdotaccent];\012\012@lc_init = [a.init b.init c.init d.init e.init f.init g.init h.init i.init j.init\012             k.init l.init m.init n.init o.init p.init q.init r.init s.init t.init\012             u.init v.init w.init x.init y.init z.init aacute.init abreve.init\012             acircumflex.init adieresis.init ae.init agrave.init amacron.init\012             aogonek.init aring.init atilde.init cacute.init ccaron.init\012             ccedilla.init dcaron.init dcroat.init eacute.init ecaron.init\012             ecircumflex.init edieresis.init edotaccent.init egrave.init emacron.init\012             eogonek.init eth.init fi.init gbreve.init gcommaaccent.init\012             germandbls.init iacute.init icircumflex.init idieresis.init\012             idotless.init igrave.init ij.init imacron.init iogonek.init\012             jdotless.init kcommaaccent.init lacute.init lcaron.init\012             lcommaaccent.init lslash.init nacute.init ncaron.init ncommaaccent.init\012             ntilde.init oacute.init ocircumflex.init odieresis.init oe.init\012             ograve.init ohungarumlaut.init omacron.init oslash.init otilde.init\012             racute.init rcaron.init rcommaaccent.init sacute.init scaron.init\012             scedilla.init tcaron.init tcedilla.init thorn.init uacute.init\012             ucircumflex.init udieresis.init ugrave.init uhungarumlaut.init\012             umacron.init uogonek.init uring.init wacute.init wcircumflex.init\012             wdieresis.init wgrave.init yacute.init ycircumflex.init ydieresis.init\012             ygrave.init zacute.init zcaron.init zdotaccent.init];\012\012@lc_fina = [a.fina b.fina c.fina d.fina e.fina f.fina g.fina h.fina i.fina j.fina\012             k.fina l.fina m.fina n.fina o.fina p.fina q.fina r.fina s.fina t.fina\012             u.fina v.fina w.fina x.fina y.fina z.fina aacute.fina abreve.fina\012             acircumflex.fina adieresis.fina ae.fina agrave.fina amacron.fina\012             aogonek.fina aring.fina atilde.fina cacute.fina ccaron.fina\012             ccedilla.fina dcaron.fina dcroat.fina eacute.fina ecaron.fina\012             ecircumflex.fina edieresis.fina edotaccent.fina egrave.fina emacron.fina\012             eogonek.fina eth.fina fi.fina gbreve.fina gcommaaccent.fina\012             germandbls.fina iacute.fina icircumflex.fina idieresis.fina\012             idotless.fina igrave.fina ij.fina imacron.fina iogonek.fina\012             jdotless.fina kcommaaccent.fina lacute.fina lcaron.fina\012             lcommaaccent.fina lslash.fina nacute.fina ncaron.fina ncommaaccent.fina\012             ntilde.fina oacute.fina ocircumflex.fina odieresis.fina oe.fina\012             ograve.fina ohungarumlaut.fina omacron.fina oslash.fina otilde.fina\012             racute.fina rcaron.fina rcommaaccent.fina sacute.fina scaron.fina\012             scedilla.fina tcaron.fina tcedilla.fina thorn.fina uacute.fina\012             ucircumflex.fina udieresis.fina ugrave.fina uhungarumlaut.fina\012             umacron.fina uogonek.fina uring.fina wacute.fina wcircumflex.fina\012             wdieresis.fina wgrave.fina yacute.fina ycircumflex.fina ydieresis.fina\012             ygrave.fina zacute.fina zcaron.fina zdotaccent.fina];\012\012@lc_isol = [a.isol b.isol c.isol d.isol e.isol f.isol g.isol h.isol i.isol j.isol\012             k.isol l.isol m.isol n.isol o.isol p.isol q.isol r.isol s.isol t.isol\012             u.isol v.isol w.isol x.isol y.isol z.isol aacute.isol abreve.isol\012             acircumflex.isol adieresis.isol ae.isol agrave.isol amacron.isol\012             aogonek.isol aring.isol atilde.isol cacute.isol ccaron.isol\012             ccedilla.isol dcaron.isol dcroat.isol eacute.isol ecaron.isol\012             ecircumflex.isol edieresis.isol edotaccent.isol egrave.isol emacron.isol\012             eogonek.isol eth.isol fi.isol gbreve.isol gcommaaccent.isol\012             germandbls.isol iacute.isol icircumflex.isol idieresis.isol\012             idotless.isol igrave.isol ij.isol imacron.isol iogonek.isol\012             jdotless.isol kcommaaccent.isol lacute.isol lcaron.isol\012             lcommaaccent.isol lslash.isol nacute.isol ncaron.isol ncommaaccent.isol\012             ntilde.isol oacute.isol ocircumflex.isol odieresis.isol oe.isol\012             ograve.isol ohungarumlaut.isol omacron.isol oslash.isol otilde.isol\012             racute.isol rcaron.isol rcommaaccent.isol sacute.isol scaron.isol\012             scedilla.isol tcaron.isol tcedilla.isol thorn.isol uacute.isol\012             ucircumflex.isol udieresis.isol ugrave.isol uhungarumlaut.isol\012             umacron.isol uogonek.isol uring.isol wacute.isol wcircumflex.isol\012             wdieresis.isol wgrave.isol yacute.isol ycircumflex.isol ydieresis.isol\012             ygrave.isol zacute.isol zcaron.isol zdotaccent.isol];\012\012# Connecting capitals, from the 'con-cap' right kern group.\012@uc_exit = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring\012            Atilde C Cacute Ccaron Ccedilla E Eacute Ecaron Ecircumflex Edieresis\012            Edotaccent Egrave Emacron Eogonek G Gbreve Gcommaaccent H IJ J M N\012            Nacute Ncaron Ncommaaccent Ntilde Q R Racute Rcaron Rcommaaccent U\012            Uacute Ucircumflex Udieresis Ugrave Uhungarumlaut Umacron Uogonek Uring\012            W Wacute Wcircumflex Wdieresis Wgrave Y Yacute Ycircumflex Ydieresis\012            Ygrave Z Zacute Zcaron Zdotaccent];\012\012# Quotes are isolated by default; they become medial only when\012# sandwiched between a connecting letter (lowercase or connecting\012# capital) and a lowercase letter. They never act as a joining trigger.\012@qs = [quotesingle quoteright];\012@qs_medi = [quotesingle.medi quoteright.medi];\012\012lookup quoteMedi {\012    lookupflag IgnoreMarks;\012    sub [@lc @uc_exit] @qs' @lc by @qs_medi;\012} quoteMedi;\012\012# Offers a connection rightwards: the next letter keeps its entry.\012@hasExit = [@lc @lc_init @qs_medi @uc_exit];\012\012# Accepts a connection leftwards: the previous letter keeps its exit.\012@hasEntry = [@lc @lc_fina @qs_medi];\012\012lookup stripEntry {\012    lookupflag IgnoreMarks;\012    ignore sub @hasExit @lc';\012    sub @lc' by @lc_init;\012} stripEntry;\012\012lookup stripExit {\012    lookupflag IgnoreMarks;\012    ignore sub @lc' @hasEntry;\012    ignore sub @lc_init' @hasEntry;\012    sub @lc' by @lc_fina;\012    sub @lc_init' by @lc_isol;\012} stripExit;";
 name = positional;
 }
 );
@@ -8667,7 +8677,7 @@ width = 500;
 {
 color = 6;
 glyphname = h.init;
-lastChange = "2026-08-22 08:03:40 +0000";
+lastChange = "2026-11-02 11:02:42 +0000";
 layers = (
 {
 components = (
@@ -13767,7 +13777,7 @@ unicode = 0073;
 {
 color = 6;
 glyphname = s.fina;
-lastChange = "2026-08-20 18:35:16 +0000";
+lastChange = "2026-11-01 17:48:48 +0000";
 layers = (
 {
 anchors = (
@@ -13824,7 +13834,7 @@ transform = "{1, 0, 0, 1, 300, 400}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 500;
 }
 );
 },
@@ -15775,7 +15785,7 @@ width = 500;
 {
 color = 6;
 glyphname = v.init;
-lastChange = "2026-08-19 14:51:45 +0000";
+lastChange = "2026-11-02 11:20:27 +0000";
 layers = (
 {
 components = (
@@ -15836,7 +15846,7 @@ transform = "{1, 0, 0, 1, 400, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 500;
+width = 400;
 }
 );
 },
@@ -20451,8 +20461,118 @@ width = 500;
 unicode = 005F;
 },
 {
+glyphname = quotedblleft;
+lastChange = "2026-11-02 11:25:24 +0000";
+layers = (
+{
+components = (
+{
+name = quoteleft;
+transform = "{1, 0, 0, 1, 200, -100}";
+},
+{
+name = quoteleft;
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 600;
+}
+);
+unicode = 201C;
+},
+{
+glyphname = quotedblright;
+lastChange = "2026-11-02 11:25:10 +0000";
+layers = (
+{
+components = (
+{
+name = quoteright;
+transform = "{1, 0, 0, 1, 200, -100}";
+},
+{
+name = quoteright;
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 600;
+}
+);
+unicode = 201D;
+},
+{
+glyphname = quoteleft;
+lastChange = "2026-11-02 11:21:57 +0000";
+layers = (
+{
+components = (
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 800}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 600}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 400;
+}
+);
+unicode = 2018;
+},
+{
+glyphname = quoteright;
+lastChange = "2026-11-02 11:19:38 +0000";
+layers = (
+{
+components = (
+{
+name = quotesingle;
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 400;
+}
+);
+leftKerningGroup = quotesingle;
+rightKerningGroup = quotesingle;
+unicode = 2019;
+},
+{
+color = 6;
+glyphname = quoteright.medi;
+lastChange = "2026-11-02 10:59:57 +0000";
+layers = (
+{
+components = (
+{
+name = quoteright;
+transform = "{1, 0, 0, 1, -100, 0}";
+},
+{
+name = dot;
+},
+{
+name = dot;
+transform = "{1, 0, 0, 1, 100, 0}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 200;
+}
+);
+},
+{
 glyphname = quotedbl;
-lastChange = "2026-08-19 15:32:07 +0000";
+lastChange = "2026-11-02 11:24:31 +0000";
 layers = (
 {
 components = (
@@ -20465,14 +20585,14 @@ transform = "{1, 0, 0, 1, 200, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 600;
 }
 );
 unicode = 0022;
 },
 {
 glyphname = quotesingle;
-lastChange = "2026-08-30 07:34:04 +0000";
+lastChange = "2026-11-02 11:19:53 +0000";
 layers = (
 {
 components = (
@@ -20496,6 +20616,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = quotesingle;
+rightKerningGroup = quotesingle;
 unicode = 0027;
 },
 {
@@ -22545,6 +22667,7 @@ F = -100;
 o = -100;
 };
 "@MMK_L_con-cap" = {
+"@MMK_R_quotesingle" = -100;
 A = 100;
 B = 100;
 C = 100;
@@ -22569,9 +22692,19 @@ W = 100;
 X = 100;
 Y = 100;
 Z = 100;
+quotesingle = 0;
+quoteright = 0;
 };
 "@MMK_L_parentheses" = {
 "@MMK_R_parentheses" = 100;
+};
+"@MMK_L_quotesingle" = {
+"@MMK_R_singlequote" = -100;
+v.init = -100;
+};
+I = {
+"@MMK_R_quotesingle" = -100;
+"@MMK_R_singlequote" = -100;
 };
 K = {
 J = 100;
@@ -22580,9 +22713,13 @@ L = 100;
 L = {
 M = -100;
 };
+O = {
+"@MMK_R_quotesingle" = -100;
+};
 T = {
 H = 100;
 U = 100;
+h.init = 100;
 };
 W = {
 "@MMK_R_-100" = -100;
@@ -22594,5 +22731,5 @@ t.isol = -100;
 };
 unitsPerEm = 1000;
 versionMajor = 1;
-versionMinor = 0;
+versionMinor = 1;
 }

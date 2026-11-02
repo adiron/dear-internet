@@ -31,7 +31,8 @@ import sys
 import unicodedata
 
 SUFFIXES = ("init", "fina", "isol")
-LOWERCASE = list(string.ascii_lowercase) + ["quotesingle"]
+QUOTES = ("quotesingle", "quoteright")  # quoteright: smart-quoted apostrophe
+LOWERCASE = list(string.ascii_lowercase) + list(QUOTES)
 MARK_COLOUR = 6          # light blue; --no-colour to skip
 PREFIX_NAME = "positional"
 EXIT_GROUP = "con-cap"   # right kern group listing the connecting capitals
@@ -365,9 +366,11 @@ def wrap(names, indent):
 
 
 def build_prefix_code(bases, uc_exit):
-    # quotesingle is special: it can be a target (isolated or medial), but
-    # it must never act as the left/right joining trigger for Latin letters.
-    letters = [b for b in bases if b != "quotesingle"]
+    # Quotes are special: they can be a target (isolated or medial), but
+    # they must never act as the left/right joining trigger for Latin letters.
+    letters = [b for b in bases if b not in QUOTES]
+    quotes = [q for q in QUOTES if q in bases]
+    quotes_medi = ["%s.medi" % q for q in quotes]
 
     def cls(name, suffix=None):
         names = [b if suffix is None else "%s.%s" % (b, suffix) for b in letters]
@@ -387,24 +390,26 @@ def build_prefix_code(bases, uc_exit):
         cls("lc_init", "init"), "",
         cls("lc_fina", "fina"), "",
         cls("lc_isol", "isol"), "",
-        "# quotesingle is isolated by default; it becomes medial only when",
-        "# sandwiched between lowercase letters. It never acts as a joining trigger.",
-        "@qs = [quotesingle];",
-        "",
-        "lookup quoteMedi {",
-        "    lookupflag IgnoreMarks;",
-        "    sub @lc quotesingle' @lc by quotesingle.medi;",
-        "} quoteMedi;",
-        "",
         "# Connecting capitals, from the '%s' right kern group." % EXIT_GROUP,
         ("@uc_exit = [%s];" % wrap(uc_exit, 12)) if uc_exit
         else "# (no members, so no @uc_exit class)",
         "",
+        "# Quotes are isolated by default; they become medial only when",
+        "# sandwiched between a connecting letter (lowercase or connecting",
+        "# capital) and a lowercase letter. They never act as a joining trigger.",
+        "@qs = [%s];" % " ".join(quotes),
+        "@qs_medi = [%s];" % " ".join(quotes_medi),
+        "",
+        "lookup quoteMedi {",
+        "    lookupflag IgnoreMarks;",
+        "    sub [@lc%s] @qs' @lc by @qs_medi;" % (" @uc_exit" if uc_exit else ""),
+        "} quoteMedi;",
+        "",
         "# Offers a connection rightwards: the next letter keeps its entry.",
-        "@hasExit = [@lc @lc_init%s];" % (" @uc_exit" if uc_exit else ""),
+        "@hasExit = [@lc @lc_init @qs_medi%s];" % (" @uc_exit" if uc_exit else ""),
         "",
         "# Accepts a connection leftwards: the previous letter keeps its exit.",
-        "@hasEntry = [@lc @lc_fina];",
+        "@hasEntry = [@lc @lc_fina @qs_medi];",
         "",
         "lookup stripEntry {",
         "    lookupflag IgnoreMarks;",
@@ -571,9 +576,9 @@ def main():
 
     # plain bases first so accent recipes can see freshly planned variants
     for base in sorted(bases, key=lambda b: letter_components(glyphs, b, mids[0]) > 0):
-        # quotesingle is special: the unsuffixed glyph is its isolated form,
+        # Quotes are special: the unsuffixed glyph is the isolated form,
         # and only a .medi variant is generated for the between-letter case.
-        suffixes = ("medi",) if base == "quotesingle" else SUFFIXES
+        suffixes = ("medi",) if base in QUOTES else SUFFIXES
         for suffix in suffixes:
             name = "%s.%s" % (base, suffix)
 
