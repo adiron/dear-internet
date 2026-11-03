@@ -8,9 +8,11 @@ Set up Latin positional forms in a Glyphs 2 .glyphs file.
    offset corrected for however far a.init was shifted.
 2. Writes the OpenType feature code: a self-contained 'positional' prefix
    holding the glyph classes and both lookups, plus manual calt and rclt.
+   Also refreshes the automatic init, medi, fina and isol features. They
+   don't fire on their own for Latin, but they let users force a form.
 
 The cmap glyph is treated as the MEDIAL form, so the lookups strip
-connectors at word edges rather than adding them. No .medi glyphs.
+connectors at word edges rather than adding them. Only the apostrophes get .medi glyphs.
 
 SAFE TO RE-RUN. Any glyph you have actually drawn is left untouched: a glyph
 is protected if it contains paths, or if it directly references a primitive
@@ -35,6 +37,7 @@ QUOTES = ("quotesingle", "quoteright")  # quoteright: smart-quoted apostrophe
 LOWERCASE = list(string.ascii_lowercase) + list(QUOTES)
 MARK_COLOUR = 6          # light blue; --no-colour to skip
 PREFIX_NAME = "positional"
+POSITIONAL_FEATURES = ("init", "medi", "fina", "isol")
 EXIT_GROUP = "con-cap"   # right kern group listing the connecting capitals
 GRID = 100               # pixel grid, for exit detection and shift search
 MAX_SHIFT = 3            # search +/- this many grid units when matching shapes
@@ -447,7 +450,7 @@ def rebuild_array(txt, key, items, insert_before="\nfontMaster = ("):
     return txt[:at] + "\n%s = (%s);" % (key, body) + txt[at:]
 
 
-def write_features(txt, bases, uc_exit, log):
+def write_features(txt, bases, uc_exit, glyph_order, log):
     arr = find_array(txt, "featurePrefixes")
     prefixes = split_items(txt[arr[1]:arr[2]]) if arr else []
     prefixes = [p for p in prefixes if item_name(p) != PREFIX_NAME]
@@ -456,35 +459,35 @@ def write_features(txt, bases, uc_exit, log):
     log.append("prefix '%s': 6 classes, 2 lookups, %d bases"
                % (PREFIX_NAME, len(bases)))
 
+    # init/medi/fina/isol never fire on their own for Latin, but they let
+    # users force a form, so keep them in sync with the glyphs, the way
+    # Glyphs writes its automatic features.
+    positional, names = {}, set(glyph_order)
+    for suffix in POSITIONAL_FEATURES:
+        subs = ["sub %s by %s.%s;" % (n, n, suffix) for n in glyph_order
+                if "%s.%s" % (n, suffix) in names]
+        if subs:
+            positional[suffix] = make_item(suffix, "\n".join(subs) + "\n",
+                                           automatic=True)
+
     arr = find_array(txt, "features")
     feats = split_items(txt[arr[1]:arr[2]]) if arr else []
-    dropped, kept = [], []
+    kept = []
     for f in feats:
         n = item_name(f)
-        if n in ("init", "medi", "fina", "isol"):
-            dropped.append(n)
-            continue
         if n in ("calt", "rclt"):
             continue
-        if n == "aalt":
-            m = re.search(r"\ncode = (.*?);\nname = ", f, re.S)
-            if m:
-                code = unquote_code(m.group(1))
-                clean = [l for l in code.split("\n")
-                         if l.strip() not in ("feature init;", "feature medi;",
-                                              "feature fina;", "feature isol;")]
-                if len(clean) != len(code.split("\n")):
-                    log.append("aalt: dropped references to removed features")
-                f = make_item("aalt", "\n".join(clean),
-                              automatic="automatic = 1;" in f)
+        if n in POSITIONAL_FEATURES:
+            if n in positional:
+                kept.append(positional.pop(n))
+            continue
         kept.append(f)
+    kept += [positional[s] for s in POSITIONAL_FEATURES if s in positional]
 
     kept.append(make_item("calt", FEATURE_BODY))
     kept.append(make_item("rclt", FEATURE_BODY))
     txt = rebuild_array(txt, "features", kept)
-    if dropped:
-        log.append("removed auto features that never fire on Latin: %s"
-                   % ", ".join(sorted(set(dropped))))
+    log.append("refreshed automatic init, medi, fina and isol")
     log.append("wrote manual calt and rclt at the end of the feature list")
     return txt
 
@@ -633,7 +636,7 @@ def main():
 
     log = []
     if not args.no_features:
-        txt = write_features(txt, bases, uc_exit, log)
+        txt = write_features(txt, bases, uc_exit, order + created, log)
         print("\nfeatures:")
         for line in log:
             print("   " + line)

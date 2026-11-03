@@ -21,8 +21,8 @@ cursive-like interactions:
 by 'sessions'.](documentation/images/positional.png)
 
 > [!TIP]
-> Tip: there are `isol`/`fina`/`init` features to access those forms
-> specifically if desired, but those are not really useful for much.
+> Tip: there are `isol`/`fina`/`init` features to force those forms
+> specifically if desired, for example to break a join by hand.
 
 The *standard ligatures* feature (`liga`) includes various ligatures that are
 quite standard *in handwriting*, such as combining `o` with `f`. Namely:
