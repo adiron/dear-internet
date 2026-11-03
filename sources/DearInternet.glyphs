@@ -1,8 +1,8 @@
 {
 .appVersion = "1365";
 DisplayStrings = (
-"slugs/space and/space such!/space I've/space I/space Ie\012The/space I've/space kjkj's\012Rho'sdf\012I've/space I/quoteright ve/space THEY'd\012you've\012who's/space to/space know\012M'lady!\012YOU'VE\012HE'S\012HE/quoteright S\012WHO'S\012BKJSK'row\012They'd/space sooner",
-"/quoteright",
+"slugs/space and/space such!/space I've/space I/space Ie\012The/space I've/space kjkj's\012Rho'sdf\012for/space real/space though/space f/space \012I've/space I/quoteright ve/space THEY'd\012you've\012who's/space to/space know\012M'lady!\012YOU'VE\012HE'S\012HE/quoteright S\012WHO'S\012BKJSK'row\012They'd/space sooner\012the/space quick/space brown/space fox/space jumps/space over/space the/space lazy/space dog.\012coc/scedilla oç/scaron",
+"/s.fina/scaron.fina/sacute.fina/scedilla.fina",
 "/quoteright.medi",
 "/quotesingle.medi",
 "'",
@@ -8026,44 +8026,19 @@ width = 400;
 },
 {
 glyphname = f.init;
-lastChange = "2026-08-19 14:52:49 +0000";
+lastChange = "2026-11-03 15:48:08 +0000";
 layers = (
 {
 components = (
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 0, 300}";
+transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, -100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 500}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
+transform = "{1, 0, 0, 1, 200, -100}";
 },
 {
 alignment = -1;
@@ -8073,50 +8048,76 @@ transform = "{1, 0, 0, 1, 100, 200}";
 {
 alignment = -1;
 name = dot;
+transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
+transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
+transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 700}";
+transform = "{1, 0, 0, 1, 100, 600}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 0, -100}";
+transform = "{1, 0, 0, 1, 200, 200}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 0, -200}";
+transform = "{1, 0, 0, 1, 100, 0}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
+transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
+transform = "{1, 0, 0, 1, 300, 600}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 0}";
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, -100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, -200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 300;
+width = 400;
 }
 );
 },
@@ -14236,6 +14237,7 @@ unicode = 015B;
 {
 color = 6;
 glyphname = sacute.fina;
+lastChange = "2026-11-03 15:50:56 +0000";
 layers = (
 {
 components = (
@@ -14250,7 +14252,7 @@ transform = "{1, 0, 0, 1, 200, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 500;
 }
 );
 },
@@ -14318,6 +14320,7 @@ unicode = 0161;
 {
 color = 6;
 glyphname = scaron.fina;
+lastChange = "2026-11-03 15:50:43 +0000";
 layers = (
 {
 components = (
@@ -14332,7 +14335,7 @@ transform = "{1, 0, 0, 1, 100, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 500;
 }
 );
 },
@@ -14482,6 +14485,7 @@ width = 300;
 {
 color = 6;
 glyphname = scedilla.fina;
+lastChange = "2026-11-03 15:51:27 +0000";
 layers = (
 {
 components = (
@@ -14492,11 +14496,11 @@ name = s.fina;
 {
 alignment = -1;
 name = cedillacomb;
-transform = "{1, 0, 0, 1, 300, 0}";
+transform = "{1, 0, 0, 1, 200, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 500;
 }
 );
 },
@@ -14525,6 +14529,7 @@ width = 400;
 {
 color = 6;
 glyphname = scedilla.isol;
+lastChange = "2026-11-03 15:49:21 +0000";
 layers = (
 {
 components = (
@@ -14535,7 +14540,7 @@ name = s.isol;
 {
 alignment = -1;
 name = cedillacomb;
-transform = "{1, 0, 0, 1, 200, 0}";
+transform = "{1, 0, 0, 1, 100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
