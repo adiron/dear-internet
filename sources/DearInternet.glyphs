@@ -9,7 +9,7 @@ DisplayStrings = (
 "/quoteleft '",
 "/quotedblright \"",
 "/quotedblleft",
-"#Heading/space 1\012#1\012#2"
+"#Heading/space 1\012#1\012#2\012/quotedblleft Hello/quotedblright"
 );
 classes = (
 {
@@ -3562,6 +3562,7 @@ unicode = 015E;
 },
 {
 glyphname = Scommaaccent;
+lastChange = "2026-11-03 14:17:39 +0000";
 layers = (
 {
 components = (
@@ -3570,6 +3571,7 @@ name = S;
 },
 {
 name = commaaccentcomb;
+transform = "{1, 0, 0, 1, -100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -14398,6 +14400,7 @@ unicode = 015F;
 },
 {
 glyphname = scommaaccent;
+lastChange = "2026-11-03 14:17:39 +0000";
 layers = (
 {
 components = (
@@ -14406,6 +14409,7 @@ name = s;
 },
 {
 name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -14427,6 +14431,7 @@ name = s.fina;
 {
 alignment = -1;
 name = commaaccentcomb;
+transform = "{1, 0, 0, 1, 100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -14447,7 +14452,6 @@ name = s.init;
 {
 alignment = -1;
 name = commaaccentcomb;
-transform = "{1, 0, 0, 1, -100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -14468,7 +14472,6 @@ name = s.isol;
 {
 alignment = -1;
 name = commaaccentcomb;
-transform = "{1, 0, 0, 1, -100, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
