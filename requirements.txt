@@ -1,2 +1,2 @@
 gftools
-fontbakery
+fontbakery[googlefonts]>=1.1
