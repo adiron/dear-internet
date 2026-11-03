@@ -23441,12 +23441,11 @@ quotesingle = 0;
 "@MMK_R_parentheses" = 100;
 };
 "@MMK_L_quotesingle" = {
-"@MMK_R_singlequote" = -100;
+"@MMK_R_quotesingle" = -100;
 v.init = -100;
 };
 I = {
 "@MMK_R_quotesingle" = -100;
-"@MMK_R_singlequote" = -100;
 };
 K = {
 J = 100;
