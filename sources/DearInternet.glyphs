@@ -1998,6 +1998,12 @@ glyphname = J;
 lastChange = "2026-08-22 20:38:49 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{300, 900}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -7098,7 +7104,7 @@ components = (
 name = d;
 },
 {
-name = quotesingle;
+name = caroncomb.alt;
 transform = "{1, 0, 0, 1, 400, 300}";
 }
 );
@@ -9728,6 +9734,7 @@ width = 300;
 );
 },
 {
+export = 0;
 glyphname = idotaccent;
 layers = (
 {
@@ -10086,6 +10093,12 @@ glyphname = j;
 lastChange = "2026-08-18 13:48:49 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{200, 800}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -10169,6 +10182,12 @@ glyphname = j.init;
 lastChange = "2026-08-18 16:00:57 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{200, 800}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -10232,6 +10251,12 @@ glyphname = j.isol;
 lastChange = "2026-08-19 11:34:33 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{200, 800}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -18538,6 +18563,12 @@ glyphname = f_f.001;
 lastChange = "2026-08-22 16:47:15 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+position = "{400, 0}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -18731,6 +18762,12 @@ glyphname = f_f.002;
 lastChange = "2026-08-22 16:49:09 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+position = "{300, 0}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -18919,6 +18956,12 @@ glyphname = fi;
 lastChange = "2026-08-19 06:49:43 +0000";
 layers = (
 {
+anchors = (
+{
+name = caret_1;
+position = "{400, 0}";
+}
+);
 components = (
 {
 alignment = -1;
@@ -19101,6 +19144,10 @@ layers = (
 {
 anchors = (
 {
+name = caret_1;
+position = "{600, 0}";
+},
+{
 name = top;
 position = "{300, 600}";
 }
@@ -19179,6 +19226,10 @@ layers = (
 {
 anchors = (
 {
+name = caret_1;
+position = "{500, 0}";
+},
+{
 name = top;
 position = "{200, 600}";
 }
@@ -19211,6 +19262,14 @@ lastChange = "2026-08-23 07:07:39 +0000";
 layers = (
 {
 anchors = (
+{
+name = caret_1;
+position = "{600, 0}";
+},
+{
+name = caret_2;
+position = "{1000, 0}";
+},
 {
 name = top;
 position = "{300, 600}";
@@ -19290,6 +19349,14 @@ layers = (
 {
 anchors = (
 {
+name = caret_1;
+position = "{500, 0}";
+},
+{
+name = caret_2;
+position = "{900, 0}";
+},
+{
 name = top;
 position = "{200, 600}";
 }
@@ -19321,6 +19388,10 @@ lastChange = "2026-08-22 20:47:34 +0000";
 layers = (
 {
 anchors = (
+{
+name = caret_1;
+position = "{500, 0}";
+},
 {
 name = top;
 position = "{300, 600}";
@@ -19435,6 +19506,10 @@ lastChange = "2026-08-23 07:48:17 +0000";
 layers = (
 {
 anchors = (
+{
+name = caret_1;
+position = "{400, 0}";
+},
 {
 name = top;
 position = "{200, 600}";
@@ -24208,6 +24283,39 @@ width = 300;
 }
 );
 unicode = 030C;
+},
+{
+color = 8;
+glyphname = caroncomb.alt;
+layers = (
+{
+anchors = (
+{
+name = _top;
+position = "{200, 700}";
+}
+);
+components = (
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 800}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 600}";
+}
+);
+layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
+width = 0;
+}
+);
 },
 {
 glyphname = caron;
