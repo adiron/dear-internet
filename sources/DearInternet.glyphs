@@ -26,7 +26,9 @@ DisplayStrings = (
 "S$§2",
 oofffooffofofooffofolololfofofololoflo,
 "1±2",
-"/lcaron alia"
+"/lcaron alia",
+"345678970,7\0120011223344556677889900\0127..77.71.2.3.45.6.578.90\0120.1.2.3.4.5.6.7.8.9.0\0120,1,2,3,4,5,6,7,8,9,0",
+"LD/space/Lacute D/space/Lcaron D/space/Lcommaaccent D/space L/Dcaron/space/Lacute/Dcaron/space/Lcaron/Dcaron/space/Lcommaaccent/Dcaron/space LM/space/Lacute M/space/Lcaron M/space/Lcommaaccent M"
 );
 classes = (
 {
@@ -2428,6 +2430,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-L";
+rightKerningGroup = "capital-L";
 unicode = 004C;
 },
 {
@@ -2449,6 +2452,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-L";
+rightKerningGroup = "capital-L";
 unicode = 0139;
 },
 {
@@ -2491,6 +2495,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-L";
+rightKerningGroup = "capital-L";
 unicode = 013B;
 },
 {
@@ -19990,7 +19995,7 @@ unicode = 00BA;
 },
 {
 glyphname = zero;
-lastChange = "2026-08-22 08:08:08 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20079,11 +20084,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0030;
 },
 {
 glyphname = one;
-lastChange = "2026-08-22 08:07:49 +0000";
+lastChange = "2026-11-04 15:59:22 +0000";
 layers = (
 {
 components = (
@@ -20142,11 +20148,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = number;
 unicode = 0031;
 },
 {
 glyphname = two;
-lastChange = "2026-08-22 08:07:49 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20219,11 +20226,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0032;
 },
 {
 glyphname = three;
-lastChange = "2026-08-22 08:07:49 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20292,11 +20300,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0033;
 },
 {
 glyphname = four;
-lastChange = "2026-08-22 08:07:49 +0000";
+lastChange = "2026-11-04 15:56:06 +0000";
 layers = (
 {
 components = (
@@ -20365,11 +20374,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0034;
 },
 {
 glyphname = five;
-lastChange = "2026-08-22 08:07:50 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20448,11 +20458,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0035;
 },
 {
 glyphname = six;
-lastChange = "2026-08-22 08:07:50 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20536,11 +20547,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0036;
 },
 {
 glyphname = seven;
-lastChange = "2026-08-23 07:12:56 +0000";
+lastChange = "2026-11-04 15:57:28 +0000";
 layers = (
 {
 components = (
@@ -20603,11 +20615,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0037;
 },
 {
 glyphname = eight;
-lastChange = "2026-08-22 08:07:50 +0000";
+lastChange = "2026-11-04 15:55:12 +0000";
 layers = (
 {
 components = (
@@ -20691,11 +20704,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0038;
 },
 {
 glyphname = nine;
-lastChange = "2026-08-22 08:07:50 +0000";
+lastChange = "2026-11-04 15:59:36 +0000";
 layers = (
 {
 components = (
@@ -20779,11 +20793,12 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = number;
 unicode = 0039;
 },
 {
 glyphname = period;
-lastChange = "2026-08-18 15:43:16 +0000";
+lastChange = "2026-11-04 15:57:58 +0000";
 layers = (
 {
 components = (
@@ -20801,7 +20816,7 @@ unicode = 002E;
 },
 {
 glyphname = comma;
-lastChange = "2026-08-18 13:41:32 +0000";
+lastChange = "2026-11-04 15:59:05 +0000";
 layers = (
 {
 components = (
@@ -22046,7 +22061,7 @@ width = 200;
 },
 {
 glyphname = space;
-lastChange = "2026-11-04 09:55:34 +0000";
+lastChange = "2026-11-04 16:08:45 +0000";
 layers = (
 {
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -25316,7 +25331,7 @@ keepAlternatesTogether = 1;
 kerning = {
 "75108526-1C95-4D95-AC49-621FCC68EF9F" = {
 "@MMK_L_P" = {
-F = -100;
+"@MMK_R_capital-F" = -100;
 };
 "@MMK_L_V" = {
 o = -100;
@@ -25327,12 +25342,14 @@ o = -100;
 h.init = 100;
 };
 "@MMK_L_con-cap" = {
+"@MMK_R_-100" = -100;
 "@MMK_R_capital-A" = 100;
 "@MMK_R_capital-B" = 0;
 "@MMK_R_capital-C" = 100;
 "@MMK_R_capital-D" = 0;
 "@MMK_R_capital-E" = 100;
 "@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-H" = 100;
 "@MMK_R_capital-I" = 100;
 "@MMK_R_capital-J" = 100;
@@ -25352,80 +25369,82 @@ h.init = 100;
 "@MMK_R_capital-Y" = 100;
 "@MMK_R_capital-Z" = 100;
 "@MMK_R_quotesingle" = -100;
+Idieresis = 100;
+OE = 100;
 quoteright = 0;
 quotesingle = 0;
+space = 0;
+};
+"@MMK_L_number" = {
+comma = -100;
+period = -100;
+two = 0;
 };
 "@MMK_L_parentheses" = {
 "@MMK_R_parentheses" = 100;
 };
 "@MMK_L_quotesingle" = {
 "@MMK_R_quotesingle" = -100;
+t.isol = -100;
 v.init = -100;
 };
-A = {
-Idieresis = 100;
-space = -100;
-};
-C = {
-OE = 100;
-};
 E = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Eacute = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Ecaron = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Ecircumflex = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Edieresis = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Edotaccent = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Egrave = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Emacron = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 Eogonek = {
-"@MMK_R_capital-G" = 100;
 "@MMK_R_capital-V" = 100;
 };
 I = {
 "@MMK_R_quotesingle" = -100;
 };
 K = {
-J = 100;
-L = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-L" = 100;
+};
+"@MMK_L_capital-L" = {
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-V" = -100;
 };
 L = {
-"@MMK_R_capital-V" = -100;
 "@MMK_R_quotesingle" = -300;
-D = -100;
-M = -100;
 };
 O = {
 "@MMK_R_quotesingle" = -100;
 };
-W = {
-"@MMK_R_-100" = -100;
+comma = {
+nine = 0;
+one = -100;
 };
-quotesingle = {
-t.isol = -100;
+period = {
+four = -100;
+one = -100;
+seven = 100;
+};
+seven = {
+comma = -300;
+period = -200;
 };
 };
 };
