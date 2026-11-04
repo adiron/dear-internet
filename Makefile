@@ -8,6 +8,9 @@ build: venv
 test: build
 	$(RUN) fontbakery check-googlefonts -l WARN --succinct fonts/ttf/*.ttf
 
+proof: build
+	$(RUN) python scripts/render_tests.py fonts/ttf/DearInternet-Regular.ttf tests/strings.txt tests/renders
+
 venv: $(VENV)/touchfile
 
 $(VENV)/touchfile: requirements.txt
@@ -18,4 +21,4 @@ $(VENV)/touchfile: requirements.txt
 clean:
 	rm -rf $(VENV) sources/instance_ufos
 
-.PHONY: build test venv clean
+.PHONY: build test proof venv clean

@@ -1,0 +1,173 @@
+# Test strings for scripts/render_tests.py. Run: make proof
+#
+# Each '## ' line starts a section, rendered to its own image in tests/renders/.
+# '@lang xx' sets the language and '@features +tag -tag' toggles features for
+# the section. Lines starting with '#' are comments.
+
+## Letters
+ABCDEFGHIJKLMNOPQRSTUVWXYZ
+ÀÁÂÃÄÅÆÇÈÉÊËÌÍÎÏÐÑÒÓÔÕÖØÙÚÛÜÝÞ
+ĀĂĄĆĊČĎĐĒĖĘĚĞĠĢĦĪĮİĲĶĹĻĽŁŃŅŇŌŐŒŔŖŘ
+ŚŞŠŢŤŪŮŰŲŴŶŸŹŻŽȘȚẀẂẄẞỲ
+abcdefghijklmnopqrstuvwxyz
+The quick brown fox jumps over the lazy dog.
+SPHINX OF BLACK QUARTZ, JUDGE MY VOW!
+Waltz, bad nymph, for quick jigs vex.
+Dear Internet, Hello World, Kind regards
+
+## Numbers and math
+0123456789
+1,234.56 + 7/8 = 0.875
+3 − 2 = 1    6 × 7 = 42    9 ÷ 3 = 3    ±5
+1 < 2 > 0    1 ≤ 2 ≥ 0    1 ≠ 2    x ≈ 3.14
+50% off, 3‰, #1, a^2 + b^2 = c^2, ~5
+1 000 000 (no-break spaces)
+
+## Currencies
+$9.99 €9,99 £9.99 ¥999 99¢
+Price: $1,000 or €850 or £790 or ¥150,000
+
+## Punctuation and symbols
+!"#$%&'()*+,-./:;<=>?@[\]^_`{|}~
+¡Hola! ¿Qué? Wait… done. a·b
+‘single’ “double” ‚low single‘ „low double“
+‹single› «double» – en dash — em dash •
+© 2026 Dear Internet® Font™ §1 ¶2 20°C 1ª 2º
+← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙
+Private use: 
+(parens) [brackets] {braces} a|b a\b a/b a_b
+
+## Spacing accents
+` ´ ¨ ¯ ¸ ˆ ˇ ˘ ˙ ˚ ˛ ˜ ˝
+
+## Apostrophes and joining
+don't don’t it's it’s o'clock o’clock rock'n'roll rock’n’roll
+Y'all Y’all M'lady M’lady straight A's, straight A’s
+X's and O's, X’s and O’s, P's and Q's, P’s and Q’s
+Kojak's Kojak’s Rhona's Rhona’s “Rhona’s” ‘won’t’ I’ve they’d
+HE'S WHO’S They'd O'Brien d’Artagnan l’été
+
+## Ligatures
+of off old cold roof coffee staff taffy affair
+ffordd ffenestr pp. 12 ff. sci-fi
+ﬁx ﬁve proﬁt wiﬁ hi-ﬁ, Ti a ﬁ
+office offline golf wolf oligarch
+
+## Discretionary ligatures
+@features +dlig
+fifth affix final mafia
+
+## French
+Où est le garçon ? Déjà vu, à bientôt !
+Être naïve, cœur, Noël, l’été, maïs, Ève, Œuvre
+ÇA VA ? ÉLÈVE, CŒUR, MAÏS, L’HAŸ-LES-ROSES, L’Haÿ-les-Roses
+dîner, août, île, crêpe, hôtel, flûte
+À LA CARTE, NOËL, CÔTE, OÙ, FLÛTE
+
+## German
+Größe, Äpfel, Öl, Übung, Straße, weiß
+GRÖSSE, GROẞE, ÄRGER, ÖDE, ÜBER
+
+## Spanish, Portuguese, Italian, Catalan
+¿Qué pasó? ¡Año nuevo! niño, pingüino, Ñandú
+São João, coração, avô, pôr, ação, SÃO PAULO, PÕE
+perché, città, più, così, Èrcole
+CITTÀ, PIÙ, PERÒ, COSÌ
+col·lecció, l’àvia, veïna, paral·lel
+
+## Nordic
+Ærø, smørrebrød, Åland, blåbær, ØL
+Þórður, Eyjafjallajökull, Ýmir, ráð, ÞÓRÐUR, ÆVINTÝRI
+
+## Polish
+Zażółć gęślą jaźń
+ŁÓDŹ, Źdźbło, Ćma, Śląsk, Żółw, GĘŚ, KOŃ, WĄS
+
+## Czech and Slovak
+Příliš žluťoučký kůň úpěl ďábelské ódy
+ŘÍŠE, Ďábel, ŤAVA, DŮM, PĚŠÍ, ČEŠTINA, ŽÁBY, ŇUFAT, ÚSPĚCH
+Ľubica ľahko, ťava ďaleko, kĺb, vŕba, VŔBA, kôň
+
+## Hungarian
+Árvíztűrő tükörfúrógép
+ŐSZ, ŰR, őz, űr
+
+## Romanian
+Știință, țară, ăla, în, România
+ȘASE, ȚARĂ, ÎN, ROMÂNIA
+ŢARĂ, ţară (old cedilla spelling)
+
+## Turkish
+İstanbul, ılık, Iğdır, şeker, çocuk, güzel, öğün
+ŞEKER, DAĞ, ÖĞRETMEN, ÇOCUK, İZMİR
+
+## Baltic
+Rīga, ĪSTS, Ūdens, Ēna, Āda, Ģirts, ģimene, Ķemeri, ķēde
+Ļoti, ļoti, Ņemt, ņemt
+Ąžuolas, ąžuolas, Lietuvių, įėjimas, Į MIESTĄ, ŽMONIŲ, Ėglė
+
+## Maltese, Croatian, Welsh, Māori
+Ċirkewwa, ċanga, Ġgantija, ġobon, Ħamrun, ħobż, Żebbuġ
+Đurđevac, đak, ćevapi, čaša, ĐURĐEVAC, ŠEĆER, ŽABA
+tŷ, Gŵyl, gŵr, TŶ, GŴYL
+MĀORI, Ōtautahi, ŌTAUTAHI, Tōtara, Ūpoko
+
+## Combining marks
+# Mechanical on purpose: real words mostly use the precomposed letters, so
+# these lines exist to put each combining mark on a letter.
+x̀ x́ x̂ x̃ x̄ x̆ ẋ ẍ x̊ x̋ x̌ x̒ x̦ x̧ x̨
+à á â ã ā ă ȧ ä å a̋ ǎ a̒ a̦ a̧ ą
+ì í î ĩ ī ĭ i̇ ï i̊ i̋ ǐ i̒
+j̀ j́ ĵ j̃ j̄ j̆ j̇ j̈ j̊ j̋ ǰ j̒
+í̦ í̧ į́ j̦́ j̧́ j̨́
+i̇ į̇ į̇́ (Lithuanian)
+
+## Positional forms
+# Mechanical on purpose: every lowercase letter alone, doubled and inside a
+# word, so each gets its isolated, initial, final and medial form.
+a b c d e f g h i j k l m
+aa bb cc dd ee ff gg hh ii jj kk ll mm
+nan nbn ncn ndn nen nfn ngn nhn nin njn nkn nln nmn
+n o p q r s t u v w x y z
+nn oo pp qq rr ss tt uu vv ww xx yy zz
+nnn non npn nqn nrn nsn ntn nun nvn nwn nxn nyn nzn
+ß à á â ã ä å æ ç è é ê ë
+ßß àà áá ââ ãã ää åå ææ çç èè éé êê ëë
+nßn nàn nán nân nãn nän nån næn nçn nèn nén nên nën
+ì í î ï ð ñ ò ó ô õ ö ø ù
+ìì íí îî ïï ðð ññ òò óó ôô õõ öö øø ùù
+nìn nín nîn nïn nðn nñn nòn nón nôn nõn nön nøn nùn
+ú û ü ý þ ÿ ā ă ą ć ċ č ď
+úú ûû üü ýý þþ ÿÿ āā ăă ąą ćć ċċ čč ďď
+nún nûn nün nýn nþn nÿn nān năn nąn nćn nċn nčn nďn
+đ ē ė ę ě ğ ġ ģ ħ ī į ı ĳ
+đđ ēē ėė ęę ěě ğğ ġġ ģģ ħħ īī įį ıı ĳĳ
+nđn nēn nėn nęn něn nğn nġn nģn nħn nīn nįn nın nĳn
+ķ ĺ ļ ľ ł ń ņ ň ō ő œ ŕ ŗ
+ķķ ĺĺ ļļ ľľ łł ńń ņņ ňň ōō őő œœ ŕŕ ŗŗ
+nķn nĺn nļn nľn nłn nńn nņn nňn nōn nőn nœn nŕn nŗn
+ř ś ş š ţ ť ū ů ű ų ŵ ŷ ź
+řř śś şş šš ţţ ťť ūū ůů űű ųų ŵŵ ŷŷ źź
+nřn nśn nşn nšn nţn nťn nūn nůn nűn nųn nŵn nŷn nźn
+ż ž ș ț ȷ ẁ ẃ ẅ ỳ
+żż žž șș țț ȷȷ ẁẁ ẃẃ ẅẅ ỳỳ
+nżn nžn nșn nțn nȷn nẁn nẃn nẅn nỳn
+
+## Dutch
+@lang nl
+IJsland, ijs, bij, rijk, vrij, IJmuiden, IJzer, IJS
+Brouwerij ’t IJ, Voer de bij bij, Goed gedaan!
+ĳs bĳna Ĳsland
+zij bij ijs bijna, de lange ij
+één, twee, ’s avonds, cafeïne, coöperatie, ideeën, België
+
+## Dutch stressed ij
+@lang nl
+bíjna zíjn íjs bíj, de lange íj
+bíj́na zíj́n íj́s bíj́, de lange íj́
+Zíj́n ZÍJ́N BÍJ́NA, bĳ́na Ĳ́s
+vóór, één, dóé, hè, à
+
+## Dutch words, not tagged as Dutch
+IJsland, ijs, bij, rijk, Brouwerij ’t IJ
+bíjna bíj́na zíj́n ZÍJ́N

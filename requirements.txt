@@ -1,2 +1,4 @@
 gftools
 fontbakery[googlefonts]>=1.1
+uharfbuzz
+pillow

@@ -222,3 +222,6 @@ sources/instance_ufos/
 sources/build.ninja
 sources/.ninja_log
 .DS_Store
+
+# Rendered test strings (make proof)
+tests/renders/
