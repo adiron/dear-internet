@@ -96,7 +96,7 @@ code = "pos @Uppercase <5 0 10 0>;\012";
 name = cpsp;
 },
 {
-code = "script latn;\012language NLD exclude_dflt;\012sub i j by ij;\012sub I J by IJ;\012sub i j.fina by ij.fina;\012sub i.init j by ij.init;\012\012sub iacute j by ijacute;\012sub iacute j.fina by ijacute.fina;\012sub iacute.init j by ijacute.init;\012";
+code = "script latn;\012language NLD exclude_dflt;\012sub i j by ij;\012sub I J by IJ;\012sub i j.fina by ij.fina;\012sub i.init j by ij.init;\012\012sub iacute [j jdotless] acutecomb by ijacute;\012sub iacute j.fina acutecomb by ijacute.fina;\012sub iacute.init [j jdotless] acutecomb by ijacute.init;\012sub iacute.init j.fina acutecomb by ijacute.isol;\012sub iacute j by ijacute;\012sub iacute j.fina by ijacute.fina;\012sub iacute.init j by ijacute.init;\012sub iacute.init j.fina by ijacute.isol;\012";
 name = locl;
 },
 {
