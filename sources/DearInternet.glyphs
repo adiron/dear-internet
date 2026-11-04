@@ -35,6 +35,15 @@ name = Uppercase;
 copyright = "Copyright © 2026 by Adi Ron. All rights reserved.";
 customParameters = (
 {
+name = fsType;
+value = (
+);
+},
+{
+name = "Use Typo Metrics";
+value = 1;
+},
+{
 name = sampleText;
 value = "Waltz, bad nymph, for quick jigs vex.";
 }
@@ -116,6 +125,12 @@ fontMaster = (
 {
 ascender = 1200;
 capHeight = 800;
+customParameters = (
+{
+name = winDescent;
+value = 500;
+}
+);
 descender = -300;
 iconName = SemiLight;
 id = "75108526-1C95-4D95-AC49-621FCC68EF9F";
