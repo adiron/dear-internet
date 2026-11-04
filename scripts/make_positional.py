@@ -254,8 +254,11 @@ def discover_uc_exit(glyphs, bases, group, mid):
     Membership is inherited, so A.ss01 and Aacute follow A without needing
     the group set on them individually. A suffixed glyph inherits from its
     base name; a composite inherits from its last letter component, which is
-    the one that owns the right-hand side."""
-    members = {n for n, g in glyphs.items() if g["kerngroup"] == group}
+    the one that owns the right-hand side.
+
+    A capital's .fina form has no exit by definition, so it never joins."""
+    members = {n for n, g in glyphs.items()
+               if g["kerngroup"] == group and not n.endswith(".fina")}
     inherited = {}
     excluded = set(bases) | {"%s.%s" % (b, s) for b in bases for s in SUFFIXES}
 
@@ -263,7 +266,7 @@ def discover_uc_exit(glyphs, bases, group, mid):
     while changed:
         changed = False
         for name in sorted(glyphs):
-            if name in members or name in excluded:
+            if name in members or name in excluded or name.endswith(".fina"):
                 continue
             src_glyph = None
             stem = name.split(".")[0]
@@ -282,6 +285,32 @@ def discover_uc_exit(glyphs, bases, group, mid):
                 changed = True
 
     return sorted(members), inherited
+
+
+def plan_uc_fina(glyphs, uc_exit, mid):
+    """Accented .fina capitals to create: Cacute.fina is a copy of Cacute with
+    its C component swapped for C.fina. Existing ones are left alone."""
+    plans = {}
+    for name in uc_exit:
+        if "." in name or "%s.fina" % name in glyphs:
+            continue
+        lay = layer_of(glyphs, name, mid)
+        letters = [c for c, _, _ in lay["components"]] if lay else []
+        letters = [c for c in letters if category(glyphs, c) == "Lu"]
+        if len(letters) == 1 and "%s.fina" % letters[0] in glyphs:
+            plans[name] = letters[0]
+    return plans
+
+
+def build_uc_fina_block(glyphs, name, letter, colour):
+    raw = glyphs[name]["raw"]
+    raw = re.sub(r"\nglyphname = [^;\n]+;", "\nglyphname = %s.fina;" % name, raw, count=1)
+    raw = re.sub(r"\nname = %s;" % re.escape(letter), "\nname = %s.fina;" % letter, raw)
+    raw = re.sub(r"\n(unicode|rightKerningGroup|lastChange) = [^;\n]+;", "", raw)
+    raw = re.sub(r"^\{\n(?:color = \d+;\n)?", "{\n", raw)
+    if colour is not None:
+        raw = "{\ncolor = %d;\n" % colour + raw[2:]
+    return raw
 
 
 def is_protected(glyphs, primitives, name):
@@ -368,7 +397,7 @@ def wrap(names, indent):
     return ("\n" + " " * indent).join(lines)
 
 
-def build_prefix_code(bases, uc_exit):
+def build_prefix_code(bases, uc_exit, uc_fina=()):
     # Quotes are special: they can be a target (isolated or medial), but
     # they must never act as the left/right joining trigger for Latin letters.
     letters = [b for b in bases if b not in QUOTES]
@@ -427,10 +456,24 @@ def build_prefix_code(bases, uc_exit):
         "    sub @lc' by @lc_fina;",
         "    sub @lc_init' by @lc_isol;",
         "} stripExit;",
-    ])
+    ] + ([
+        "",
+        "# A connecting capital with a .fina form drops its exit unless the",
+        "# next letter accepts a connection.",
+        "@uc_noexit = [%s];" % wrap(uc_fina, 15),
+        "@uc_noexit_fina = [%s];" % wrap(["%s.fina" % n for n in uc_fina], 20),
+        "",
+        "lookup capNoExit {",
+        "    lookupflag IgnoreMarks;",
+        "    ignore sub @uc_noexit' @hasEntry;",
+        "    sub @uc_noexit' by @uc_noexit_fina;",
+        "} capNoExit;",
+    ] if uc_fina else []))
 
 
-FEATURE_BODY = "lookup quoteMedi;\nlookup stripEntry;\nlookup stripExit;"
+def feature_body(uc_fina):
+    lookups = ["quoteMedi", "stripEntry", "stripExit"] + (["capNoExit"] if uc_fina else [])
+    return "\n".join("lookup %s;" % l for l in lookups)
 
 
 def make_item(name, code, automatic=False):
@@ -450,14 +493,14 @@ def rebuild_array(txt, key, items, insert_before="\nfontMaster = ("):
     return txt[:at] + "\n%s = (%s);" % (key, body) + txt[at:]
 
 
-def write_features(txt, bases, uc_exit, glyph_order, log):
+def write_features(txt, bases, uc_exit, glyph_order, log, uc_fina=()):
     arr = find_array(txt, "featurePrefixes")
     prefixes = split_items(txt[arr[1]:arr[2]]) if arr else []
     prefixes = [p for p in prefixes if item_name(p) != PREFIX_NAME]
-    prefixes.append(make_item(PREFIX_NAME, build_prefix_code(bases, uc_exit)))
+    prefixes.append(make_item(PREFIX_NAME, build_prefix_code(bases, uc_exit, uc_fina)))
     txt = rebuild_array(txt, "featurePrefixes", prefixes)
-    log.append("prefix '%s': 6 classes, 2 lookups, %d bases"
-               % (PREFIX_NAME, len(bases)))
+    log.append("prefix '%s': %d bases, %d capitals drop their exit before a capital"
+               % (PREFIX_NAME, len(bases), len(uc_fina)))
 
     # init/medi/fina/isol never fire on their own for Latin, but they let
     # users force a form, so keep them in sync with the glyphs, the way
@@ -484,8 +527,8 @@ def write_features(txt, bases, uc_exit, glyph_order, log):
         kept.append(f)
     kept += [positional[s] for s in POSITIONAL_FEATURES if s in positional]
 
-    kept.append(make_item("calt", FEATURE_BODY))
-    kept.append(make_item("rclt", FEATURE_BODY))
+    kept.append(make_item("calt", feature_body(uc_fina)))
+    kept.append(make_item("rclt", feature_body(uc_fina)))
     txt = rebuild_array(txt, "features", kept)
     log.append("refreshed automatic init, medi, fina and isol")
     log.append("wrote manual calt and rclt at the end of the feature list")
@@ -634,9 +677,19 @@ def main():
             print("multi-letter composite, flat placeholder only: %s"
                   % " ".join(plain_composites))
 
+    uc_plans = {} if args.no_glyphs else plan_uc_fina(glyphs, uc_exit, mids[0])
+    for name, letter in uc_plans.items():
+        new_blocks.append(build_uc_fina_block(
+            glyphs, name, letter, None if args.no_colour else MARK_COLOUR))
+    uc_created = ["%s.fina" % n for n in uc_plans]
+    if uc_created:
+        report("would create" if args.dry_run else "created", uc_created)
+    uc_fina = [n for n in uc_exit if "%s.fina" % n in glyphs or n in uc_plans]
+
     log = []
     if not args.no_features:
-        txt = write_features(txt, bases, uc_exit, order + created, log)
+        txt = write_features(txt, bases, uc_exit, order + created + uc_created, log,
+                             uc_fina)
         print("\nfeatures:")
         for line in log:
             print("   " + line)

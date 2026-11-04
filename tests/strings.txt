@@ -40,6 +40,19 @@ Private use: 
 ## Spacing accents
 ` ´ ¨ ¯ ¸ ˆ ˇ ˘ ˙ ˚ ˛ ˜ ˝
 
+## C before capitals
+CAFÉ, ÇA VA, ČR, ĆEVAPI, ĊAĊ, MCDONALD, ACCENT
+Café, Ça va, Česko, Ćevapi, Ċanga, McCall
+
+## Capital spacing
+# The plain sample, then the same letters swapped for accented ones,
+# which should space exactly like the plain line.
+AVAIANTUUDMELDEEEGEJEIUB
+ÁVÀÍÂÑŤÚÙĎMÉĽĎÈÊËĞĒJĖÎÜB
+ĂVĄÌÃŃȚŰŲĎMĘĹĎĚĒĖĢĘJËĮÛB
+ÄVÅÏĀŇŢŪŮĎMĖĻĎÉËĚĠÊJĒÍÚB
+EG ÉĞ ĚĢ ĒĠ EV ÉV ĘV TH ŤÚ ŢŮ ȚH The Ťhe
+
 ## Apostrophes and joining
 don't don’t it's it’s o'clock o’clock rock'n'roll rock’n’roll
 Y'all Y’all M'lady M’lady straight A's, straight A’s
