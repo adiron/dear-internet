@@ -2307,8 +2307,9 @@ width = 500;
 unicode = 0139;
 },
 {
+color = 8;
 glyphname = Lcaron;
-lastChange = "2026-08-22 20:46:03 +0000";
+lastChange = "2026-11-04 09:27:38 +0000";
 layers = (
 {
 components = (
@@ -2316,8 +2317,9 @@ components = (
 name = L;
 },
 {
-name = caroncomb;
-transform = "{1, 0, 0, 1, 100, 200}";
+alignment = -1;
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 100, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -10826,8 +10828,9 @@ width = 300;
 );
 },
 {
+color = 8;
 glyphname = lcaron;
-lastChange = "2026-08-22 20:01:09 +0000";
+lastChange = "2026-11-04 09:28:32 +0000";
 layers = (
 {
 components = (
@@ -10835,8 +10838,9 @@ components = (
 name = l;
 },
 {
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+alignment = -1;
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -10846,7 +10850,7 @@ width = 300;
 unicode = 013E;
 },
 {
-color = 6;
+color = 8;
 glyphname = lcaron.fina;
 layers = (
 {
@@ -10857,8 +10861,8 @@ name = l.fina;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -10867,7 +10871,7 @@ width = 300;
 );
 },
 {
-color = 6;
+color = 8;
 glyphname = lcaron.init;
 layers = (
 {
@@ -10878,8 +10882,8 @@ name = l.init;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -10888,7 +10892,7 @@ width = 300;
 );
 },
 {
-color = 6;
+color = 8;
 glyphname = lcaron.isol;
 layers = (
 {
@@ -10899,8 +10903,8 @@ name = l.isol;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -15130,6 +15134,7 @@ width = 400;
 );
 },
 {
+color = 8;
 glyphname = tcaron;
 lastChange = "2026-08-22 20:07:01 +0000";
 layers = (
@@ -15139,8 +15144,9 @@ components = (
 name = t;
 },
 {
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+alignment = -1;
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -15150,7 +15156,7 @@ width = 400;
 unicode = 0165;
 },
 {
-color = 6;
+color = 8;
 glyphname = tcaron.fina;
 layers = (
 {
@@ -15161,8 +15167,8 @@ name = t.fina;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -15171,7 +15177,7 @@ width = 400;
 );
 },
 {
-color = 6;
+color = 8;
 glyphname = tcaron.init;
 layers = (
 {
@@ -15182,8 +15188,8 @@ name = t.init;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -15192,7 +15198,7 @@ width = 400;
 );
 },
 {
-color = 6;
+color = 8;
 glyphname = tcaron.isol;
 layers = (
 {
@@ -15203,8 +15209,8 @@ name = t.isol;
 },
 {
 alignment = -1;
-name = caroncomb;
-transform = "{1, 0, 0, 1, 0, 200}";
+name = caroncomb.alt;
+transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
