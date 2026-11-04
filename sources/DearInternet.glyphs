@@ -9,7 +9,21 @@ DisplayStrings = (
 "/quoteleft '",
 "/quotedblright \"",
 "/quotedblleft",
-"#Heading/space 1\012#1\012#2\012/quotedblleft Hello/quotedblright"
+"#Heading/space 1\012#1\012#2\012/quotedblleft Hello/quotedblright",
+"/hbar",
+"a/bullet b/bullet c",
+"kj°",
+"®",
+"¶",
+"abc/guilsinglright »/guilsinglleft «",
+"/euro ¢20",
+"/euro ¥",
+"£20",
+"a|b",
+"/hbar.init",
+"/hbar.isol",
+"237ª\0122334º",
+"S$§2"
 );
 classes = (
 {
@@ -1587,36 +1601,134 @@ rightKerningGroup = "con-cap";
 unicode = 0048;
 },
 {
-color = 8;
 glyphname = Hbar;
+lastChange = "2026-11-04 08:43:01 +0000";
 layers = (
 {
+anchors = (
+{
+name = top;
+position = "{300, 900}";
+}
+);
 components = (
 {
-name = H;
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 300}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
+transform = "{1, 0, 0, 1, 400, 100}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
+transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 600}";
+transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, 600}";
+transform = "{1, 0, 0, 1, 100, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 100}";
+},
+{
+alignment = -1;
+name = dot;
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 0, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 0, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftMetricsKey = "=H";
 rightKerningGroup = "con-cap";
+rightMetricsKey = "=H";
 unicode = 0126;
 },
 {
@@ -8935,21 +9047,19 @@ width = 500;
 unicode = 0068;
 },
 {
-color = 8;
 glyphname = hbar;
+lastChange = "2026-11-04 08:43:01 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = h;
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
+alignment = -1;
+name = macron;
+transform = "{1, 0, 0, 1, -100, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -20413,30 +20523,19 @@ width = 300;
 unicode = 00B7;
 },
 {
-color = 8;
 glyphname = bullet;
+lastChange = "2026-11-04 08:42:58 +0000";
 layers = (
 {
 components = (
 {
-name = dot;
-transform = "{1, 0, 0, 1, 100, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 300;
 }
 );
 unicode = 2022;
@@ -20683,54 +20782,65 @@ width = 600;
 unicode = 005C;
 },
 {
-color = 8;
 glyphname = bar;
+lastChange = "2026-11-04 08:42:56 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 800}";
+transform = "{1, 0, 0, 1, 100, -200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 100, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 200}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 100}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 0}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, -100}";
+transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, -200}";
+transform = "{1, 0, 0, 1, 100, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 800}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, -100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -21086,24 +21196,28 @@ width = 500;
 unicode = 002D;
 },
 {
-color = 8;
 glyphname = endash;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 300}";
 }
@@ -21115,46 +21229,49 @@ width = 600;
 unicode = 2013;
 },
 {
-color = 8;
 glyphname = emdash;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 600, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 700, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 800, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 1000;
+width = 900;
 }
 );
 unicode = 2014;
@@ -21371,40 +21488,45 @@ rightKerningGroup = quotesingle;
 unicode = 0027;
 },
 {
-color = 8;
 glyphname = guilsinglright;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 400}";
+transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
+transform = "{1, 0, 0, 1, 200, 200}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 200}";
+transform = "{1, 0, 0, 1, 100, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 400;
+width = 300;
 }
 );
 unicode = 203A;
 },
 {
-color = 8;
 glyphname = guillemetright;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = guilsinglright;
 },
 {
+alignment = -1;
 name = guilsinglright;
 transform = "{1, 0, 0, 1, 200, 0}";
 }
@@ -21416,12 +21538,13 @@ width = 600;
 unicode = 00BB;
 },
 {
-color = 8;
 glyphname = guilsinglleft;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = guilsinglright;
 transform = "{-1, 0, 0, 1, 400, 0}";
 }
@@ -21433,12 +21556,13 @@ width = 400;
 unicode = 2039;
 },
 {
-color = 8;
 glyphname = guillemetleft;
+lastChange = "2026-11-04 08:42:37 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = guillemetright;
 transform = "{-1, 0, 0, 1, 600, 0}";
 }
@@ -21524,22 +21648,66 @@ rightMetricsKey = "=S";
 unicode = 0024;
 },
 {
-color = 8;
 glyphname = cent;
+lastChange = "2026-11-04 08:42:32 +0000";
 layers = (
 {
+anchors = (
+{
+name = bottom;
+position = "{200, 200}";
+}
+);
 components = (
 {
-name = c.isol;
-transform = "{1, 0, 0, 1, 100, 0}";
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
+transform = "{1, 0, 0, 1, 300, 200}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 200, -100}";
+transform = "{1, 0, 0, 1, 200, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -21549,171 +21717,167 @@ width = 500;
 unicode = 00A2;
 },
 {
-color = 8;
 glyphname = sterling;
+lastChange = "2026-11-04 08:42:32 +0000";
 layers = (
 {
 components = (
 {
-name = dot;
-transform = "{1, 0, 0, 1, 300, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 400, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 500, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 400, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 200}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 500, 100}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 0}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 0}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 0}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 0}";
+transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, 0}";
+transform = "{1, 0, 0, 1, 100, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 0, 400}";
+},
+{
+alignment = -1;
+name = dot;
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 700;
+width = 600;
 }
 );
 unicode = 00A3;
 },
 {
-color = 8;
 glyphname = yen;
+lastChange = "2026-11-04 08:42:32 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 700}";
+transform = "{1, 0, 0, 1, 300, 0}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 500, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 500, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 400, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 400, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 500, 300}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 200}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 100}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 100}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 100}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 100}";
+transform = "{1, 0, 0, 1, 300, 200}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, 100}";
+transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 0}";
+transform = "{1, 0, 0, 1, 400, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -21955,19 +22119,22 @@ width = 700;
 unicode = 00D7;
 },
 {
-color = 8;
 glyphname = divide;
+lastChange = "2026-11-04 08:42:32 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = minus;
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 }
@@ -22490,30 +22657,34 @@ width = 800;
 unicode = 0025;
 },
 {
-color = 8;
 glyphname = degree;
+lastChange = "2026-11-04 08:42:32 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 0, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 800}";
+},
+{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 500;
+width = 400;
 }
 );
 unicode = 00B0;
@@ -22990,26 +23161,32 @@ unicode = 0040;
 {
 color = 8;
 glyphname = ordfeminine;
+lastChange = "2026-11-04 08:34:19 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = a.isol;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 100}";
 }
@@ -23023,22 +23200,27 @@ unicode = 00AA;
 {
 color = 8;
 glyphname = ordmasculine;
+lastChange = "2026-11-04 08:34:44 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = o.isol;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 100}";
 }
@@ -23145,64 +23327,69 @@ unicode = 0026;
 {
 color = 8;
 glyphname = section;
+lastChange = "2026-11-04 08:41:46 +0000";
 layers = (
 {
 components = (
 {
-name = dot;
-transform = "{1, 0, 0, 1, 200, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 400, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 100, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 300}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 200}";
+transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 100}";
+transform = "{1, 0, 0, 1, 300, 100}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 400, 100}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 0}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 0}";
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, 100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 700}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -23212,102 +23399,120 @@ width = 600;
 unicode = 00A7;
 },
 {
-color = 8;
 glyphname = paragraph;
+lastChange = "2026-11-04 08:42:46 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 700}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 500, 700}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 600}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 600}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -23323,106 +23528,132 @@ layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 600, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 700, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 700, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 600, 0}";
 }
@@ -23436,126 +23667,152 @@ unicode = 00A9;
 {
 color = 8;
 glyphname = registered;
+lastChange = "2026-11-03 16:00:33 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 600, 700}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 700, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 500}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 400}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 400}";
+transform = "{1, 0, 0, 1, 500, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 400}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 300}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 500, 300}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 300}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 800, 200}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 700, 100}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 300, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 400, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 600, 0}";
 }
@@ -23569,80 +23826,78 @@ unicode = 00AE;
 {
 color = 8;
 glyphname = trademark;
+lastChange = "2026-11-03 16:01:59 +0000";
 layers = (
 {
 components = (
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 100, 700}";
+transform = "{1, 0, 0, 1, 100, 600}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 200, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 300, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 500, 700}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 900, 700}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, 600}";
+transform = "{1, 0, 0, 1, 300, 600}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 600, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 800, 600}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 900, 600}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 500}";
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 500, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 700, 500}";
-},
-{
-name = dot;
-transform = "{1, 0, 0, 1, 900, 500}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 400}";
 },
 {
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 500}";
+},
+{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 500, 400}";
 },
 {
+alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 900, 400}";
+transform = "{1, 0, 0, 1, 600, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 800, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 800, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, 600}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 1100;
+width = 1000;
 }
 );
 unicode = 2122;
@@ -24513,8 +24768,8 @@ width = 100;
 );
 },
 {
-color = 8;
 glyphname = hbar.init;
+lastChange = "2026-11-04 08:42:52 +0000";
 layers = (
 {
 components = (
@@ -24523,10 +24778,7 @@ alignment = -1;
 name = h.init;
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 }
@@ -24537,8 +24789,8 @@ width = 500;
 );
 },
 {
-color = 8;
 glyphname = hbar.fina;
+lastChange = "2026-11-04 08:42:52 +0000";
 layers = (
 {
 components = (
@@ -24547,10 +24799,12 @@ alignment = -1;
 name = h.fina;
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 0, 600}";
 },
 {
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 }
@@ -24561,8 +24815,8 @@ width = 500;
 );
 },
 {
-color = 8;
 glyphname = hbar.isol;
+lastChange = "2026-11-04 08:42:52 +0000";
 layers = (
 {
 components = (
@@ -24571,10 +24825,7 @@ alignment = -1;
 name = h.isol;
 },
 {
-name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
-},
-{
+alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 200, 600}";
 }
