@@ -62,3 +62,7 @@ Pretty clearly this font works with everything:
 
 ![The Dutch-language Wikipedia page for Hannah
 Arendt](documentation/images/hannah-arendt.png)
+
+## License
+
+Dear Internet is licensed under the [SIL Open Font License 1.1](OFL.txt).
