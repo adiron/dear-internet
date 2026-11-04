@@ -2,9 +2,9 @@
 .appVersion = "1365";
 DisplayStrings = (
 "slugs/space and/space such!/space I've/space I/space Ie\012The/space I've/space kjkj's\012Rho'sdf\012for/space real/space though/space f/space \012I've/space I/quoteright ve/space THEY'd\012you've\012who's/space to/space know\012M'lady!\012YOU'VE\012HE'S\012HE/quoteright S\012WHO'S\012BKJSK'row\012They'd/space sooner\012the/space quick/space brown/space fox/space jumps/space over/space the/space lazy/space dog.\012coc/scedilla oç/scaron",
-"/s.fina/scaron.fina/sacute.fina/scedilla.fina",
-"/quoteright.medi",
-"/quotesingle.medi",
+"/o_f.001",
+"/o.init",
+"/o.fina",
 "'",
 "/quoteleft '",
 "/quotedblright \"",
@@ -20,10 +20,13 @@ DisplayStrings = (
 "/euro ¥",
 "£20",
 "a|b",
-"/hbar.init",
-"/hbar.isol",
+"/o_l.001",
+"",
 "237ª\0122334º",
-"S$§2"
+"S$§2",
+oofffooffofofooffofolololfofofololoflo,
+"±",
+"/lcaron alia"
 );
 classes = (
 {
@@ -18759,94 +18762,20 @@ rightMetricsKey = f;
 },
 {
 glyphname = f_f.002;
-lastChange = "2026-08-22 16:49:09 +0000";
+lastChange = "2026-11-04 08:54:54 +0000";
 layers = (
 {
 anchors = (
 {
 name = caret_1;
-position = "{300, 0}";
+position = "{400, 0}";
 }
 );
 components = (
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 0, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 0}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 500}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, 600}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 200}";
-},
-{
-alignment = -1;
-name = dot;
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 600}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 100, 700}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, -100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 0, -200}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 200, 500}";
+transform = "{1, 0, 0, 1, 100, 300}";
 },
 {
 alignment = -1;
@@ -18856,37 +18785,87 @@ transform = "{1, 0, 0, 1, 200, 0}";
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 300}";
+transform = "{1, 0, 0, 1, 100, 200}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, -100}";
+transform = "{1, 0, 0, 1, 100, 100}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 200}";
+transform = "{1, 0, 0, 1, 100, 400}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 100}";
+transform = "{1, 0, 0, 1, 100, 500}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 400}";
+transform = "{1, 0, 0, 1, 100, 600}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 500}";
+transform = "{1, 0, 0, 1, 200, 200}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 600}";
+transform = "{1, 0, 0, 1, 100, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 600}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 200, 700}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, -100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 100, -200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 600, -100}";
 },
 {
 alignment = -1;
@@ -18896,56 +18875,81 @@ transform = "{1, 0, 0, 1, 500, 200}";
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 0}";
+transform = "{1, 0, 0, 1, 500, 100}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 300}";
+transform = "{1, 0, 0, 1, 500, 400}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 600}";
+transform = "{1, 0, 0, 1, 500, 500}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 500, 700}";
+transform = "{1, 0, 0, 1, 500, 600}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, -100}";
+transform = "{1, 0, 0, 1, 600, 200}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, -200}";
+transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 400}";
+transform = "{1, 0, 0, 1, 700, 300}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 500}";
+transform = "{1, 0, 0, 1, 700, 600}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 600, 0}";
+transform = "{1, 0, 0, 1, 600, 700}";
 },
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 100}";
+transform = "{1, 0, 0, 1, 500, -100}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 500, -200}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 400}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 500}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 700, 0}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 400, 100}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 700;
+width = 800;
 }
 );
 leftMetricsKey = "=f.init";
@@ -19139,7 +19143,7 @@ width = 700;
 },
 {
 glyphname = o_f.001;
-lastChange = "2026-08-20 19:35:45 +0000";
+lastChange = "2026-11-04 08:55:09 +0000";
 layers = (
 {
 anchors = (
@@ -19200,7 +19204,7 @@ transform = "{1, 0, 0, 1, 200, 400}";
 },
 {
 name = f.init;
-transform = "{1, 0, 0, 1, 600, 0}";
+transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
 alignment = -1;
@@ -19221,7 +19225,7 @@ rightMetricsKey = f;
 },
 {
 glyphname = o_f.002;
-lastChange = "2026-08-23 07:05:20 +0000";
+lastChange = "2026-11-04 08:54:54 +0000";
 layers = (
 {
 anchors = (
@@ -19250,7 +19254,7 @@ name = o.init_connup;
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 800;
+width = 900;
 }
 );
 leftMetricsKey = o.init;
@@ -19258,7 +19262,7 @@ rightMetricsKey = f;
 },
 {
 glyphname = o_f_f.001;
-lastChange = "2026-08-23 07:07:39 +0000";
+lastChange = "2026-11-04 08:55:18 +0000";
 layers = (
 {
 anchors = (
@@ -19323,7 +19327,7 @@ transform = "{1, 0, 0, 1, 200, 400}";
 },
 {
 name = f_f.002;
-transform = "{1, 0, 0, 1, 600, 0}";
+transform = "{1, 0, 0, 1, 500, 0}";
 },
 {
 alignment = -1;
@@ -19344,7 +19348,7 @@ rightMetricsKey = f;
 },
 {
 glyphname = o_f_f.002;
-lastChange = "2026-08-23 07:06:55 +0000";
+lastChange = "2026-11-04 08:55:26 +0000";
 layers = (
 {
 anchors = (
@@ -19372,7 +19376,7 @@ name = o.init_connup;
 },
 {
 name = f_f.002;
-transform = "{1, 0, 0, 1, 500, 0}";
+transform = "{1, 0, 0, 1, 400, 0}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
@@ -22085,24 +22089,14 @@ unicode = 20AC;
 },
 {
 glyphname = plus;
-lastChange = "2026-08-22 20:16:07 +0000";
+lastChange = "2026-11-04 09:02:33 +0000";
 layers = (
 {
 components = (
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 300, 400}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 200}";
+transform = "{1, 0, 0, 1, 200, 400}";
 },
 {
 alignment = -1;
@@ -22112,31 +22106,21 @@ transform = "{1, 0, 0, 1, 200, 300}";
 {
 alignment = -1;
 name = dot;
-transform = "{1, 0, 0, 1, 400, 300}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 100}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 300, 500}";
-},
-{
-alignment = -1;
-name = dot;
-transform = "{1, 0, 0, 1, 500, 300}";
+transform = "{1, 0, 0, 1, 200, 200}";
 },
 {
 alignment = -1;
 name = dot;
 transform = "{1, 0, 0, 1, 100, 300}";
+},
+{
+alignment = -1;
+name = dot;
+transform = "{1, 0, 0, 1, 300, 300}";
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 700;
+width = 500;
 }
 );
 unicode = 002B;
@@ -22535,20 +22519,20 @@ unicode = 2264;
 },
 {
 glyphname = plusminus;
-lastChange = "2026-08-22 20:19:07 +0000";
+lastChange = "2026-11-04 09:03:52 +0000";
 layers = (
 {
 components = (
 {
 name = hyphen;
-transform = "{1, 0, 0, 1, 100, -400}";
+transform = "{1, 0, 0, 1, 0, -400}";
 },
 {
 name = plus;
 }
 );
 layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
-width = 700;
+width = 500;
 }
 );
 unicode = 00B1;
@@ -23257,9 +23241,8 @@ width = 900;
 unicode = 0040;
 },
 {
-color = 8;
 glyphname = ordfeminine;
-lastChange = "2026-11-04 08:34:19 +0000";
+lastChange = "2026-11-04 09:29:01 +0000";
 layers = (
 {
 components = (
@@ -23296,9 +23279,8 @@ width = 600;
 unicode = 00AA;
 },
 {
-color = 8;
 glyphname = ordmasculine;
-lastChange = "2026-11-04 08:34:44 +0000";
+lastChange = "2026-11-04 09:29:01 +0000";
 layers = (
 {
 components = (
