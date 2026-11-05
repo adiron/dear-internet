@@ -1,7 +1,12 @@
 VENV = .venv
 RUN = . $(VENV)/bin/activate &&
 
-build: venv
+# The builder writes every format at once; the TTF stands in for all of them.
+TTF = fonts/ttf/DearInternet-Regular.ttf
+
+build: $(TTF)
+
+$(TTF): sources/DearInternet.glyphs sources/config.yaml $(VENV)/touchfile
 	$(RUN) gftools builder sources/config.yaml
 	rm -rf sources/instance_ufos sources/build.ninja sources/.ninja_log
 
@@ -10,6 +15,17 @@ test: build
 
 proof: build
 	$(RUN) python scripts/render_tests.py fonts/ttf/DearInternet-Regular.ttf tests/strings.txt tests/renders
+
+# macOS: replace the installed copy and flush the font cache, so apps
+# don't keep showing an old build with the same version number.
+FONTS_DIR = $(HOME)/Library/Fonts
+
+install: build
+	-osascript -e 'quit app "Font Book"'
+	rm -f $(FONTS_DIR)/DearInternet-*
+	atsutil databases -removeUser
+	-killall fontd
+	cp fonts/otf/DearInternet-*.otf $(FONTS_DIR)/
 
 venv: $(VENV)/touchfile
 
@@ -21,4 +37,4 @@ $(VENV)/touchfile: requirements.txt
 clean:
 	rm -rf $(VENV) sources/instance_ufos
 
-.PHONY: build test proof venv clean
+.PHONY: build test proof install venv clean
