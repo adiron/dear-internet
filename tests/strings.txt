@@ -34,7 +34,6 @@ Price: $1,000 or €850 or £790 or ¥150,000
 ‹single› «double» – en dash — em dash •
 © 2026 Dear Internet® Font™ §1 ¶2 20°C 1ª 2º
 ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙
-Private use: 
 (parens) [brackets] {braces} a|b a\b a/b a_b
 
 ## Spacing accents
@@ -69,6 +68,7 @@ office offline golf wolf oligarch
 ## Discretionary ligatures
 @features +dlig
 fifth affix final mafia
+Goed gedaan! :krul: a:krul:b
 
 ## French
 Où est le garçon ? Déjà vu, à bientôt !

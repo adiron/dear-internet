@@ -47,9 +47,10 @@ accented version (for specifying lexical stress).
 Voer de bij bij](documentation/images/ij.png)
 
 In addition, this font also includes the
-[krul](https://en.wikipedia.org/wiki/Flourish_of_approval), mapped to `U+E000`.
-To type it, you can find it on Font Book on Mac, or do some kind of Windows
-thing if you're on Windows idk.
+[krul](https://en.wikipedia.org/wiki/Flourish_of_approval). It has no Unicode
+character of its own, so type `:krul:` with discretionary ligatures (`dlig`)
+turned on. On the web that's `font-variant-ligatures: discretionary-ligatures;`.
+Anywhere the feature is off, it just reads `:krul:`.
 
 ![The words 'Goed gedaan!' followed by a Dutch flourish of
 approval](documentation/images/krul.png)

@@ -88,8 +88,7 @@ code = "lookup ccmp_Other_1 {\012	@CombiningTopAccents = [acutecomb brevecomb ca
 name = ccmp;
 },
 {
-automatic = 1;
-code = "lookupflag IgnoreMarks;\012sub f i by fi.fina;\012";
+code = "lookupflag IgnoreMarks;\012sub f i by fi.fina;\012\012# The krul has no Unicode character. Type :krul: to get it.\012sub colon k.init r u l.fina colon by krul;\012";
 name = dlig;
 },
 {
@@ -25234,7 +25233,7 @@ width = 400;
 unicode = 02DB;
 },
 {
-glyphname = uniE000;
+glyphname = krul;
 lastChange = "2026-08-30 08:35:36 +0000";
 layers = (
 {
@@ -25334,7 +25333,6 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 1000;
 }
 );
-unicode = E000;
 },
 {
 color = 6;
