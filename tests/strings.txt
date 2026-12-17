@@ -52,6 +52,7 @@ AVAIANTUUDMELDEEEGEJEIUB
 ÄVÅÏĀŇŢŪŮĎMĖĻĎÉËĚĠÊJĒÍÚB
 EG ÉĞ ĚĢ ĒĠ EV ÉV ĘV TH ŤÚ ŢŮ ȚH The Ťhe
 LB ĽB LD ĽD LM ĽM LU ĽU LV ĽV LW ĽW LT ĽT LA ĽA LO ĽO
+ET ÉT ĚT ĘT TB TC ŤČ TE ŤÉ TM TN ŤŇ TO ŤÖ TQ TR ŢŘ TV ETE ÉTÉ
 
 ## Capitals before lowercase
 # Every capital before every lowercase letter, alone (Vo) and starting a
