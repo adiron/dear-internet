@@ -11,6 +11,7 @@ $(TTF): sources/DearInternet.glyphs sources/config.yaml $(VENV)/touchfile
 	rm -rf sources/instance_ufos sources/build.ninja sources/.ninja_log
 
 test: build
+	$(RUN) python tests/test_capitals.py $(TTF)
 	$(RUN) fontbakery check-googlefonts -l WARN --succinct fonts/ttf/*.ttf
 
 proof: build
