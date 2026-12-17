@@ -38,7 +38,7 @@ LOWERCASE = list(string.ascii_lowercase) + list(QUOTES)
 MARK_COLOUR = 6          # light blue; --no-colour to skip
 PREFIX_NAME = "positional"
 POSITIONAL_FEATURES = ("init", "medi", "fina", "isol")
-EXIT_GROUP = "con-cap"   # right kern group listing the connecting capitals
+EXIT_GROUP = "con-"   # right kern group prefix marking connecting capitals (con-cap, con-K)
 GRID = 100               # pixel grid, for exit detection and shift search
 MAX_SHIFT = 3            # search +/- this many grid units when matching shapes
 
@@ -258,7 +258,7 @@ def discover_uc_exit(glyphs, bases, group, mid):
 
     A capital's .fina form has no exit by definition, so it never joins."""
     members = {n for n, g in glyphs.items()
-               if g["kerngroup"] == group and not n.endswith(".fina")}
+               if (g["kerngroup"] or "").startswith(group) and not n.endswith(".fina")}
     inherited = {}
     excluded = set(bases) | {"%s.%s" % (b, s) for b in bases for s in SUFFIXES}
 
@@ -422,7 +422,7 @@ def build_prefix_code(bases, uc_exit, uc_fina=()):
         cls("lc_init", "init"), "",
         cls("lc_fina", "fina"), "",
         cls("lc_isol", "isol"), "",
-        "# Connecting capitals, from the '%s' right kern group." % EXIT_GROUP,
+        "# Connecting capitals, from the right kern groups starting with %s." % EXIT_GROUP,
         ("@uc_exit = [%s];" % wrap(uc_exit, 12)) if uc_exit
         else "# (no members, so no @uc_exit class)",
         "",
