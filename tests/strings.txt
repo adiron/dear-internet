@@ -51,6 +51,128 @@ AVAIANTUUDMELDEEEGEJEIUB
 ĂVĄÌÃŃȚŰŲĎMĘĹĎĚĒĖĢĘJËĮÛB
 ÄVÅÏĀŇŢŪŮĎMĖĻĎÉËĚĠÊJĒÍÚB
 EG ÉĞ ĚĢ ĒĠ EV ÉV ĘV TH ŤÚ ŢŮ ȚH The Ťhe
+LB ĽB LD ĽD LM ĽM LU ĽU LV ĽV LW ĽW LT ĽT LA ĽA LO ĽO
+
+## Capitals before lowercase
+# Every capital before every lowercase letter, alone (Vo) and starting a
+# word (Von). Capitals that don't connect keep 100 from the lowercase;
+# connecting ones join. tests/test_capitals.py checks every pair.
+Aa Ab Ac Ad Ae Af Ag Ah Ai Aj Ak Al Am An Ao Ap Aq Ar As At Au Av Aw Ax Ay Az
+Aan Abn Acn Adn Aen Afn Agn Ahn Ain Ajn Akn Aln Amn Ann Aon Apn Aqn Arn Asn Atn Aun Avn Awn Axn Ayn Azn
+Ba Bb Bc Bd Be Bf Bg Bh Bi Bj Bk Bl Bm Bn Bo Bp Bq Br Bs Bt Bu Bv Bw Bx By Bz
+Ban Bbn Bcn Bdn Ben Bfn Bgn Bhn Bin Bjn Bkn Bln Bmn Bnn Bon Bpn Bqn Brn Bsn Btn Bun Bvn Bwn Bxn Byn Bzn
+Ca Cb Cc Cd Ce Cf Cg Ch Ci Cj Ck Cl Cm Cn Co Cp Cq Cr Cs Ct Cu Cv Cw Cx Cy Cz
+Can Cbn Ccn Cdn Cen Cfn Cgn Chn Cin Cjn Ckn Cln Cmn Cnn Con Cpn Cqn Crn Csn Ctn Cun Cvn Cwn Cxn Cyn Czn
+Da Db Dc Dd De Df Dg Dh Di Dj Dk Dl Dm Dn Do Dp Dq Dr Ds Dt Du Dv Dw Dx Dy Dz
+Dan Dbn Dcn Ddn Den Dfn Dgn Dhn Din Djn Dkn Dln Dmn Dnn Don Dpn Dqn Drn Dsn Dtn Dun Dvn Dwn Dxn Dyn Dzn
+Ea Eb Ec Ed Ee Ef Eg Eh Ei Ej Ek El Em En Eo Ep Eq Er Es Et Eu Ev Ew Ex Ey Ez
+Ean Ebn Ecn Edn Een Efn Egn Ehn Ein Ejn Ekn Eln Emn Enn Eon Epn Eqn Ern Esn Etn Eun Evn Ewn Exn Eyn Ezn
+Fa Fb Fc Fd Fe Ff Fg Fh Fi Fj Fk Fl Fm Fn Fo Fp Fq Fr Fs Ft Fu Fv Fw Fx Fy Fz
+Fan Fbn Fcn Fdn Fen Ffn Fgn Fhn Fin Fjn Fkn Fln Fmn Fnn Fon Fpn Fqn Frn Fsn Ftn Fun Fvn Fwn Fxn Fyn Fzn
+Ga Gb Gc Gd Ge Gf Gg Gh Gi Gj Gk Gl Gm Gn Go Gp Gq Gr Gs Gt Gu Gv Gw Gx Gy Gz
+Gan Gbn Gcn Gdn Gen Gfn Ggn Ghn Gin Gjn Gkn Gln Gmn Gnn Gon Gpn Gqn Grn Gsn Gtn Gun Gvn Gwn Gxn Gyn Gzn
+Ha Hb Hc Hd He Hf Hg Hh Hi Hj Hk Hl Hm Hn Ho Hp Hq Hr Hs Ht Hu Hv Hw Hx Hy Hz
+Han Hbn Hcn Hdn Hen Hfn Hgn Hhn Hin Hjn Hkn Hln Hmn Hnn Hon Hpn Hqn Hrn Hsn Htn Hun Hvn Hwn Hxn Hyn Hzn
+Ia Ib Ic Id Ie If Ig Ih Ii Ij Ik Il Im In Io Ip Iq Ir Is It Iu Iv Iw Ix Iy Iz
+Ian Ibn Icn Idn Ien Ifn Ign Ihn Iin Ijn Ikn Iln Imn Inn Ion Ipn Iqn Irn Isn Itn Iun Ivn Iwn Ixn Iyn Izn
+Ja Jb Jc Jd Je Jf Jg Jh Ji Jj Jk Jl Jm Jn Jo Jp Jq Jr Js Jt Ju Jv Jw Jx Jy Jz
+Jan Jbn Jcn Jdn Jen Jfn Jgn Jhn Jin Jjn Jkn Jln Jmn Jnn Jon Jpn Jqn Jrn Jsn Jtn Jun Jvn Jwn Jxn Jyn Jzn
+Ka Kb Kc Kd Ke Kf Kg Kh Ki Kj Kk Kl Km Kn Ko Kp Kq Kr Ks Kt Ku Kv Kw Kx Ky Kz
+Kan Kbn Kcn Kdn Ken Kfn Kgn Khn Kin Kjn Kkn Kln Kmn Knn Kon Kpn Kqn Krn Ksn Ktn Kun Kvn Kwn Kxn Kyn Kzn
+La Lb Lc Ld Le Lf Lg Lh Li Lj Lk Ll Lm Ln Lo Lp Lq Lr Ls Lt Lu Lv Lw Lx Ly Lz
+Lan Lbn Lcn Ldn Len Lfn Lgn Lhn Lin Ljn Lkn Lln Lmn Lnn Lon Lpn Lqn Lrn Lsn Ltn Lun Lvn Lwn Lxn Lyn Lzn
+Ma Mb Mc Md Me Mf Mg Mh Mi Mj Mk Ml Mm Mn Mo Mp Mq Mr Ms Mt Mu Mv Mw Mx My Mz
+Man Mbn Mcn Mdn Men Mfn Mgn Mhn Min Mjn Mkn Mln Mmn Mnn Mon Mpn Mqn Mrn Msn Mtn Mun Mvn Mwn Mxn Myn Mzn
+Na Nb Nc Nd Ne Nf Ng Nh Ni Nj Nk Nl Nm Nn No Np Nq Nr Ns Nt Nu Nv Nw Nx Ny Nz
+Nan Nbn Ncn Ndn Nen Nfn Ngn Nhn Nin Njn Nkn Nln Nmn Nnn Non Npn Nqn Nrn Nsn Ntn Nun Nvn Nwn Nxn Nyn Nzn
+Oa Ob Oc Od Oe Of Og Oh Oi Oj Ok Ol Om On Oo Op Oq Or Os Ot Ou Ov Ow Ox Oy Oz
+Oan Obn Ocn Odn Oen Ofn Ogn Ohn Oin Ojn Okn Oln Omn Onn Oon Opn Oqn Orn Osn Otn Oun Ovn Own Oxn Oyn Ozn
+Pa Pb Pc Pd Pe Pf Pg Ph Pi Pj Pk Pl Pm Pn Po Pp Pq Pr Ps Pt Pu Pv Pw Px Py Pz
+Pan Pbn Pcn Pdn Pen Pfn Pgn Phn Pin Pjn Pkn Pln Pmn Pnn Pon Ppn Pqn Prn Psn Ptn Pun Pvn Pwn Pxn Pyn Pzn
+Qa Qb Qc Qd Qe Qf Qg Qh Qi Qj Qk Ql Qm Qn Qo Qp Qq Qr Qs Qt Qu Qv Qw Qx Qy Qz
+Qan Qbn Qcn Qdn Qen Qfn Qgn Qhn Qin Qjn Qkn Qln Qmn Qnn Qon Qpn Qqn Qrn Qsn Qtn Qun Qvn Qwn Qxn Qyn Qzn
+Ra Rb Rc Rd Re Rf Rg Rh Ri Rj Rk Rl Rm Rn Ro Rp Rq Rr Rs Rt Ru Rv Rw Rx Ry Rz
+Ran Rbn Rcn Rdn Ren Rfn Rgn Rhn Rin Rjn Rkn Rln Rmn Rnn Ron Rpn Rqn Rrn Rsn Rtn Run Rvn Rwn Rxn Ryn Rzn
+Sa Sb Sc Sd Se Sf Sg Sh Si Sj Sk Sl Sm Sn So Sp Sq Sr Ss St Su Sv Sw Sx Sy Sz
+San Sbn Scn Sdn Sen Sfn Sgn Shn Sin Sjn Skn Sln Smn Snn Son Spn Sqn Srn Ssn Stn Sun Svn Swn Sxn Syn Szn
+Ta Tb Tc Td Te Tf Tg Th Ti Tj Tk Tl Tm Tn To Tp Tq Tr Ts Tt Tu Tv Tw Tx Ty Tz
+Tan Tbn Tcn Tdn Ten Tfn Tgn Thn Tin Tjn Tkn Tln Tmn Tnn Ton Tpn Tqn Trn Tsn Ttn Tun Tvn Twn Txn Tyn Tzn
+Ua Ub Uc Ud Ue Uf Ug Uh Ui Uj Uk Ul Um Un Uo Up Uq Ur Us Ut Uu Uv Uw Ux Uy Uz
+Uan Ubn Ucn Udn Uen Ufn Ugn Uhn Uin Ujn Ukn Uln Umn Unn Uon Upn Uqn Urn Usn Utn Uun Uvn Uwn Uxn Uyn Uzn
+Va Vb Vc Vd Ve Vf Vg Vh Vi Vj Vk Vl Vm Vn Vo Vp Vq Vr Vs Vt Vu Vv Vw Vx Vy Vz
+Van Vbn Vcn Vdn Ven Vfn Vgn Vhn Vin Vjn Vkn Vln Vmn Vnn Von Vpn Vqn Vrn Vsn Vtn Vun Vvn Vwn Vxn Vyn Vzn
+Wa Wb Wc Wd We Wf Wg Wh Wi Wj Wk Wl Wm Wn Wo Wp Wq Wr Ws Wt Wu Wv Ww Wx Wy Wz
+Wan Wbn Wcn Wdn Wen Wfn Wgn Whn Win Wjn Wkn Wln Wmn Wnn Won Wpn Wqn Wrn Wsn Wtn Wun Wvn Wwn Wxn Wyn Wzn
+Xa Xb Xc Xd Xe Xf Xg Xh Xi Xj Xk Xl Xm Xn Xo Xp Xq Xr Xs Xt Xu Xv Xw Xx Xy Xz
+Xan Xbn Xcn Xdn Xen Xfn Xgn Xhn Xin Xjn Xkn Xln Xmn Xnn Xon Xpn Xqn Xrn Xsn Xtn Xun Xvn Xwn Xxn Xyn Xzn
+Ya Yb Yc Yd Ye Yf Yg Yh Yi Yj Yk Yl Ym Yn Yo Yp Yq Yr Ys Yt Yu Yv Yw Yx Yy Yz
+Yan Ybn Ycn Ydn Yen Yfn Ygn Yhn Yin Yjn Ykn Yln Ymn Ynn Yon Ypn Yqn Yrn Ysn Ytn Yun Yvn Ywn Yxn Yyn Yzn
+Za Zb Zc Zd Ze Zf Zg Zh Zi Zj Zk Zl Zm Zn Zo Zp Zq Zr Zs Zt Zu Zv Zw Zx Zy Zz
+Zan Zbn Zcn Zdn Zen Zfn Zgn Zhn Zin Zjn Zkn Zln Zmn Znn Zon Zpn Zqn Zrn Zsn Ztn Zun Zvn Zwn Zxn Zyn Zzn
+Ľa Ľb Ľc Ľd Ľe Ľf Ľg Ľh Ľi Ľj Ľk Ľl Ľm Ľn Ľo Ľp Ľq Ľr Ľs Ľt Ľu Ľv Ľw Ľx Ľy Ľz
+Ľan Ľbn Ľcn Ľdn Ľen Ľfn Ľgn Ľhn Ľin Ľjn Ľkn Ľln Ľmn Ľnn Ľon Ľpn Ľqn Ľrn Ľsn Ľtn Ľun Ľvn Ľwn Ľxn Ľyn Ľzn
+Bá Bé Bí Dá Dé Dí Fá Fé Fí Iá Ié Ií Ká Ké Kí Lá Lé Lí Ľá Ľé Ľí Oá Oé Oí Pá Pé Pí Sá Sé Sí Tá Té Tí Vá Vé Ví Xá Xé Xí
+Bó Bú Bô Dó Dú Dô Fó Fú Fô Ió Iú Iô Kó Kú Kô Ló Lú Lô Ľó Ľú Ľô Oó Oú Oô Pó Pú Pô Só Sú Sô Tó Tú Tô Vó Vú Vô Xó Xú Xô
+Bü Bç Bñ Dü Dç Dñ Fü Fç Fñ Iü Iç Iñ Kü Kç Kñ Lü Lç Lñ Ľü Ľç Ľñ Oü Oç Oñ Pü Pç Pñ Sü Sç Sñ Tü Tç Tñ Vü Vç Vñ Xü Xç Xñ
+
+## Lowercase before capitals
+# Every lowercase letter before every capital, alone (a H) and ending a
+# word (netHand). Each keeps 100 from the capital.
+aA bA cA dA eA fA gA hA iA jA kA lA mA nA oA pA qA rA sA tA uA vA wA xA yA zA
+naA nbA ncA ndA neA nfA ngA nhA niA njA nkA nlA nmA nnA noA npA nqA nrA nsA ntA nuA nvA nwA nxA nyA nzA
+aB bB cB dB eB fB gB hB iB jB kB lB mB nB oB pB qB rB sB tB uB vB wB xB yB zB
+naB nbB ncB ndB neB nfB ngB nhB niB njB nkB nlB nmB nnB noB npB nqB nrB nsB ntB nuB nvB nwB nxB nyB nzB
+aC bC cC dC eC fC gC hC iC jC kC lC mC nC oC pC qC rC sC tC uC vC wC xC yC zC
+naC nbC ncC ndC neC nfC ngC nhC niC njC nkC nlC nmC nnC noC npC nqC nrC nsC ntC nuC nvC nwC nxC nyC nzC
+aD bD cD dD eD fD gD hD iD jD kD lD mD nD oD pD qD rD sD tD uD vD wD xD yD zD
+naD nbD ncD ndD neD nfD ngD nhD niD njD nkD nlD nmD nnD noD npD nqD nrD nsD ntD nuD nvD nwD nxD nyD nzD
+aE bE cE dE eE fE gE hE iE jE kE lE mE nE oE pE qE rE sE tE uE vE wE xE yE zE
+naE nbE ncE ndE neE nfE ngE nhE niE njE nkE nlE nmE nnE noE npE nqE nrE nsE ntE nuE nvE nwE nxE nyE nzE
+aF bF cF dF eF fF gF hF iF jF kF lF mF nF oF pF qF rF sF tF uF vF wF xF yF zF
+naF nbF ncF ndF neF nfF ngF nhF niF njF nkF nlF nmF nnF noF npF nqF nrF nsF ntF nuF nvF nwF nxF nyF nzF
+aG bG cG dG eG fG gG hG iG jG kG lG mG nG oG pG qG rG sG tG uG vG wG xG yG zG
+naG nbG ncG ndG neG nfG ngG nhG niG njG nkG nlG nmG nnG noG npG nqG nrG nsG ntG nuG nvG nwG nxG nyG nzG
+aH bH cH dH eH fH gH hH iH jH kH lH mH nH oH pH qH rH sH tH uH vH wH xH yH zH
+naH nbH ncH ndH neH nfH ngH nhH niH njH nkH nlH nmH nnH noH npH nqH nrH nsH ntH nuH nvH nwH nxH nyH nzH
+aI bI cI dI eI fI gI hI iI jI kI lI mI nI oI pI qI rI sI tI uI vI wI xI yI zI
+naI nbI ncI ndI neI nfI ngI nhI niI njI nkI nlI nmI nnI noI npI nqI nrI nsI ntI nuI nvI nwI nxI nyI nzI
+aJ bJ cJ dJ eJ fJ gJ hJ iJ jJ kJ lJ mJ nJ oJ pJ qJ rJ sJ tJ uJ vJ wJ xJ yJ zJ
+naJ nbJ ncJ ndJ neJ nfJ ngJ nhJ niJ njJ nkJ nlJ nmJ nnJ noJ npJ nqJ nrJ nsJ ntJ nuJ nvJ nwJ nxJ nyJ nzJ
+aK bK cK dK eK fK gK hK iK jK kK lK mK nK oK pK qK rK sK tK uK vK wK xK yK zK
+naK nbK ncK ndK neK nfK ngK nhK niK njK nkK nlK nmK nnK noK npK nqK nrK nsK ntK nuK nvK nwK nxK nyK nzK
+aL bL cL dL eL fL gL hL iL jL kL lL mL nL oL pL qL rL sL tL uL vL wL xL yL zL
+naL nbL ncL ndL neL nfL ngL nhL niL njL nkL nlL nmL nnL noL npL nqL nrL nsL ntL nuL nvL nwL nxL nyL nzL
+aM bM cM dM eM fM gM hM iM jM kM lM mM nM oM pM qM rM sM tM uM vM wM xM yM zM
+naM nbM ncM ndM neM nfM ngM nhM niM njM nkM nlM nmM nnM noM npM nqM nrM nsM ntM nuM nvM nwM nxM nyM nzM
+aN bN cN dN eN fN gN hN iN jN kN lN mN nN oN pN qN rN sN tN uN vN wN xN yN zN
+naN nbN ncN ndN neN nfN ngN nhN niN njN nkN nlN nmN nnN noN npN nqN nrN nsN ntN nuN nvN nwN nxN nyN nzN
+aO bO cO dO eO fO gO hO iO jO kO lO mO nO oO pO qO rO sO tO uO vO wO xO yO zO
+naO nbO ncO ndO neO nfO ngO nhO niO njO nkO nlO nmO nnO noO npO nqO nrO nsO ntO nuO nvO nwO nxO nyO nzO
+aP bP cP dP eP fP gP hP iP jP kP lP mP nP oP pP qP rP sP tP uP vP wP xP yP zP
+naP nbP ncP ndP neP nfP ngP nhP niP njP nkP nlP nmP nnP noP npP nqP nrP nsP ntP nuP nvP nwP nxP nyP nzP
+aQ bQ cQ dQ eQ fQ gQ hQ iQ jQ kQ lQ mQ nQ oQ pQ qQ rQ sQ tQ uQ vQ wQ xQ yQ zQ
+naQ nbQ ncQ ndQ neQ nfQ ngQ nhQ niQ njQ nkQ nlQ nmQ nnQ noQ npQ nqQ nrQ nsQ ntQ nuQ nvQ nwQ nxQ nyQ nzQ
+aR bR cR dR eR fR gR hR iR jR kR lR mR nR oR pR qR rR sR tR uR vR wR xR yR zR
+naR nbR ncR ndR neR nfR ngR nhR niR njR nkR nlR nmR nnR noR npR nqR nrR nsR ntR nuR nvR nwR nxR nyR nzR
+aS bS cS dS eS fS gS hS iS jS kS lS mS nS oS pS qS rS sS tS uS vS wS xS yS zS
+naS nbS ncS ndS neS nfS ngS nhS niS njS nkS nlS nmS nnS noS npS nqS nrS nsS ntS nuS nvS nwS nxS nyS nzS
+aT bT cT dT eT fT gT hT iT jT kT lT mT nT oT pT qT rT sT tT uT vT wT xT yT zT
+naT nbT ncT ndT neT nfT ngT nhT niT njT nkT nlT nmT nnT noT npT nqT nrT nsT ntT nuT nvT nwT nxT nyT nzT
+aU bU cU dU eU fU gU hU iU jU kU lU mU nU oU pU qU rU sU tU uU vU wU xU yU zU
+naU nbU ncU ndU neU nfU ngU nhU niU njU nkU nlU nmU nnU noU npU nqU nrU nsU ntU nuU nvU nwU nxU nyU nzU
+aV bV cV dV eV fV gV hV iV jV kV lV mV nV oV pV qV rV sV tV uV vV wV xV yV zV
+naV nbV ncV ndV neV nfV ngV nhV niV njV nkV nlV nmV nnV noV npV nqV nrV nsV ntV nuV nvV nwV nxV nyV nzV
+aW bW cW dW eW fW gW hW iW jW kW lW mW nW oW pW qW rW sW tW uW vW wW xW yW zW
+naW nbW ncW ndW neW nfW ngW nhW niW njW nkW nlW nmW nnW noW npW nqW nrW nsW ntW nuW nvW nwW nxW nyW nzW
+aX bX cX dX eX fX gX hX iX jX kX lX mX nX oX pX qX rX sX tX uX vX wX xX yX zX
+naX nbX ncX ndX neX nfX ngX nhX niX njX nkX nlX nmX nnX noX npX nqX nrX nsX ntX nuX nvX nwX nxX nyX nzX
+aY bY cY dY eY fY gY hY iY jY kY lY mY nY oY pY qY rY sY tY uY vY wY xY yY zY
+naY nbY ncY ndY neY nfY ngY nhY niY njY nkY nlY nmY nnY noY npY nqY nrY nsY ntY nuY nvY nwY nxY nyY nzY
+aZ bZ cZ dZ eZ fZ gZ hZ iZ jZ kZ lZ mZ nZ oZ pZ qZ rZ sZ tZ uZ vZ wZ xZ yZ zZ
+naZ nbZ ncZ ndZ neZ nfZ ngZ nhZ niZ njZ nkZ nlZ nmZ nnZ noZ npZ nqZ nrZ nsZ ntZ nuZ nvZ nwZ nxZ nyZ nzZ
+aĽ bĽ cĽ dĽ eĽ fĽ gĽ hĽ iĽ jĽ kĽ lĽ mĽ nĽ oĽ pĽ qĽ rĽ sĽ tĽ uĽ vĽ wĽ xĽ yĽ zĽ
+naĽ nbĽ ncĽ ndĽ neĽ nfĽ ngĽ nhĽ niĽ njĽ nkĽ nlĽ nmĽ nnĽ noĽ npĽ nqĽ nrĽ nsĽ ntĽ nuĽ nvĽ nwĽ nxĽ nyĽ nzĽ
+netHand áH éH íH óH úH ôH üH çH ñH áT éT íT óT úT ôT üT çT ñT áV éV íV óV úV ôV üV çV ñV áĽ éĽ íĽ óĽ úĽ ôĽ üĽ çĽ ñĽ áĮ éĮ íĮ óĮ úĮ ôĮ üĮ çĮ ñĮ
 
 ## Apostrophes and joining
 don't don’t it's it’s o'clock o’clock rock'n'roll rock’n’roll

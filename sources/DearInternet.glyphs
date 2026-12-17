@@ -52,7 +52,7 @@ code = "languagesystem DFLT dflt;\012\012languagesystem latn dflt;\012languagesy
 name = Languagesystems;
 },
 {
-code = "# Latin positional forms. Generated: edit the script, not this.\012#\012# The cmap glyph is the MEDIAL form, carrying both an entry column\012# and an exit column. These lookups STRIP connectors at word edges,\012# so no .medi glyphs are needed. init/medi/fina/isol as OpenType\012# features never fire on Latin (every Latin letter is\012# Joining_Type=U), which is why this lives in calt, with rclt as the\012# fallback for when calt is switched off.\012\012@lc = [a b c d e f g h i j k l m n o p q r s t u v w x y z aacute abreve\012        acircumflex adieresis ae agrave amacron aogonek aring atilde cacute\012        ccaron ccedilla cdotaccent dcaron dcroat eacute ecaron ecircumflex\012        edieresis edotaccent egrave emacron eogonek eth fi gbreve gcommaaccent\012        gdotaccent germandbls hbar iacute icircumflex idieresis idotless igrave\012        ij imacron iogonek jdotless kcommaaccent lacute lcaron lcommaaccent\012        lslash nacute ncaron ncommaaccent ntilde oacute ocircumflex odieresis oe\012        ograve ohungarumlaut omacron oslash otilde racute rcaron rcommaaccent\012        sacute scaron scedilla scommaaccent tcaron tcedilla tcommaaccent thorn\012        uacute ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring\012        wacute wcircumflex wdieresis wgrave yacute ycircumflex ydieresis ygrave\012        zacute zcaron zdotaccent];\012\012@lc_init = [a.init b.init c.init d.init e.init f.init g.init h.init i.init j.init\012             k.init l.init m.init n.init o.init p.init q.init r.init s.init t.init\012             u.init v.init w.init x.init y.init z.init aacute.init abreve.init\012             acircumflex.init adieresis.init ae.init agrave.init amacron.init\012             aogonek.init aring.init atilde.init cacute.init ccaron.init\012             ccedilla.init cdotaccent.init dcaron.init dcroat.init eacute.init\012             ecaron.init ecircumflex.init edieresis.init edotaccent.init egrave.init\012             emacron.init eogonek.init eth.init fi.init gbreve.init gcommaaccent.init\012             gdotaccent.init germandbls.init hbar.init iacute.init icircumflex.init\012             idieresis.init idotless.init igrave.init ij.init imacron.init\012             iogonek.init jdotless.init kcommaaccent.init lacute.init lcaron.init\012             lcommaaccent.init lslash.init nacute.init ncaron.init ncommaaccent.init\012             ntilde.init oacute.init ocircumflex.init odieresis.init oe.init\012             ograve.init ohungarumlaut.init omacron.init oslash.init otilde.init\012             racute.init rcaron.init rcommaaccent.init sacute.init scaron.init\012             scedilla.init scommaaccent.init tcaron.init tcedilla.init\012             tcommaaccent.init thorn.init uacute.init ucircumflex.init udieresis.init\012             ugrave.init uhungarumlaut.init umacron.init uogonek.init uring.init\012             wacute.init wcircumflex.init wdieresis.init wgrave.init yacute.init\012             ycircumflex.init ydieresis.init ygrave.init zacute.init zcaron.init\012             zdotaccent.init];\012\012@lc_fina = [a.fina b.fina c.fina d.fina e.fina f.fina g.fina h.fina i.fina j.fina\012             k.fina l.fina m.fina n.fina o.fina p.fina q.fina r.fina s.fina t.fina\012             u.fina v.fina w.fina x.fina y.fina z.fina aacute.fina abreve.fina\012             acircumflex.fina adieresis.fina ae.fina agrave.fina amacron.fina\012             aogonek.fina aring.fina atilde.fina cacute.fina ccaron.fina\012             ccedilla.fina cdotaccent.fina dcaron.fina dcroat.fina eacute.fina\012             ecaron.fina ecircumflex.fina edieresis.fina edotaccent.fina egrave.fina\012             emacron.fina eogonek.fina eth.fina fi.fina gbreve.fina gcommaaccent.fina\012             gdotaccent.fina germandbls.fina hbar.fina iacute.fina icircumflex.fina\012             idieresis.fina idotless.fina igrave.fina ij.fina imacron.fina\012             iogonek.fina jdotless.fina kcommaaccent.fina lacute.fina lcaron.fina\012             lcommaaccent.fina lslash.fina nacute.fina ncaron.fina ncommaaccent.fina\012             ntilde.fina oacute.fina ocircumflex.fina odieresis.fina oe.fina\012             ograve.fina ohungarumlaut.fina omacron.fina oslash.fina otilde.fina\012             racute.fina rcaron.fina rcommaaccent.fina sacute.fina scaron.fina\012             scedilla.fina scommaaccent.fina tcaron.fina tcedilla.fina\012             tcommaaccent.fina thorn.fina uacute.fina ucircumflex.fina udieresis.fina\012             ugrave.fina uhungarumlaut.fina umacron.fina uogonek.fina uring.fina\012             wacute.fina wcircumflex.fina wdieresis.fina wgrave.fina yacute.fina\012             ycircumflex.fina ydieresis.fina ygrave.fina zacute.fina zcaron.fina\012             zdotaccent.fina];\012\012@lc_isol = [a.isol b.isol c.isol d.isol e.isol f.isol g.isol h.isol i.isol j.isol\012             k.isol l.isol m.isol n.isol o.isol p.isol q.isol r.isol s.isol t.isol\012             u.isol v.isol w.isol x.isol y.isol z.isol aacute.isol abreve.isol\012             acircumflex.isol adieresis.isol ae.isol agrave.isol amacron.isol\012             aogonek.isol aring.isol atilde.isol cacute.isol ccaron.isol\012             ccedilla.isol cdotaccent.isol dcaron.isol dcroat.isol eacute.isol\012             ecaron.isol ecircumflex.isol edieresis.isol edotaccent.isol egrave.isol\012             emacron.isol eogonek.isol eth.isol fi.isol gbreve.isol gcommaaccent.isol\012             gdotaccent.isol germandbls.isol hbar.isol iacute.isol icircumflex.isol\012             idieresis.isol idotless.isol igrave.isol ij.isol imacron.isol\012             iogonek.isol jdotless.isol kcommaaccent.isol lacute.isol lcaron.isol\012             lcommaaccent.isol lslash.isol nacute.isol ncaron.isol ncommaaccent.isol\012             ntilde.isol oacute.isol ocircumflex.isol odieresis.isol oe.isol\012             ograve.isol ohungarumlaut.isol omacron.isol oslash.isol otilde.isol\012             racute.isol rcaron.isol rcommaaccent.isol sacute.isol scaron.isol\012             scedilla.isol scommaaccent.isol tcaron.isol tcedilla.isol\012             tcommaaccent.isol thorn.isol uacute.isol ucircumflex.isol udieresis.isol\012             ugrave.isol uhungarumlaut.isol umacron.isol uogonek.isol uring.isol\012             wacute.isol wcircumflex.isol wdieresis.isol wgrave.isol yacute.isol\012             ycircumflex.isol ydieresis.isol ygrave.isol zacute.isol zcaron.isol\012             zdotaccent.isol];\012\012# Connecting capitals, from the 'con-cap' right kern group.\012@uc_exit = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring\012            Atilde C Cacute Ccaron Ccedilla Cdotaccent E Eacute Ecaron Ecircumflex\012            Edieresis Edotaccent Egrave Emacron Eogonek G Gbreve Gcommaaccent\012            Gdotaccent H Hbar IJ J M N Nacute Ncaron Ncommaaccent Ntilde Q R Racute\012            Rcaron Rcommaaccent U Uacute Ucircumflex Udieresis Ugrave Uhungarumlaut\012            Umacron Uogonek Uring W Wacute Wcircumflex Wdieresis Wgrave Y Yacute\012            Ycircumflex Ydieresis Ygrave Z Zacute Zcaron Zdotaccent];\012\012# Quotes are isolated by default; they become medial only when\012# sandwiched between a connecting letter (lowercase or connecting\012# capital) and a lowercase letter. They never act as a joining trigger.\012@qs = [quotesingle quoteright];\012@qs_medi = [quotesingle.medi quoteright.medi];\012\012lookup quoteMedi {\012    lookupflag IgnoreMarks;\012    sub [@lc @uc_exit] @qs' @lc by @qs_medi;\012} quoteMedi;\012\012# Offers a connection rightwards: the next letter keeps its entry.\012@hasExit = [@lc @lc_init @qs_medi @uc_exit];\012\012# Accepts a connection leftwards: the previous letter keeps its exit.\012@hasEntry = [@lc @lc_fina @qs_medi];\012\012lookup stripEntry {\012    lookupflag IgnoreMarks;\012    ignore sub @hasExit @lc';\012    sub @lc' by @lc_init;\012} stripEntry;\012\012lookup stripExit {\012    lookupflag IgnoreMarks;\012    ignore sub @lc' @hasEntry;\012    ignore sub @lc_init' @hasEntry;\012    sub @lc' by @lc_fina;\012    sub @lc_init' by @lc_isol;\012} stripExit;\012\012# A connecting capital with a .fina form drops its exit unless the\012# next letter accepts a connection.\012@uc_noexit = [C Cacute Ccaron Ccedilla Cdotaccent];\012@uc_noexit_fina = [C.fina Cacute.fina Ccaron.fina Ccedilla.fina Cdotaccent.fina];\012\012lookup capNoExit {\012    lookupflag IgnoreMarks;\012    ignore sub @uc_noexit' @hasEntry;\012    sub @uc_noexit' by @uc_noexit_fina;\012} capNoExit;";
+code = "# Latin positional forms. Generated: edit the script, not this.\012#\012# The cmap glyph is the MEDIAL form, carrying both an entry column\012# and an exit column. These lookups STRIP connectors at word edges,\012# so no .medi glyphs are needed. init/medi/fina/isol as OpenType\012# features never fire on Latin (every Latin letter is\012# Joining_Type=U), which is why this lives in calt, with rclt as the\012# fallback for when calt is switched off.\012\012@lc = [a b c d e f g h i j k l m n o p q r s t u v w x y z aacute abreve\012        acircumflex adieresis ae agrave amacron aogonek aring atilde cacute\012        ccaron ccedilla cdotaccent dcaron dcroat eacute ecaron ecircumflex\012        edieresis edotaccent egrave emacron eogonek eth fi gbreve gcommaaccent\012        gdotaccent germandbls hbar iacute icircumflex idieresis idotless igrave\012        ij imacron iogonek jdotless kcommaaccent lacute lcaron lcommaaccent\012        lslash nacute ncaron ncommaaccent ntilde oacute ocircumflex odieresis oe\012        ograve ohungarumlaut omacron oslash otilde racute rcaron rcommaaccent\012        sacute scaron scedilla scommaaccent tcaron tcedilla tcommaaccent thorn\012        uacute ucircumflex udieresis ugrave uhungarumlaut umacron uogonek uring\012        wacute wcircumflex wdieresis wgrave yacute ycircumflex ydieresis ygrave\012        zacute zcaron zdotaccent];\012\012@lc_init = [a.init b.init c.init d.init e.init f.init g.init h.init i.init j.init\012             k.init l.init m.init n.init o.init p.init q.init r.init s.init t.init\012             u.init v.init w.init x.init y.init z.init aacute.init abreve.init\012             acircumflex.init adieresis.init ae.init agrave.init amacron.init\012             aogonek.init aring.init atilde.init cacute.init ccaron.init\012             ccedilla.init cdotaccent.init dcaron.init dcroat.init eacute.init\012             ecaron.init ecircumflex.init edieresis.init edotaccent.init egrave.init\012             emacron.init eogonek.init eth.init fi.init gbreve.init gcommaaccent.init\012             gdotaccent.init germandbls.init hbar.init iacute.init icircumflex.init\012             idieresis.init idotless.init igrave.init ij.init imacron.init\012             iogonek.init jdotless.init kcommaaccent.init lacute.init lcaron.init\012             lcommaaccent.init lslash.init nacute.init ncaron.init ncommaaccent.init\012             ntilde.init oacute.init ocircumflex.init odieresis.init oe.init\012             ograve.init ohungarumlaut.init omacron.init oslash.init otilde.init\012             racute.init rcaron.init rcommaaccent.init sacute.init scaron.init\012             scedilla.init scommaaccent.init tcaron.init tcedilla.init\012             tcommaaccent.init thorn.init uacute.init ucircumflex.init udieresis.init\012             ugrave.init uhungarumlaut.init umacron.init uogonek.init uring.init\012             wacute.init wcircumflex.init wdieresis.init wgrave.init yacute.init\012             ycircumflex.init ydieresis.init ygrave.init zacute.init zcaron.init\012             zdotaccent.init];\012\012@lc_fina = [a.fina b.fina c.fina d.fina e.fina f.fina g.fina h.fina i.fina j.fina\012             k.fina l.fina m.fina n.fina o.fina p.fina q.fina r.fina s.fina t.fina\012             u.fina v.fina w.fina x.fina y.fina z.fina aacute.fina abreve.fina\012             acircumflex.fina adieresis.fina ae.fina agrave.fina amacron.fina\012             aogonek.fina aring.fina atilde.fina cacute.fina ccaron.fina\012             ccedilla.fina cdotaccent.fina dcaron.fina dcroat.fina eacute.fina\012             ecaron.fina ecircumflex.fina edieresis.fina edotaccent.fina egrave.fina\012             emacron.fina eogonek.fina eth.fina fi.fina gbreve.fina gcommaaccent.fina\012             gdotaccent.fina germandbls.fina hbar.fina iacute.fina icircumflex.fina\012             idieresis.fina idotless.fina igrave.fina ij.fina imacron.fina\012             iogonek.fina jdotless.fina kcommaaccent.fina lacute.fina lcaron.fina\012             lcommaaccent.fina lslash.fina nacute.fina ncaron.fina ncommaaccent.fina\012             ntilde.fina oacute.fina ocircumflex.fina odieresis.fina oe.fina\012             ograve.fina ohungarumlaut.fina omacron.fina oslash.fina otilde.fina\012             racute.fina rcaron.fina rcommaaccent.fina sacute.fina scaron.fina\012             scedilla.fina scommaaccent.fina tcaron.fina tcedilla.fina\012             tcommaaccent.fina thorn.fina uacute.fina ucircumflex.fina udieresis.fina\012             ugrave.fina uhungarumlaut.fina umacron.fina uogonek.fina uring.fina\012             wacute.fina wcircumflex.fina wdieresis.fina wgrave.fina yacute.fina\012             ycircumflex.fina ydieresis.fina ygrave.fina zacute.fina zcaron.fina\012             zdotaccent.fina];\012\012@lc_isol = [a.isol b.isol c.isol d.isol e.isol f.isol g.isol h.isol i.isol j.isol\012             k.isol l.isol m.isol n.isol o.isol p.isol q.isol r.isol s.isol t.isol\012             u.isol v.isol w.isol x.isol y.isol z.isol aacute.isol abreve.isol\012             acircumflex.isol adieresis.isol ae.isol agrave.isol amacron.isol\012             aogonek.isol aring.isol atilde.isol cacute.isol ccaron.isol\012             ccedilla.isol cdotaccent.isol dcaron.isol dcroat.isol eacute.isol\012             ecaron.isol ecircumflex.isol edieresis.isol edotaccent.isol egrave.isol\012             emacron.isol eogonek.isol eth.isol fi.isol gbreve.isol gcommaaccent.isol\012             gdotaccent.isol germandbls.isol hbar.isol iacute.isol icircumflex.isol\012             idieresis.isol idotless.isol igrave.isol ij.isol imacron.isol\012             iogonek.isol jdotless.isol kcommaaccent.isol lacute.isol lcaron.isol\012             lcommaaccent.isol lslash.isol nacute.isol ncaron.isol ncommaaccent.isol\012             ntilde.isol oacute.isol ocircumflex.isol odieresis.isol oe.isol\012             ograve.isol ohungarumlaut.isol omacron.isol oslash.isol otilde.isol\012             racute.isol rcaron.isol rcommaaccent.isol sacute.isol scaron.isol\012             scedilla.isol scommaaccent.isol tcaron.isol tcedilla.isol\012             tcommaaccent.isol thorn.isol uacute.isol ucircumflex.isol udieresis.isol\012             ugrave.isol uhungarumlaut.isol umacron.isol uogonek.isol uring.isol\012             wacute.isol wcircumflex.isol wdieresis.isol wgrave.isol yacute.isol\012             ycircumflex.isol ydieresis.isol ygrave.isol zacute.isol zcaron.isol\012             zdotaccent.isol];\012\012# Connecting capitals, from the 'con-cap' right kern group.\012@uc_exit = [A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring\012            Atilde C Cacute Ccaron Ccedilla Cdotaccent E Eacute Ecaron Ecircumflex\012            Edieresis Edotaccent Egrave Emacron Eogonek G Gbreve Gcommaaccent\012            Gdotaccent H Hbar IJ J K Kcommaaccent M N Nacute Ncaron Ncommaaccent\012            Ntilde Q R Racute Rcaron Rcommaaccent U Uacute Ucircumflex Udieresis\012            Ugrave Uhungarumlaut Umacron Uogonek Uring W Wacute Wcircumflex\012            Wdieresis Wgrave Y Yacute Ycircumflex Ydieresis Ygrave Z Zacute Zcaron\012            Zdotaccent];\012\012# Quotes are isolated by default; they become medial only when\012# sandwiched between a connecting letter (lowercase or connecting\012# capital) and a lowercase letter. They never act as a joining trigger.\012@qs = [quotesingle quoteright];\012@qs_medi = [quotesingle.medi quoteright.medi];\012\012lookup quoteMedi {\012    lookupflag IgnoreMarks;\012    sub [@lc @uc_exit] @qs' @lc by @qs_medi;\012} quoteMedi;\012\012# Offers a connection rightwards: the next letter keeps its entry.\012@hasExit = [@lc @lc_init @qs_medi @uc_exit];\012\012# Accepts a connection leftwards: the previous letter keeps its exit.\012@hasEntry = [@lc @lc_fina @qs_medi];\012\012lookup stripEntry {\012    lookupflag IgnoreMarks;\012    ignore sub @hasExit @lc';\012    sub @lc' by @lc_init;\012} stripEntry;\012\012lookup stripExit {\012    lookupflag IgnoreMarks;\012    ignore sub @lc' @hasEntry;\012    ignore sub @lc_init' @hasEntry;\012    sub @lc' by @lc_fina;\012    sub @lc_init' by @lc_isol;\012} stripExit;\012\012# A connecting capital with a .fina form drops its exit unless the\012# next letter accepts a connection.\012@uc_noexit = [C Cacute Ccaron Ccedilla Cdotaccent];\012@uc_noexit_fina = [C.fina Cacute.fina Ccaron.fina Ccedilla.fina Cdotaccent.fina];\012\012lookup capNoExit {\012    lookupflag IgnoreMarks;\012    ignore sub @uc_noexit' @hasEntry;\012    sub @uc_noexit' by @uc_noexit_fina;\012} capNoExit;";
 name = positional;
 }
 );
@@ -550,6 +550,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "capital-AE";
+rightKerningGroup = "capital-AE";
 unicode = 00C6;
 },
 {
@@ -665,6 +667,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-B";
+rightKerningGroup = "capital-B";
 unicode = 0042;
 },
 {
@@ -1115,6 +1118,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-D";
+rightKerningGroup = "capital-D";
 unicode = 0044;
 },
 {
@@ -1140,6 +1144,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "capital-Eth";
+rightKerningGroup = "capital-Eth";
 unicode = 00D0;
 },
 {
@@ -1161,6 +1167,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-D";
+rightKerningGroup = "capital-D";
 unicode = 010E;
 },
 {
@@ -1176,6 +1183,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "capital-Dcroat";
+rightKerningGroup = "capital-Dcroat";
 unicode = 0110;
 },
 {
@@ -1506,6 +1515,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-F";
+rightKerningGroup = "capital-F";
 unicode = 0046;
 },
 {
@@ -1945,6 +1955,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "capital-Hbar";
 leftMetricsKey = "=H";
 rightKerningGroup = "con-cap";
 rightMetricsKey = "=H";
@@ -2016,6 +2027,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 0049;
 },
 {
@@ -2049,6 +2061,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "capital-IJ";
 rightKerningGroup = "con-cap";
 unicode = 0132;
 },
@@ -2071,6 +2084,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 00CD;
 },
 {
@@ -2092,6 +2106,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 00CE;
 },
 {
@@ -2113,6 +2128,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 00CF;
 },
 {
@@ -2133,6 +2149,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 0130;
 },
 {
@@ -2154,6 +2171,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 00CC;
 },
 {
@@ -2174,6 +2192,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 012A;
 },
 {
@@ -2195,6 +2214,7 @@ width = 300;
 }
 );
 leftKerningGroup = "capital-I";
+rightKerningGroup = "capital-I";
 unicode = 012E;
 },
 {
@@ -2401,7 +2421,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-K";
-rightKerningGroup = "capital-K";
+rightKerningGroup = "con-cap";
 unicode = 004B;
 },
 {
@@ -2421,7 +2441,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-K";
-rightKerningGroup = "capital-K";
+rightKerningGroup = "con-cap";
 unicode = 0136;
 },
 {
@@ -2537,6 +2557,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-L";
+rightKerningGroup = "capital-Lcaron";
 unicode = 013D;
 },
 {
@@ -2586,6 +2607,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "capital-Lslash";
+rightKerningGroup = "capital-Lslash";
 unicode = 0141;
 },
 {
@@ -3073,6 +3096,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 004F;
 },
 {
@@ -3094,6 +3118,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 00D3;
 },
 {
@@ -3115,6 +3140,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 00D4;
 },
 {
@@ -3136,6 +3162,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 00D6;
 },
 {
@@ -3157,6 +3184,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 00D2;
 },
 {
@@ -3178,6 +3206,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 0150;
 },
 {
@@ -3198,6 +3227,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 014C;
 },
 {
@@ -3245,6 +3275,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "capital-Oslash";
+rightKerningGroup = "capital-Oslash";
 unicode = 00D8;
 },
 {
@@ -3266,6 +3298,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-O";
+rightKerningGroup = "capital-O";
 unicode = 00D5;
 },
 {
@@ -3395,6 +3428,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "capital-OE";
+rightKerningGroup = "capital-OE";
 unicode = 0152;
 },
 {
@@ -3562,6 +3597,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "capital-Thorn";
+rightKerningGroup = "capital-Thorn";
 unicode = 00DE;
 },
 {
@@ -4111,6 +4148,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "capital-Germandbls";
+rightKerningGroup = "capital-Germandbls";
 unicode = 1E9E;
 },
 {
@@ -4933,6 +4972,7 @@ width = 700;
 }
 );
 leftKerningGroup = "capital-X";
+rightKerningGroup = "capital-X";
 unicode = 0058;
 },
 {
@@ -5443,6 +5483,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -5506,6 +5547,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-a.init";
 },
 {
 color = 6;
@@ -5575,6 +5617,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = aacute;
@@ -5619,6 +5663,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -5641,7 +5686,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -5664,7 +5709,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = abreve;
@@ -5710,6 +5756,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -5732,7 +5779,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -5755,7 +5802,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = acircumflex;
@@ -5800,6 +5848,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -5822,7 +5871,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -5845,7 +5894,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = adieresis;
@@ -5889,6 +5939,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -5910,7 +5961,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -5933,7 +5984,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = agrave;
@@ -5978,6 +6030,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -6000,7 +6053,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -6023,7 +6076,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = amacron;
@@ -6068,6 +6122,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -6090,7 +6145,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -6113,7 +6168,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = aogonek;
@@ -6162,6 +6218,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -6178,6 +6235,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -6194,6 +6252,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = aring;
@@ -6234,6 +6294,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -6255,6 +6316,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -6277,6 +6339,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = atilde;
@@ -6317,6 +6381,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -6338,6 +6403,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -6359,6 +6425,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = ae;
@@ -6473,6 +6541,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -6489,6 +6558,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-x.init";
 },
 {
 color = 6;
@@ -6505,6 +6575,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-x.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = b;
@@ -6664,6 +6736,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-b.fina";
 },
 {
 color = 6;
@@ -6681,6 +6754,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -6758,6 +6832,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-b.isol";
 },
 {
 glyphname = c;
@@ -6887,6 +6963,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-b.isol";
 },
 {
 color = 6;
@@ -6946,7 +7023,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = V;
+leftKerningGroup = "lc-a.init";
 rightKerningGroup = "lc-c";
 },
 {
@@ -7002,7 +7079,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-rightKerningGroup = "lc-c";
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-b.fina";
 },
 {
 glyphname = cacute;
@@ -7044,6 +7122,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-cacute.fina";
 },
 {
 color = 6;
@@ -7065,6 +7144,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -7086,6 +7166,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = ccaron;
@@ -7127,6 +7209,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-cacute.fina";
 },
 {
 color = 6;
@@ -7148,6 +7231,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -7169,6 +7253,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = ccedilla;
@@ -7210,6 +7296,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-g.fina";
 },
 {
 color = 6;
@@ -7230,6 +7317,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-a.init";
 },
 {
 color = 6;
@@ -7252,7 +7340,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-rightKerningGroup = "lc-c";
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-g.isol";
 },
 {
 glyphname = cdotaccent;
@@ -7293,6 +7382,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-cdotaccent.fina";
 },
 {
 color = 6;
@@ -7314,6 +7404,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -7335,6 +7426,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-ograve.isol";
 },
 {
 glyphname = d;
@@ -7433,6 +7526,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -7449,6 +7543,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -7465,6 +7560,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = eth;
@@ -7506,6 +7603,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -7522,6 +7620,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -7538,6 +7637,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = dcaron;
@@ -7574,6 +7675,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-dcaron.fina";
 },
 {
 color = 6;
@@ -7590,6 +7692,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -7606,6 +7709,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-dcaron.fina";
 },
 {
 glyphname = dcroat;
@@ -7638,6 +7743,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -7654,6 +7760,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -7670,6 +7777,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = e;
@@ -7756,6 +7865,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-e.fina";
 },
 {
 color = 6;
@@ -7815,7 +7925,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "-100";
+leftKerningGroup = "lc-a.init";
 },
 {
 color = 6;
@@ -7870,6 +7980,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-e.isol";
+rightKerningGroup = "lc-e.isol";
 },
 {
 glyphname = eacute;
@@ -7910,6 +8022,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -7931,6 +8044,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -7952,6 +8066,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-eacute.isol";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 glyphname = ecaron;
@@ -7992,6 +8108,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -8013,6 +8130,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -8034,6 +8152,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 glyphname = ecircumflex;
@@ -8074,6 +8194,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -8095,6 +8216,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -8116,6 +8238,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 glyphname = edieresis;
@@ -8156,6 +8280,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -8177,6 +8302,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -8198,6 +8324,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 glyphname = edotaccent;
@@ -8238,6 +8366,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 color = 6;
@@ -8259,6 +8388,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -8280,6 +8410,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-eacute.isol";
+rightKerningGroup = "lc-egrave.isol";
 },
 {
 glyphname = egrave;
@@ -8321,6 +8453,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 color = 6;
@@ -8342,6 +8475,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -8363,6 +8497,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-egrave.isol";
 },
 {
 glyphname = emacron;
@@ -8403,6 +8539,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -8424,6 +8561,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -8445,6 +8583,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 glyphname = eogonek;
@@ -8487,6 +8627,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-e.fina";
 },
 {
 color = 6;
@@ -8508,6 +8649,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-g.init";
 },
 {
 color = 6;
@@ -8530,6 +8672,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-eogonek.isol";
+rightKerningGroup = "lc-e.isol";
 },
 {
 glyphname = f;
@@ -8648,6 +8792,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -8746,6 +8891,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
 },
 {
 color = 6;
@@ -8844,6 +8990,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-f.fina";
 },
 {
 glyphname = g;
@@ -9029,6 +9177,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-g.fina";
 },
 {
 color = 6;
@@ -9117,6 +9266,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-g.init";
 },
 {
 color = 6;
@@ -9200,6 +9350,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-g.init";
+rightKerningGroup = "lc-g.isol";
 },
 {
 glyphname = gbreve;
@@ -9242,6 +9394,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-gbreve.fina";
 },
 {
 color = 6;
@@ -9263,6 +9416,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -9284,6 +9438,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-gbreve.isol";
 },
 {
 glyphname = gcommaaccent;
@@ -9325,6 +9481,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-j.isol";
 },
 {
 color = 6;
@@ -9346,6 +9503,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -9367,6 +9525,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-f.fina";
 },
 {
 glyphname = gdotaccent;
@@ -9407,6 +9567,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-ygrave.isol";
 },
 {
 color = 6;
@@ -9428,6 +9589,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -9449,6 +9611,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 glyphname = h;
@@ -9542,6 +9706,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -9620,6 +9785,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-h.init";
 },
 {
 color = 6;
@@ -9698,6 +9864,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-h.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = hbar;
@@ -9747,6 +9915,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -9835,6 +10004,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-h.init";
 },
 {
 color = 6;
@@ -9857,6 +10027,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-h.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = i;
@@ -9933,6 +10105,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -9950,6 +10123,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -9973,6 +10147,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = idotless;
@@ -10039,6 +10215,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -10055,6 +10232,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-x.init";
 },
 {
 color = 6;
@@ -10071,6 +10249,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-x.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = iacute;
@@ -10115,6 +10295,7 @@ width = 300;
 }
 );
 leftKerningGroup = "i-accent";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -10137,7 +10318,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -10160,7 +10341,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = icircumflex;
@@ -10207,6 +10389,7 @@ width = 300;
 }
 );
 leftKerningGroup = "i-accent";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -10229,7 +10412,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
 },
 {
 color = 6;
@@ -10252,7 +10435,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = idieresis;
@@ -10297,6 +10481,7 @@ width = 300;
 }
 );
 leftKerningGroup = "i-accent";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -10319,7 +10504,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
 },
 {
 color = 6;
@@ -10342,7 +10527,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = igrave;
@@ -10387,6 +10573,7 @@ width = 300;
 }
 );
 leftKerningGroup = "i-accent";
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -10409,7 +10596,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
 },
 {
 color = 6;
@@ -10432,7 +10619,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = ij;
@@ -10475,6 +10663,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -10491,6 +10680,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -10507,6 +10697,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = imacron;
@@ -10551,6 +10743,7 @@ width = 300;
 }
 );
 leftKerningGroup = "i-accent";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -10573,7 +10766,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
 },
 {
 color = 6;
@@ -10596,7 +10789,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "i-accent";
+leftKerningGroup = "lc-igrave.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = iogonek;
@@ -10644,6 +10838,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -10669,6 +10864,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -10694,6 +10890,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = j;
@@ -10783,6 +10981,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -10852,6 +11051,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-f.init";
 },
 {
 color = 6;
@@ -10916,6 +11116,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-j.isol";
 },
 {
 glyphname = jdotless;
@@ -11000,6 +11202,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -11016,6 +11219,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-jdotless.init";
 },
 {
 color = 6;
@@ -11032,6 +11236,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-jdotless.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = k;
@@ -11125,6 +11331,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -11141,6 +11348,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11157,6 +11365,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = kcommaaccent;
@@ -11195,6 +11405,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -11215,6 +11426,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11235,6 +11447,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = l;
@@ -11314,6 +11528,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -11331,6 +11546,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11348,6 +11564,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = lacute;
@@ -11389,6 +11607,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-lacute.fina";
 },
 {
 color = 6;
@@ -11410,6 +11629,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11431,6 +11651,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-lacute.fina";
 },
 {
 glyphname = lcaron;
@@ -11474,6 +11696,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-dcaron.fina";
 },
 {
 color = 6;
@@ -11496,6 +11719,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11518,6 +11742,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-dcaron.fina";
 },
 {
 glyphname = lcommaaccent;
@@ -11559,6 +11785,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -11580,6 +11807,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -11601,6 +11829,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = lslash;
@@ -11644,6 +11874,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 color = 6;
@@ -11660,6 +11891,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -11676,6 +11908,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 glyphname = m;
@@ -11779,6 +12013,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -11867,6 +12102,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -11955,6 +12191,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = n;
@@ -12050,6 +12288,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -12119,6 +12358,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -12188,6 +12428,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = nacute;
@@ -12229,6 +12471,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -12250,6 +12493,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -12271,6 +12515,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = ncaron;
@@ -12312,6 +12558,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -12333,6 +12580,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -12354,6 +12602,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = ncommaaccent;
@@ -12394,6 +12644,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -12414,6 +12665,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -12434,6 +12686,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = ntilde;
@@ -12475,6 +12729,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-eth.fina";
 },
 {
 color = 6;
@@ -12496,6 +12751,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -12517,6 +12773,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-eth.fina";
 },
 {
 glyphname = o;
@@ -12653,6 +12911,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-o.fina";
 },
 {
 color = 6;
@@ -12717,7 +12976,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "0";
+leftKerningGroup = "lc-a.init";
 },
 {
 color = 6;
@@ -12777,6 +13036,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-b.fina";
 },
 {
 glyphname = oacute;
@@ -12821,6 +13082,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-oacute.fina";
 },
 {
 color = 6;
@@ -12843,7 +13105,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-lslash.init";
 },
 {
 color = 6;
@@ -12866,7 +13128,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = ocircumflex;
@@ -12911,6 +13174,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-oacute.fina";
 },
 {
 color = 6;
@@ -12933,7 +13197,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -12956,7 +13220,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = odieresis;
@@ -13001,6 +13266,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-oacute.fina";
 },
 {
 color = 6;
@@ -13023,7 +13289,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -13046,7 +13312,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = ograve;
@@ -13091,6 +13358,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-o.fina";
 },
 {
 color = 6;
@@ -13113,7 +13381,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -13136,7 +13404,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-ograve.isol";
 },
 {
 glyphname = ohungarumlaut;
@@ -13178,6 +13447,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-gbreve.isol";
 },
 {
 color = 6;
@@ -13199,7 +13469,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -13221,7 +13491,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-ohungarumlaut.isol";
 },
 {
 glyphname = omacron;
@@ -13265,6 +13536,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-oacute.fina";
 },
 {
 color = 6;
@@ -13286,7 +13558,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -13308,7 +13580,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-cacute.isol";
 },
 {
 glyphname = oslash;
@@ -13418,6 +13691,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-e.fina";
 },
 {
 color = 6;
@@ -13434,6 +13708,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -13450,6 +13725,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-e.fina";
 },
 {
 glyphname = otilde;
@@ -13493,6 +13770,7 @@ width = 500;
 }
 );
 leftKerningGroup = "oa-accent";
+rightKerningGroup = "lc-eacute.isol";
 },
 {
 color = 6;
@@ -13514,7 +13792,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -13536,7 +13814,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
-leftKerningGroup = "oa-accent";
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-gbreve.isol";
 },
 {
 glyphname = oe;
@@ -13651,6 +13930,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -13667,6 +13947,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-d.init";
 },
 {
 color = 6;
@@ -13683,6 +13964,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-d.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = p;
@@ -13777,6 +14060,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -13850,6 +14134,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -13923,6 +14208,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = thorn;
@@ -14032,6 +14319,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -14048,6 +14336,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -14064,6 +14353,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = q;
@@ -14223,6 +14514,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-g.isol";
 },
 {
 color = 6;
@@ -14301,6 +14593,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-a.init";
 },
 {
 color = 6;
@@ -14379,6 +14672,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = r;
@@ -14478,6 +14773,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -14556,6 +14852,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-r.init";
 },
 {
 color = 6;
@@ -14634,6 +14931,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-r.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = racute;
@@ -14676,6 +14975,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -14697,6 +14997,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-r.init";
 },
 {
 color = 6;
@@ -14718,6 +15019,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-r.init";
+rightKerningGroup = "lc-racute.isol";
 },
 {
 glyphname = rcaron;
@@ -14761,6 +15064,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -14783,6 +15087,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
 },
 {
 color = 6;
@@ -14805,6 +15110,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-r.init";
+rightKerningGroup = "lc-racute.isol";
 },
 {
 glyphname = rcommaaccent;
@@ -14843,6 +15150,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -14864,6 +15172,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-y.init";
 },
 {
 color = 6;
@@ -14884,6 +15193,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-r.init";
+rightKerningGroup = "lc-rcommaaccent.isol";
 },
 {
 glyphname = s;
@@ -15021,6 +15332,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-s.fina";
 },
 {
 color = 6;
@@ -15085,6 +15397,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-s.init";
 },
 {
 color = 6;
@@ -15148,6 +15461,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-e.fina";
 },
 {
 glyphname = sacute;
@@ -15196,6 +15511,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-j.isol";
 },
 {
 color = 6;
@@ -15217,6 +15533,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-sacute.init";
 },
 {
 color = 6;
@@ -15238,6 +15555,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-lslash.init";
+rightKerningGroup = "lc-f.fina";
 },
 {
 glyphname = scaron;
@@ -15279,6 +15598,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-j.isol";
 },
 {
 color = 6;
@@ -15300,6 +15620,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-scaron.init";
 },
 {
 color = 6;
@@ -15321,6 +15642,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-f.fina";
 },
 {
 glyphname = scedilla;
@@ -15363,6 +15686,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-g.fina";
 },
 {
 color = 6;
@@ -15385,6 +15709,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-s.init";
 },
 {
 color = 6;
@@ -15407,6 +15732,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-g.isol";
 },
 {
 glyphname = scommaaccent;
@@ -15448,6 +15775,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-g.fina";
 },
 {
 color = 6;
@@ -15468,6 +15796,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-s.init";
 },
 {
 color = 6;
@@ -15488,6 +15817,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 300;
 }
 );
+leftKerningGroup = "lc-a.init";
+rightKerningGroup = "lc-g.isol";
 },
 {
 glyphname = germandbls;
@@ -15606,6 +15937,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -15709,6 +16041,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-h.init";
 },
 {
 color = 6;
@@ -15725,6 +16058,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = t;
@@ -15818,6 +16153,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -15834,6 +16170,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -15851,6 +16188,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = tcaron;
@@ -15894,6 +16233,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-tcaron.fina";
 },
 {
 color = 6;
@@ -15916,6 +16256,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -15938,6 +16279,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-tcaron.fina";
 },
 {
 glyphname = tcedilla;
@@ -15979,6 +16322,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-tcedilla.fina";
 },
 {
 color = 6;
@@ -16000,6 +16344,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -16021,6 +16366,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-tcedilla.fina";
 },
 {
 glyphname = tcommaaccent;
@@ -16059,6 +16406,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -16079,6 +16427,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
 },
 {
 color = 6;
@@ -16099,6 +16448,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-b.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = u;
@@ -16195,6 +16546,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -16269,6 +16621,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -16343,6 +16696,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = uacute;
@@ -16383,6 +16738,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -16404,6 +16760,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -16425,6 +16782,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = ucircumflex;
@@ -16465,6 +16824,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -16486,6 +16846,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16507,6 +16868,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = udieresis;
@@ -16547,6 +16910,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -16568,6 +16932,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16589,6 +16954,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = ugrave;
@@ -16630,6 +16997,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -16651,6 +17019,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16672,6 +17041,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = uhungarumlaut;
@@ -16711,6 +17082,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-gbreve.isol";
 },
 {
 color = 6;
@@ -16731,6 +17103,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16751,6 +17124,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-gbreve.isol";
 },
 {
 glyphname = umacron;
@@ -16791,6 +17166,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -16812,6 +17188,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16833,6 +17210,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = uogonek;
@@ -16874,6 +17253,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -16895,6 +17275,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -16916,6 +17297,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = uring;
@@ -16956,6 +17339,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-d.fina";
 },
 {
 color = 6;
@@ -16977,6 +17361,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
 },
 {
 color = 6;
@@ -16998,6 +17383,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-uring.init";
+rightKerningGroup = "lc-d.fina";
 },
 {
 glyphname = v;
@@ -17132,6 +17519,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-v.fina";
 },
 {
 color = 6;
@@ -17200,6 +17588,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-r.init";
 },
 {
 color = 6;
@@ -17258,6 +17647,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-r.init";
+rightKerningGroup = "lc-v.fina";
 },
 {
 glyphname = w;
@@ -17373,6 +17764,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17477,6 +17869,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -17576,6 +17969,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = wacute;
@@ -17617,6 +18012,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17638,6 +18034,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -17659,6 +18056,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-wacute.isol";
 },
 {
 glyphname = wcircumflex;
@@ -17700,6 +18099,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17721,6 +18121,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -17742,6 +18143,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-wacute.isol";
 },
 {
 glyphname = wdieresis;
@@ -17783,6 +18186,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17804,6 +18208,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -17825,6 +18230,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-wacute.isol";
 },
 {
 glyphname = wgrave;
@@ -17867,6 +18274,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17888,6 +18296,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 700;
 }
 );
+leftKerningGroup = "lc-m.init";
 },
 {
 color = 6;
@@ -17909,6 +18318,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+leftKerningGroup = "lc-m.init";
+rightKerningGroup = "lc-wacute.isol";
 },
 {
 glyphname = x;
@@ -17982,6 +18393,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+rightKerningGroup = "lc-a.fina";
 },
 {
 color = 6;
@@ -17999,6 +18411,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-x.init";
 },
 {
 color = 6;
@@ -18016,6 +18429,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-x.init";
+rightKerningGroup = "lc-a.fina";
 },
 {
 glyphname = y;
@@ -18207,6 +18622,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-g.isol";
 },
 {
 color = 6;
@@ -18301,6 +18717,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-y.init";
 },
 {
 color = 6;
@@ -18390,6 +18807,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-y.isol";
+rightKerningGroup = "lc-g.fina";
 },
 {
 glyphname = yacute;
@@ -18430,6 +18849,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -18451,6 +18871,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
 },
 {
 color = 6;
@@ -18472,6 +18893,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-yacute.isol";
+rightKerningGroup = "lc-j.isol";
 },
 {
 glyphname = ycircumflex;
@@ -18512,6 +18935,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -18533,6 +18957,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -18554,6 +18979,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-j.isol";
 },
 {
 glyphname = ydieresis;
@@ -18594,6 +19021,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-f.fina";
 },
 {
 color = 6;
@@ -18615,6 +19043,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -18636,6 +19065,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-j.isol";
 },
 {
 glyphname = ygrave;
@@ -18677,6 +19108,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+rightKerningGroup = "lc-lslash.fina";
 },
 {
 color = 6;
@@ -18698,6 +19130,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -18719,6 +19152,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 500;
 }
 );
+leftKerningGroup = "lc-f.init";
+rightKerningGroup = "lc-ygrave.isol";
 },
 {
 glyphname = z;
@@ -18833,6 +19268,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-z.fina";
 },
 {
 color = 6;
@@ -18911,6 +19347,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-y.init";
 },
 {
 color = 6;
@@ -18983,6 +19420,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-y.init";
+rightKerningGroup = "lc-z.isol";
 },
 {
 glyphname = zacute;
@@ -19024,6 +19463,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-zacute.fina";
 },
 {
 color = 6;
@@ -19045,6 +19485,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
 },
 {
 color = 6;
@@ -19066,6 +19507,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
+rightKerningGroup = "lc-zacute.isol";
 },
 {
 glyphname = zcaron;
@@ -19107,6 +19550,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-zacute.fina";
 },
 {
 color = 6;
@@ -19128,6 +19572,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
 },
 {
 color = 6;
@@ -19149,6 +19594,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-aring.init";
+rightKerningGroup = "lc-zacute.isol";
 },
 {
 glyphname = zdotaccent;
@@ -19190,6 +19637,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 600;
 }
 );
+rightKerningGroup = "lc-z.fina";
 },
 {
 color = 6;
@@ -19211,6 +19659,7 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
 },
 {
 color = 6;
@@ -19232,6 +19681,8 @@ layerId = "75108526-1C95-4D95-AC49-621FCC68EF9F";
 width = 400;
 }
 );
+leftKerningGroup = "lc-rcaron.init";
+rightKerningGroup = "lc-z.isol";
 },
 {
 export = 0;
@@ -25946,38 +26397,42 @@ keepAlternatesTogether = 1;
 kerning = {
 "75108526-1C95-4D95-AC49-621FCC68EF9F" = {
 "@MMK_L_P" = {
-"@MMK_R_0" = -100;
 "@MMK_R_capital-F" = -100;
-a.init = -100;
-a.isol = -100;
 comma = -200;
-o.isol = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-a.init" = -100;
+"@MMK_R_lc-b.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-d.init" = -200;
+"@MMK_R_lc-lslash.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-e.isol" = -200;
+"@MMK_R_lc-g.init" = -100;
+"@MMK_R_lc-eogonek.isol" = -200;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -200;
 };
 "@MMK_L_V" = {
-"@MMK_R_0" = -100;
-a.init = -100;
-a.isol = -100;
-b.init = -100;
-b.isol = -100;
-c.init = -100;
-c.isol = -100;
-ccedilla.isol = -100;
-g.init = -100;
-g.isol = -100;
-i.init = -100;
-i.isol = -100;
-j.init = -100;
-j.isol = -100;
-l.init = -100;
-l.isol = -100;
 o = -100;
-o.isol = -100;
-q.init = -100;
-q.isol = -100;
 slash = -200;
-x.init = -100;
-x.isol = -100;
-y.isol = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-a.init" = -100;
+"@MMK_R_lc-b.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-d.init" = -200;
+"@MMK_R_lc-lslash.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-e.isol" = -200;
+"@MMK_R_lc-g.init" = -100;
+"@MMK_R_lc-eogonek.isol" = -200;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -200;
 };
 "@MMK_L_capital-L" = {
 "@MMK_R_capital-B" = -100;
@@ -25987,6 +26442,18 @@ y.isol = -100;
 "@MMK_R_capital-V" = -100;
 "@MMK_R_capital-W" = -100;
 backslash = -200;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-h.init" = -100;
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-scaron.init" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
 };
 "@MMK_L_capital-T" = {
 "@MMK_R_capital-A" = 100;
@@ -25999,15 +26466,28 @@ backslash = -200;
 "@MMK_R_capital-W" = 100;
 "@MMK_R_capital-Y" = 100;
 "@MMK_R_capital-Z" = 100;
-"@MMK_R_i-accent" = 100;
-"@MMK_R_oa-accent" = 100;
 Hbar = 100;
 IJ = 100;
-h.init = 100;
-iacute.isol = 0;
+"@MMK_R_lc-aring.init" = 100;
+"@MMK_R_lc-a.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-d.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-r.init" = -100;
+"@MMK_R_lc-igrave.init" = 100;
+"@MMK_R_lc-h.init" = 100;
+"@MMK_R_lc-e.isol" = -200;
+"@MMK_R_lc-scaron.init" = 100;
+"@MMK_R_lc-y.init" = -100;
+"@MMK_R_lc-g.init" = -100;
+"@MMK_R_lc-eogonek.isol" = -200;
+"@MMK_R_lc-y.isol" = -200;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
 };
 "@MMK_L_con-cap" = {
-"@MMK_R_-100" = -100;
 "@MMK_R_capital-A" = 100;
 "@MMK_R_capital-B" = 0;
 "@MMK_R_capital-C" = 100;
@@ -26040,6 +26520,7 @@ OE = 100;
 quoteright = 0;
 quotesingle = 0;
 space = 0;
+e.init = -100;
 };
 "@MMK_L_number" = {
 comma = -100;
@@ -26111,10 +26592,6 @@ Hbar = {
 I = {
 "@MMK_R_quotesingle" = -100;
 };
-"@MMK_L_capital-K" = {
-"@MMK_R_capital-J" = 100;
-"@MMK_R_capital-L" = 100;
-};
 L = {
 "@MMK_R_quotesingle" = -300;
 };
@@ -26124,31 +26601,19 @@ O = {
 "@MMK_L_capital-S" = {
 "@MMK_R_capital-T" = -100;
 "@MMK_R_capital-W" = 0;
-b.init = 0;
-b.isol = 0;
-e.isol = -100;
-j.init = -100;
-m.init = -100;
-m.isol = -100;
-n.init = -100;
-p.init = -100;
-p.isol = -100;
-r.init = 0;
-w.init = -100;
-w.isol = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-h.init" = -100;
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
 };
 comma = {
 nine = 0;
 one = -100;
-};
-iacute.isol = {
-"@MMK_R_capital-T" = 100;
-};
-icircumflex.isol = {
-"@MMK_R_capital-T" = 100;
-};
-odieresis.isol = {
-"@MMK_R_capital-T" = 100;
 };
 period = {
 four = -100;
@@ -26158,6 +26623,1145 @@ seven = 100;
 seven = {
 comma = -300;
 period = -200;
+};
+"@MMK_L_capital-AE" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-B" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-D" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Dcroat" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Eth" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-F" = {
+"@MMK_R_lc-b.init" = -100;
+"@MMK_R_lc-d.init" = -100;
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Germandbls" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-I" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Lcaron" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Lslash" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-h.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-scaron.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-O" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-OE" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-Oslash" = {
+"@MMK_R_lc-a.init" = -100;
+"@MMK_R_lc-b.init" = -100;
+"@MMK_R_lc-d.init" = -100;
+"@MMK_R_lc-e.isol" = -200;
+"@MMK_R_lc-eacute.isol" = -200;
+"@MMK_R_lc-eogonek.isol" = -200;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-g.init" = -100;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-lslash.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-r.init" = -100;
+"@MMK_R_lc-rcaron.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-y.init" = -100;
+"@MMK_R_lc-y.isol" = -200;
+"@MMK_R_lc-yacute.isol" = -200;
+};
+Tcedilla = {
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-g.init" = 0;
+"@MMK_R_lc-jdotless.init" = 0;
+"@MMK_R_lc-y.init" = 0;
+"@MMK_R_lc-y.isol" = -100;
+};
+"@MMK_L_capital-Thorn" = {
+"@MMK_R_lc-b.init" = -100;
+"@MMK_R_lc-d.init" = -100;
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-h.init" = -100;
+"@MMK_R_lc-igrave.init" = -100;
+"@MMK_R_lc-jdotless.init" = -100;
+"@MMK_R_lc-x.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_capital-X" = {
+"@MMK_R_lc-e.isol" = -100;
+"@MMK_R_lc-eacute.isol" = -100;
+"@MMK_R_lc-eogonek.isol" = -100;
+"@MMK_R_lc-f.init" = -100;
+"@MMK_R_lc-m.init" = -100;
+"@MMK_R_lc-s.init" = -100;
+"@MMK_R_lc-sacute.init" = -100;
+"@MMK_R_lc-uring.init" = -100;
+"@MMK_R_lc-y.isol" = -100;
+"@MMK_R_lc-yacute.isol" = -100;
+};
+"@MMK_L_lc-a.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-d.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-lslash.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-g.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+Tcommaaccent = 0;
+};
+"@MMK_L_lc-f.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = 100;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-eth.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = 100;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-lacute.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+Gbreve = 100;
+Iogonek = 200;
+Ycircumflex = 100;
+Ydieresis = 100;
+Ygrave = 100;
+Zcaron = 100;
+};
+"@MMK_L_lc-cacute.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = 100;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-eacute.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = 100;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-gbreve.isol" = {
+"@MMK_R_capital-A" = 200;
+"@MMK_R_capital-AE" = 200;
+"@MMK_R_capital-B" = 200;
+"@MMK_R_capital-C" = 200;
+"@MMK_R_capital-D" = 200;
+"@MMK_R_capital-Dcroat" = 200;
+"@MMK_R_capital-E" = 200;
+"@MMK_R_capital-Eth" = 200;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 200;
+"@MMK_R_capital-Germandbls" = 200;
+"@MMK_R_capital-H" = 200;
+"@MMK_R_capital-Hbar" = 200;
+"@MMK_R_capital-I" = 200;
+"@MMK_R_capital-IJ" = 200;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 200;
+"@MMK_R_capital-L" = 200;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-M" = 200;
+"@MMK_R_capital-N" = 200;
+"@MMK_R_capital-O" = 200;
+"@MMK_R_capital-OE" = 200;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 200;
+"@MMK_R_capital-Q" = 200;
+"@MMK_R_capital-R" = 200;
+"@MMK_R_capital-S" = 200;
+"@MMK_R_capital-T" = 200;
+"@MMK_R_capital-Thorn" = 200;
+"@MMK_R_capital-U" = 200;
+"@MMK_R_capital-V" = 200;
+"@MMK_R_capital-W" = 200;
+"@MMK_R_capital-X" = 200;
+"@MMK_R_capital-Y" = 200;
+"@MMK_R_capital-Z" = 200;
+};
+"@MMK_L_lc-ograve.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-b.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-wacute.isol" = {
+"@MMK_R_capital-A" = 200;
+"@MMK_R_capital-AE" = 200;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 200;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 200;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 200;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 200;
+"@MMK_R_capital-Hbar" = 200;
+"@MMK_R_capital-I" = 200;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 200;
+"@MMK_R_capital-K" = 200;
+"@MMK_R_capital-L" = 200;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 200;
+"@MMK_R_capital-OE" = 200;
+"@MMK_R_capital-Oslash" = 200;
+"@MMK_R_capital-P" = 200;
+"@MMK_R_capital-Q" = 200;
+"@MMK_R_capital-R" = 200;
+"@MMK_R_capital-S" = 200;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 200;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 300;
+};
+"@MMK_L_lc-e.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 100;
+};
+"@MMK_L_lc-z.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-tcedilla.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+Tcommaaccent = 0;
+};
+"@MMK_L_lc-o.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-zacute.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-tcaron.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 200;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+Abreve = 200;
+Ccaron.fina = 200;
+Dcaron = 100;
+Ecaron = 200;
+Ecircumflex = 200;
+Edieresis = 200;
+Egrave = 200;
+Emacron = 200;
+Gbreve = 200;
+Icircumflex = 200;
+Idieresis = 200;
+Igrave = 200;
+Imacron = 200;
+Iogonek = 200;
+Ncaron = 100;
+Ntilde = 100;
+Ocircumflex = 200;
+Odieresis = 200;
+Ograve = 200;
+Ohungarumlaut = 200;
+Omacron = 200;
+Otilde = 200;
+Scaron = 200;
+Tcaron = 100;
+Ucircumflex = 100;
+Udieresis = 100;
+Ugrave = 100;
+Uhungarumlaut = 100;
+Umacron = 100;
+Uring = 100;
+Yacute = 100;
+Ycircumflex = 200;
+Ydieresis = 200;
+Ygrave = 200;
+Zacute = 100;
+Zcaron = 200;
+Zdotaccent = 100;
+};
+"@MMK_L_lc-dcaron.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 300;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-X" = 100;
+Abreve = 300;
+Acircumflex = 200;
+Adieresis = 200;
+Agrave = 200;
+Amacron = 200;
+Aring = 200;
+Atilde = 200;
+Cacute.fina = 200;
+Ccaron.fina = 300;
+Cdotaccent.fina = 200;
+Dcaron = 200;
+Eacute = 200;
+Ecaron = 300;
+Ecircumflex = 300;
+Edieresis = 300;
+Edotaccent = 200;
+Egrave = 300;
+Emacron = 300;
+Gbreve = 300;
+Gdotaccent = 100;
+Iacute = 200;
+Icircumflex = 300;
+Idieresis = 300;
+Idotaccent = 200;
+Igrave = 300;
+Imacron = 300;
+Iogonek = 200;
+Nacute = 100;
+Ncaron = 200;
+Ntilde = 200;
+Oacute = 200;
+Ocircumflex = 300;
+Odieresis = 300;
+Ograve = 300;
+Ohungarumlaut = 300;
+Omacron = 300;
+Otilde = 300;
+Rcaron = 200;
+Sacute = 200;
+Scaron = 300;
+Tcaron = 200;
+Uacute = 100;
+Ucircumflex = 200;
+Udieresis = 200;
+Ugrave = 200;
+Uhungarumlaut = 200;
+Umacron = 200;
+Uring = 200;
+Yacute = 200;
+Ycircumflex = 300;
+Ydieresis = 300;
+Ygrave = 300;
+Zacute = 200;
+Zcaron = 300;
+Zdotaccent = 200;
+};
+"@MMK_L_lc-e.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-egrave.isol" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Iogonek = 100;
+};
+"@MMK_L_lc-ohungarumlaut.isol" = {
+"@MMK_R_capital-A" = 300;
+"@MMK_R_capital-AE" = 300;
+"@MMK_R_capital-B" = 300;
+"@MMK_R_capital-C" = 300;
+"@MMK_R_capital-D" = 300;
+"@MMK_R_capital-Dcroat" = 300;
+"@MMK_R_capital-E" = 300;
+"@MMK_R_capital-Eth" = 300;
+"@MMK_R_capital-F" = 200;
+"@MMK_R_capital-G" = 300;
+"@MMK_R_capital-Germandbls" = 300;
+"@MMK_R_capital-H" = 300;
+"@MMK_R_capital-Hbar" = 300;
+"@MMK_R_capital-I" = 300;
+"@MMK_R_capital-IJ" = 300;
+"@MMK_R_capital-J" = 200;
+"@MMK_R_capital-K" = 300;
+"@MMK_R_capital-L" = 300;
+"@MMK_R_capital-Lslash" = 300;
+"@MMK_R_capital-M" = 300;
+"@MMK_R_capital-N" = 300;
+"@MMK_R_capital-O" = 300;
+"@MMK_R_capital-OE" = 300;
+"@MMK_R_capital-Oslash" = 200;
+"@MMK_R_capital-P" = 300;
+"@MMK_R_capital-Q" = 300;
+"@MMK_R_capital-R" = 300;
+"@MMK_R_capital-S" = 300;
+"@MMK_R_capital-T" = 300;
+"@MMK_R_capital-Thorn" = 300;
+"@MMK_R_capital-U" = 300;
+"@MMK_R_capital-V" = 300;
+"@MMK_R_capital-W" = 300;
+"@MMK_R_capital-X" = 300;
+"@MMK_R_capital-Y" = 300;
+"@MMK_R_capital-Z" = 300;
+};
+"@MMK_L_lc-oacute.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-v.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 200;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-gbreve.fina" = {
+"@MMK_R_capital-A" = 100;
+"@MMK_R_capital-AE" = 100;
+"@MMK_R_capital-B" = 100;
+"@MMK_R_capital-C" = 100;
+"@MMK_R_capital-D" = 100;
+"@MMK_R_capital-Dcroat" = 100;
+"@MMK_R_capital-E" = 100;
+"@MMK_R_capital-Eth" = 100;
+"@MMK_R_capital-G" = 100;
+"@MMK_R_capital-Germandbls" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-L" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = 100;
+"@MMK_R_capital-N" = 100;
+"@MMK_R_capital-O" = 100;
+"@MMK_R_capital-OE" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-S" = 100;
+"@MMK_R_capital-T" = 100;
+"@MMK_R_capital-Thorn" = 100;
+"@MMK_R_capital-U" = 100;
+"@MMK_R_capital-V" = 100;
+"@MMK_R_capital-W" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+};
+"@MMK_L_lc-g.fina" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -200;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+Iogonek = 100;
+Tcommaaccent = -100;
+};
+"@MMK_L_lc-s.fina" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -200;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+Iogonek = 100;
+};
+"@MMK_L_lc-ygrave.isol" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+Iogonek = 100;
+};
+"@MMK_L_lc-b.isol" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -200;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+};
+"@MMK_L_lc-rcommaaccent.isol" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Dcroat" = -100;
+"@MMK_R_capital-Eth" = -100;
+"@MMK_R_capital-G" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-IJ" = -100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -200;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+"@MMK_R_capital-Y" = -100;
+"@MMK_R_capital-Z" = -100;
+Iogonek = 100;
+};
+"@MMK_L_lc-cdotaccent.fina" = {
+"@MMK_R_capital-B" = -100;
+"@MMK_R_capital-D" = -100;
+"@MMK_R_capital-Germandbls" = -100;
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-M" = -100;
+"@MMK_R_capital-N" = -100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-Thorn" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+};
+"@MMK_L_lc-z.isol" = {
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-T" = -100;
+"@MMK_R_capital-U" = -100;
+"@MMK_R_capital-V" = -100;
+"@MMK_R_capital-W" = -100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Eogonek = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-zacute.isol" = {
+"@MMK_R_capital-F" = 100;
+"@MMK_R_capital-H" = 100;
+"@MMK_R_capital-Hbar" = 100;
+"@MMK_R_capital-I" = 100;
+"@MMK_R_capital-IJ" = 100;
+"@MMK_R_capital-J" = 100;
+"@MMK_R_capital-K" = 100;
+"@MMK_R_capital-Lslash" = 100;
+"@MMK_R_capital-Oslash" = 100;
+"@MMK_R_capital-P" = 100;
+"@MMK_R_capital-Q" = 100;
+"@MMK_R_capital-R" = 100;
+"@MMK_R_capital-X" = 100;
+"@MMK_R_capital-Y" = 100;
+"@MMK_R_capital-Z" = 100;
+Eogonek = 100;
+Iogonek = 200;
+};
+"@MMK_L_lc-racute.isol" = {
+"@MMK_R_capital-G" = -100;
+Iogonek = 100;
+};
+"@MMK_L_lc-j.isol" = {
+"@MMK_R_capital-Lslash" = 100;
+Iogonek = 100;
+};
+"@MMK_L_lc-cacute.fina" = {
+"@MMK_R_capital-J" = -100;
+"@MMK_R_capital-Lslash" = 100;
 };
 };
 };
