@@ -2401,6 +2401,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-K";
+rightKerningGroup = "capital-K";
 unicode = 004B;
 },
 {
@@ -2420,6 +2421,7 @@ width = 600;
 }
 );
 leftKerningGroup = "capital-K";
+rightKerningGroup = "capital-K";
 unicode = 0136;
 },
 {
@@ -3916,6 +3918,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-S";
+rightKerningGroup = "capital-S";
 unicode = 0053;
 },
 {
@@ -3937,6 +3940,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-S";
+rightKerningGroup = "capital-S";
 unicode = 015A;
 },
 {
@@ -3958,6 +3962,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-S";
+rightKerningGroup = "capital-S";
 unicode = 0160;
 },
 {
@@ -3979,6 +3984,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-S";
+rightKerningGroup = "capital-S";
 unicode = 015E;
 },
 {
@@ -4000,6 +4006,7 @@ width = 500;
 }
 );
 leftKerningGroup = "capital-S";
+rightKerningGroup = "capital-S";
 unicode = 0218;
 },
 {
@@ -26086,6 +26093,15 @@ comma = -200;
 G = {
 "@MMK_R_capital-W" = 0;
 };
+Gbreve = {
+"@MMK_R_capital-W" = 0;
+};
+Gcommaaccent = {
+"@MMK_R_capital-W" = 0;
+};
+Gdotaccent = {
+"@MMK_R_capital-W" = 0;
+};
 H = {
 "@MMK_R_capital-T" = 100;
 };
@@ -26095,7 +26111,7 @@ Hbar = {
 I = {
 "@MMK_R_quotesingle" = -100;
 };
-K = {
+"@MMK_L_capital-K" = {
 "@MMK_R_capital-J" = 100;
 "@MMK_R_capital-L" = 100;
 };
@@ -26105,7 +26121,7 @@ L = {
 O = {
 "@MMK_R_quotesingle" = -100;
 };
-S = {
+"@MMK_L_capital-S" = {
 "@MMK_R_capital-T" = -100;
 "@MMK_R_capital-W" = 0;
 b.init = 0;

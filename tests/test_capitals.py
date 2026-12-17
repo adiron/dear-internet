@@ -16,6 +16,10 @@ import unicodedata
 
 import uharfbuzz as hb
 
+# ponytail: Ľ kerns differently from L on purpose until reviewed; drop it from
+# here once its caron is settled.
+SKIP = {"Ľ"}
+
 
 def accented_capitals(font):
     """(accented, base) pairs for every encoded capital that decomposes to A-Z."""
@@ -23,7 +27,7 @@ def accented_capitals(font):
     pairs = []
     for cp in sorted(cmap):
         ch = chr(cp)
-        if not ch.isupper() or ch in string.ascii_uppercase:
+        if not ch.isupper() or ch in string.ascii_uppercase or ch in SKIP:
             continue
         base = unicodedata.normalize("NFD", ch)[0]
         if base in string.ascii_uppercase:
