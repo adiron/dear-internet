@@ -14,7 +14,7 @@ forms (C.fina and friends) come out the same way they do in real text.
    "netHand"). Connecting capitals join the next letter, so they don't count.
    scripts/kern_capitals.py measures this and can rewrite the kerning to fix it.
 
-    python3 tests/test_capitals.py fonts/ttf/DearInternet-Regular.ttf
+    python3 tests/test_capitals.py fonts/ttf/DialupScript-Regular.ttf
 """
 
 import string
@@ -84,7 +84,7 @@ def check_gaps(path):
 
 
 if __name__ == "__main__":
-    path = sys.argv[1] if len(sys.argv) > 1 else "fonts/ttf/DearInternet-Regular.ttf"
+    path = sys.argv[1] if len(sys.argv) > 1 else "fonts/ttf/DialupScript-Regular.ttf"
     count, failures = check(path)
     for f in failures:
         print(f)

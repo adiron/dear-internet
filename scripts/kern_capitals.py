@@ -13,7 +13,7 @@ included. tests/test_capitals.py checks that every gap is 1 pixel (100 units).
 Run as a script, it rewrites the capital/lowercase kerning in the source so
 that every gap is 100, measured from a fresh build:
 
-    python3 scripts/kern_capitals.py fonts/ttf/DearInternet-Regular.ttf sources/DearInternet.glyphs
+    python3 scripts/kern_capitals.py fonts/ttf/DialupScript-Regular.ttf sources/DialupScript.glyphs
 
 Only capital/lowercase pairs change. Capitals get a right group per letter,
 lowercase forms get groups by the kerning they need, accented forms share

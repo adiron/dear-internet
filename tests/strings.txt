@@ -13,7 +13,7 @@ abcdefghijklmnopqrstuvwxyz
 The quick brown fox jumps over the lazy dog.
 SPHINX OF BLACK QUARTZ, JUDGE MY VOW!
 Waltz, bad nymph, for quick jigs vex.
-Dear Internet, Hello World, Kind regards
+Dialup Script, Hello World, Kind regards
 
 ## Numbers and math
 0123456789
@@ -32,7 +32,7 @@ Price: $1,000 or €850 or £790 or ¥150,000
 ¡Hola! ¿Qué? Wait… done. a·b
 ‘single’ “double” ‚low single‘ „low double“
 ‹single› «double» – en dash — em dash •
-© 2026 Dear Internet® Font™ §1 ¶2 20°C 1ª 2º
+© 2026 Dialup Script® Font™ §1 ¶2 20°C 1ª 2º
 ← ↑ → ↓ ↔ ↕ ↖ ↗ ↘ ↙
 (parens) [brackets] {braces} a|b a\b a/b a_b
 

@@ -17,7 +17,7 @@ code = "A Aacute Abreve Acircumflex Adieresis Agrave Amacron Aogonek Aring Atild
 name = Uppercase;
 }
 );
-copyright = "Copyright 2026 The Dear Internet Project Authors (https://github.com/adiron/dear-internet)";
+copyright = "Copyright 2026 The Dialup Script Project Authors (https://github.com/adiron/dialup-script)";
 customParameters = (
 {
 name = fsType;
@@ -44,7 +44,7 @@ value = "Waltz, bad nymph, for quick jigs vex.";
 date = "2026-08-30 07:59:40 +0000";
 designer = "Adi Ron";
 designerURL = "https://adiron.me";
-familyName = "Dear Internet";
+familyName = "Dialup Script";
 featurePrefixes = (
 {
 automatic = 1;

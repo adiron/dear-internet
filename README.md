@@ -1,7 +1,7 @@
-# Dear Internet,
+# Dialup Script
 
-![The words "Dear Internet," written in the font "Dear
-Internet"](documentation/images/title.png)
+![The words "Dialup Script," written in the font "Dialup
+Script"](documentation/images/title.png)
 
 This is a *pixelated*, *cursive* font created by Adi Ron. It is based roughly on
 my own handwriting (not because I think it's great, but because it's available),
@@ -16,7 +16,7 @@ has four forms per lowercase letter: initial, medial, final and isolated (quite
 like in Arabic). These are composed by the `calc` OpenType feature to create
 cursive-like interactions:
 
-![Positional forms tested in Dear Internet. Top line shows the letter n
+![Positional forms tested in Dialup Script. Top line shows the letter n
 (insular) followed by 'none'. Bottom line shows the letter s (insular) followed
 by 'sessions'.](documentation/images/positional.png)
 
@@ -66,4 +66,4 @@ Arendt](documentation/images/hannah-arendt.png)
 
 ## License
 
-Dear Internet is licensed under the [SIL Open Font License 1.1](OFL.txt).
+Dialup Script is licensed under the [SIL Open Font License 1.1](OFL.txt).

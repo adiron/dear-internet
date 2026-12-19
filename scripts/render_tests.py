@@ -16,7 +16,7 @@ Strings file format:
     a test string
     another test string
 
-    python3 scripts/render_tests.py fonts/ttf/DearInternet-Regular.ttf tests/strings.txt tests/renders
+    python3 scripts/render_tests.py fonts/ttf/DialupScript-Regular.ttf tests/strings.txt tests/renders
 """
 
 import argparse
